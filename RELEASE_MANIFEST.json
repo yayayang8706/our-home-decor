@@ -5,7 +5,7 @@
   "native": 88,
   "excludedAssets": 158,
   "sourceFiles": 151,
-  "bytes": 159676027,
+  "bytes": 159676843,
   "files": [
     {
       "path": ".nojekyll",
@@ -104,8 +104,8 @@
     },
     {
       "path": "runtime/space-detail.js",
-      "bytes": 8552,
-      "sha256": "68cd6bc24e43459ce40e4b493184046d4d9719e5ad91f31622877c35b3ee86a7"
+      "bytes": 9205,
+      "sha256": "553c9d2a890d006a3d19aadf5e9847f8ffe576c4c306dcd6f365c5b772bacae1"
     },
     {
       "path": "runtime/static-startup.js",
@@ -124,13 +124,13 @@
     },
     {
       "path": "runtime/view-startup.js",
-      "bytes": 450,
-      "sha256": "b2f6a46e1b4733f557cb04034696c0a17724ebddbcce6653fb2e4cae1c9a68fc"
+      "bytes": 552,
+      "sha256": "4de34f1441fb23e48d42ae33526807537ad55eec630e9d5cbbfcddbf9722ad77"
     },
     {
       "path": "scene-renderer.js",
-      "bytes": 19532,
-      "sha256": "2ab7ecca9a1f574f100d709c1e54615792974ba666c03a6b220a11626a69e58e"
+      "bytes": 19593,
+      "sha256": "3425a68c4efe0c8cc68ea68f20ecba1d110ce8d23c174c4c61262b1e455d1269"
     },
     {
       "path": "studio/lighting.json",
