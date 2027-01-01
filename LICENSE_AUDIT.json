@@ -1,0 +1,24 @@
+{
+  "allowed": {
+    "CC0-declared": 100,
+    "CCBY-attribution": 3,
+    "native-primitive": 88
+  },
+  "excluded": {
+    "restricted-IKEA": 120,
+    "deprecated": 3,
+    "license-conflict-or-brand": 10,
+    "garden-license-unverified": 20,
+    "native-brand-or-kit": 5
+  },
+  "packedModels": 103,
+  "externalTextureFiles": 18,
+  "approvedInlineTextureMaps": 63,
+  "originalThumbnailFiles": 0,
+  "neutralGeneratedAtlas": true,
+  "generatedLandscape": {
+    "path": "studio/visual/jianghan-may-panorama.jpg",
+    "source": "AI-generated for this project",
+    "sha256": "c06e577af504a2686ff99d168d3add7b963f6ca14b942c782ad12ead8846113e"
+  }
+}

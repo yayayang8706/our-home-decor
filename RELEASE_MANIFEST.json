@@ -1,0 +1,746 @@
+{
+  "schemaVersion": 1,
+  "assets": 191,
+  "packedGlb": 103,
+  "native": 88,
+  "excludedAssets": 158,
+  "sourceFiles": 147,
+  "bytes": 159530624,
+  "files": [
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ATTRIBUTION.md",
+      "bytes": 1378,
+      "sha256": "5b450c4a4d3b1bf3f910aecce4ad74d606753c9a271344f4ae5ad57e0369f2e6"
+    },
+    {
+      "path": "building-data.js",
+      "bytes": 280447,
+      "sha256": "6469f0d7272f6aa91fd5e181d2093e89fe3bb5fc41dc53e3a76429d74a048a26"
+    },
+    {
+      "path": "ground-visual.js",
+      "bytes": 3589,
+      "sha256": "0e87fe8bfdfeeb1b4a5407d84cc1de01b2073ad4a8404d1539412c0e165cc1e7"
+    },
+    {
+      "path": "icons/asset-placeholder.png",
+      "bytes": 118,
+      "sha256": "0bd57c74e91e6ea046c9cbd0d65149ed32af509426e5d1f68490b57867feb91b"
+    },
+    {
+      "path": "index.html",
+      "bytes": 3606486,
+      "sha256": "e40cc9eaae76d3b867061c3bd2ddae3cafe57471bb18bb3c7e03f47ad1e47f42"
+    },
+    {
+      "path": "LICENSE_AUDIT.json",
+      "bytes": 641,
+      "sha256": "40a2a8924ae19c97c04da77b71aa878489b25da8d83e39c9da1b1d39d7d1b58a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1192,
+      "sha256": "51b999ade6a5b61eb0b3aafae3b752fa3f117dca7f119e393681c5ccf19f8301"
+    },
+    {
+      "path": "runtime/asset-catalog.js",
+      "bytes": 2750,
+      "sha256": "1f8a22803d78568243edb5a555cbef5bb787ec422634a2b92ddb1c1f7948cc4c"
+    },
+    {
+      "path": "runtime/browser-storage.mjs",
+      "bytes": 5857,
+      "sha256": "ecc326103035b72d5a39ac14048b68a8b905cacb90c2f0cf700321422fc3dd7b"
+    },
+    {
+      "path": "runtime/capture-layouts.mjs",
+      "bytes": 5241,
+      "sha256": "e5992656f3668f1f85964799ede40bd6cf7106a81c85777aadcefab40ed4076f"
+    },
+    {
+      "path": "runtime/landscape.js",
+      "bytes": 2606,
+      "sha256": "e87db6340bdd92700d9faef44fa54e207ea7bbec24fc79354e2d024e7d71529b"
+    },
+    {
+      "path": "runtime/legacy-bridge.mjs",
+      "bytes": 5469,
+      "sha256": "dcf1c28adc570ec019a938bb0d59c83421a1bd2e4daa87e6373fb2781a047882"
+    },
+    {
+      "path": "runtime/lighting.js",
+      "bytes": 4865,
+      "sha256": "0f3afcbef9788f990a4cea1bf8bc211099156ebc98df656418c968842d979eb9"
+    },
+    {
+      "path": "runtime/mobile-controls.js",
+      "bytes": 11898,
+      "sha256": "21f2f6abe09a4fdb4237e04c5c0c59d14a34d7f02b9964935158aa6997f7ecb1"
+    },
+    {
+      "path": "runtime/screenshot.js",
+      "bytes": 5848,
+      "sha256": "66a8a0bd285ef6343034a6a111c791b6bfce6301da7313cf62347c0e432d8e4f"
+    },
+    {
+      "path": "runtime/shadow-gpu.js",
+      "bytes": 6539,
+      "sha256": "a990a44fc88d75b155b6f0479278e2d98864d12a61224420c0399bddd6302ea2"
+    },
+    {
+      "path": "runtime/static-startup.js",
+      "bytes": 2679,
+      "sha256": "54413c891dc1db93e015f45f90e100656c17588101a66bf54eb87908399afcd1"
+    },
+    {
+      "path": "runtime/surface-finishes.js",
+      "bytes": 5220,
+      "sha256": "5a91e65d0cf951919161a10cefcb74bb8d32166bf9cbd981cde50c4f914c5f1a"
+    },
+    {
+      "path": "runtime/ui-feedback.js",
+      "bytes": 1898,
+      "sha256": "b0424fb5345ca8b8701249fb116986f9c16cec693e012f64e1e18dc0510720a7"
+    },
+    {
+      "path": "scene-renderer.js",
+      "bytes": 9290,
+      "sha256": "e6cea872c5f4d5c8b246ea933e66969597d92d283732051aa43cf4ebe8b449c0"
+    },
+    {
+      "path": "studio/lighting.json",
+      "bytes": 8486,
+      "sha256": "4f489898262fe33437e79c7b50a15b1aca2ef50e7e2d832c9a6047ca2c81c7c3"
+    },
+    {
+      "path": "studio/packed/models/anthurium_botany_01_30c38ab484fc.js",
+      "bytes": 2460310,
+      "sha256": "33142f32e97e12c767e0f57660cda38dd28cd694717f40aba206861e5317b075"
+    },
+    {
+      "path": "studio/packed/models/ArmChair_01_0b0d8bfe0b5e.js",
+      "bytes": 381710,
+      "sha256": "786f70fb723a39e03802a3ebd61572033a8c4b44426a7a35e7e92b5212fbb8d1"
+    },
+    {
+      "path": "studio/packed/models/brass_vase_01_3a2f0026fa26.js",
+      "bytes": 768288,
+      "sha256": "d1b759485f14aee39af025e64edaeeeb1fa8726506441560a4d81a30c44b4e7c"
+    },
+    {
+      "path": "studio/packed/models/calathea_orbifolia_01_0c06fd423af4.js",
+      "bytes": 681912,
+      "sha256": "77ef479f58370498b05d10ba0ea8148b133214427cf0a157b43659cea2a1183a"
+    },
+    {
+      "path": "studio/packed/models/ceramic_pot_33acc4761daa.js",
+      "bytes": 269614,
+      "sha256": "473f9c4812f9864380ea3cd03bb0b52547903ed537c20819bd994d5949738b82"
+    },
+    {
+      "path": "studio/packed/models/ceramic_vase_01_5e8d42f72b5d.js",
+      "bytes": 412678,
+      "sha256": "003cfd8b45182060ef58179cf73ede52bf40674c0a3c8801a0228917409eb630"
+    },
+    {
+      "path": "studio/packed/models/ceramic_vase_02_746674896c45.js",
+      "bytes": 519874,
+      "sha256": "4a177421edd32df6df3a50ef36a9b328cd6c281dd0df72620ce92742626fb184"
+    },
+    {
+      "path": "studio/packed/models/ceramic_vase_03_c84597e76945.js",
+      "bytes": 532358,
+      "sha256": "22662b95114637b4d360bca14d82a4d1c2c08bf96db4772ab0f7b6280c3bdf28"
+    },
+    {
+      "path": "studio/packed/models/ceramic_vase_04_07b75251ba1d.js",
+      "bytes": 425698,
+      "sha256": "abdfea7796190dd56c8a85edb86fee76512b5b3679c4f533423e3caa9d49766c"
+    },
+    {
+      "path": "studio/packed/models/coffee_table_round_01_3453d33cd2e6.js",
+      "bytes": 296344,
+      "sha256": "d3fa543724226bef31a6d09449d15aa2d6e50a3177f43b0b63e853f0e705ca26"
+    },
+    {
+      "path": "studio/packed/models/dining_chair_02_ff00c9aa2673.js",
+      "bytes": 860922,
+      "sha256": "e3b86f051e168004e3a379bca33ccaeb4e4392d5e9d6be8544a377870a10a0b8"
+    },
+    {
+      "path": "studio/packed/models/dining_table_c2bc9ea987d6.js",
+      "bytes": 242839,
+      "sha256": "1e38abf6d116919b00d1575d5f48ffa5343c73a469cc222c18c4148a66f7a971"
+    },
+    {
+      "path": "studio/packed/models/drawer_cabinet_a251ad66d142.js",
+      "bytes": 1179221,
+      "sha256": "8a6f3e5aded73a222df9bcd4e1aecf381c6ad4365712ab07673b1e216ab7873b"
+    },
+    {
+      "path": "studio/packed/models/fern_02_f24d2deaae58.js",
+      "bytes": 338418,
+      "sha256": "38dfd42ac2f02cf3727934e07ad7e72cabfb1fcab0f58e71ff7f1182a41df70e"
+    },
+    {
+      "path": "studio/packed/models/folding_wooden_stool_1644cf8aad08.js",
+      "bytes": 441463,
+      "sha256": "717a7fe1f37c3f952b2e1ba9f75d500ccdf5c8e030d1916524800c1de8600393"
+    },
+    {
+      "path": "studio/packed/models/hanging_picture_frame_01_471a490356fe.js",
+      "bytes": 238315,
+      "sha256": "a0da5e869db39a9e6711a86fc6681113c56ef9c2325e28c546a10934323aee3b"
+    },
+    {
+      "path": "studio/packed/models/hanging_picture_frame_02_41b64c6c5114.js",
+      "bytes": 347459,
+      "sha256": "dc06fdb72137a7caa0e1b2647950a70a624b5009dcc8375a83bc0c760d6c8df2"
+    },
+    {
+      "path": "studio/packed/models/kitchen_fridge_french_door_steel_8929ea3af2c1.js",
+      "bytes": 1937467,
+      "sha256": "5ab15456bd6b745f80b0d3121e99cffd53535dcfdf9b33472d171cdd55436124"
+    },
+    {
+      "path": "studio/packed/models/kitchen_fridge_retro_cream_3e36bd6e75c5.js",
+      "bytes": 1960529,
+      "sha256": "fee7e4280f3ab03b7c0f889c1e5a160c5f5d2b4145324af1aa950437717bf8bc"
+    },
+    {
+      "path": "studio/packed/models/kitchen_fridge_top_freezer_white_128a23ef6ee5.js",
+      "bytes": 1600599,
+      "sha256": "3f2d2a922b922e7f9be9a6cc3a843d53e29767e8ab238114874263c29a379e68"
+    },
+    {
+      "path": "studio/packed/models/mid_century_lounge_chair_bd938b8e90ba.js",
+      "bytes": 389295,
+      "sha256": "78163a93bea2ac6f3f0ab262538f0b7a85af8e8569db4399f2fd82646bd74768"
+    },
+    {
+      "path": "studio/packed/models/mint_bathroom-sink_9bc349ae2e2d.js",
+      "bytes": 920217,
+      "sha256": "a3856dd662c01b4bb5bf5870f5385307d128b422eaf1c8016c569ba0d4f0c5a0"
+    },
+    {
+      "path": "studio/packed/models/mint_blue-hydrangea-flower_d2c59eb4be5f.js",
+      "bytes": 1726717,
+      "sha256": "dbda164289b7d298fc954229ba97cef8c968b7dc2c1aa28c8d5f2833f491a04e"
+    },
+    {
+      "path": "studio/packed/models/mint_boxwood-hedge-section_5fb37aa8aeef.js",
+      "bytes": 3083333,
+      "sha256": "6f751cbc0bd6a46ad7940324ac1731334ba3bc86cb6ba629cae4fdfa6d1a9386"
+    },
+    {
+      "path": "studio/packed/models/mint_chrome-bathroom-faucet_3ffe2cf5439c.js",
+      "bytes": 1064814,
+      "sha256": "0acc3d7f4bf7be64907a339bf48766e9ae66a545bb5170c0bb75781213451474"
+    },
+    {
+      "path": "studio/packed/models/mint_climbing-ivy-vine_32bc5ccd2c6c.js",
+      "bytes": 2910977,
+      "sha256": "6c93cc916c9cef84d83675444a3f898da7202d4c3be099db27b4c187ab4eb268"
+    },
+    {
+      "path": "studio/packed/models/mint_flowering-hydrangea-shrub_50175c203fa2.js",
+      "bytes": 2913729,
+      "sha256": "3fc8e15212fc9366e0e07e0301ab43faeb9a4702612acc153b3c9d2daca526ef"
+    },
+    {
+      "path": "studio/packed/models/mint_full-length-floor-mirror_072da1ca983a.js",
+      "bytes": 1282224,
+      "sha256": "4e0ac54d9a29bfbf6122e590b48fc8bce9c6f423def1221f6eb4ae3057336b0f"
+    },
+    {
+      "path": "studio/packed/models/mint_glass-shower-cabin_109b6cfc8dd2.js",
+      "bytes": 816442,
+      "sha256": "17172e4a34261772543c9a64899c66a59e37ea79731025549bd237a9352f798a"
+    },
+    {
+      "path": "studio/packed/models/mint_hanging-basket-plant_63e6c75687dd.js",
+      "bytes": 2582636,
+      "sha256": "bc25990abc226b5dad76c45667e90d4d7be957a43ba10049e4d3cdb8c4d23d18"
+    },
+    {
+      "path": "studio/packed/models/mint_heated-towel-radiator_8359a60c61bc.js",
+      "bytes": 1870533,
+      "sha256": "640ba251ce54d4d214b82444b8074129b752790a2eaa9e50e3d265f788b704f0"
+    },
+    {
+      "path": "studio/packed/models/mint_italian-cypress-tree_14b1e299dc88.js",
+      "bytes": 2889936,
+      "sha256": "4865ce12239173766e57e4075a692a9a53300a018420fb3418da70385e954a22"
+    },
+    {
+      "path": "studio/packed/models/mint_king-size-bed_1c00287fd332.js",
+      "bytes": 1395033,
+      "sha256": "aa67d577b259729552b25619ddc12845d79d5bbaa4db59dbac4c23e74ccef798"
+    },
+    {
+      "path": "studio/packed/models/mint_lemongrass-plant_f434f845d4bc.js",
+      "bytes": 2553512,
+      "sha256": "b2626f530928006cd370bed97b9b61abcd3d0507fc002322870b97f05fd9ea52"
+    },
+    {
+      "path": "studio/packed/models/mint_magenta-bougainvillea-plant_a13f275f4c2e.js",
+      "bytes": 3903403,
+      "sha256": "0b20eefca9204d6fdd393b977bbeb7f55728b41d94c46a845af0c0c62cf937c0"
+    },
+    {
+      "path": "studio/packed/models/mint_mattress_9df6c8ab57c1.js",
+      "bytes": 1661192,
+      "sha256": "590a5bc2dcb744f220de3e359b2fc44e658ca23f803be66221e0cfe333a95866"
+    },
+    {
+      "path": "studio/packed/models/mint_modern-freestanding-bathtub_28b9c540c0ca.js",
+      "bytes": 900791,
+      "sha256": "68936062c94a91c7352cfb4492a5346c625d0073e359f4032383bfb47a0166e7"
+    },
+    {
+      "path": "studio/packed/models/mint_olive-tree_1efa375f5de0.js",
+      "bytes": 4035238,
+      "sha256": "30014139d6fc6759510423fecf2547b51aedebd0e9dd8bf6b623a4c68cca41c1"
+    },
+    {
+      "path": "studio/packed/models/mint_pampas-grass-plant_acb59b568d9e.js",
+      "bytes": 2645866,
+      "sha256": "8ca566d4fda58e8e4bfba8740f2ac1cab001b5952ce3cbeebe03e7319a683ab0"
+    },
+    {
+      "path": "studio/packed/models/mint_pedestal-bathroom-sink_740ae9e544b2.js",
+      "bytes": 920226,
+      "sha256": "c9aa9f4d317f09c1b8a31bdc44b5bfe7854da04cf98e0813d3ffa68479bbd595"
+    },
+    {
+      "path": "studio/packed/models/mint_potted-mint-plant_b06e5d7769b7.js",
+      "bytes": 2941729,
+      "sha256": "a0cd85aa45719cf18582bdca5490b974906db8b22e864cc8ee3a0acd99d0cd97"
+    },
+    {
+      "path": "studio/packed/models/mint_potted-pink-hydrangea_ef8018648953.js",
+      "bytes": 1862769,
+      "sha256": "31fb0d4e71d09d6a14da7f0ebb7a7df288d774e246a3c4ca71a4fa612e8531cb"
+    },
+    {
+      "path": "studio/packed/models/mint_rain-shower-head_80274079af75.js",
+      "bytes": 1532204,
+      "sha256": "bccb34b2ef9f9791114853d6b4f650b354a15227525ee5670e17a02e4f0637cb"
+    },
+    {
+      "path": "studio/packed/models/mint_smart_toilet_concept_e7eb2103272c.js",
+      "bytes": 67568,
+      "sha256": "52e0a1007a18470bd8cfff163ee820e0883ef1e1c508fdb695ea5a408b5c1c3f"
+    },
+    {
+      "path": "studio/packed/models/mint_stone-vessel-sink-bowl_3d877e7b7597.js",
+      "bytes": 1012854,
+      "sha256": "74bd853ae54b4f2a0ba68d4ba2afaac143fc2edaaf9ab834ef13d2cd15d77656"
+    },
+    {
+      "path": "studio/packed/models/mint_upholstered-queen-bed_c771fd4b9ed1.js",
+      "bytes": 1347265,
+      "sha256": "ba5cbb0558c3ce8f806f1f7a71e14e530fe8c71774f9fcc3b6f8f5a1d871ad03"
+    },
+    {
+      "path": "studio/packed/models/mint_wall-mounted-toilet_1028d6059d7e.js",
+      "bytes": 806683,
+      "sha256": "a8728773dcf9430bc62c2ae425900bfebaeb1f7579e32c9572b1fa885c2a9d4e"
+    },
+    {
+      "path": "studio/packed/models/mint_white-porcelain-toilet_96c1e89f9f16.js",
+      "bytes": 900702,
+      "sha256": "0d85e74820d3baff898da9c95515d255b36a338c69d13b745dfa0f685834ba8b"
+    },
+    {
+      "path": "studio/packed/models/mint_wisteria-tree_adc4a3c4119d.js",
+      "bytes": 3830589,
+      "sha256": "f1396b99518cd416973745ed0baa9ee163dfb8bd49db39e01f024a21ab2571a6"
+    },
+    {
+      "path": "studio/packed/models/mint_wooden-baby-crib_5d171f8877b8.js",
+      "bytes": 992920,
+      "sha256": "e7921721954b0a6aef616641806a02e84698165553d13f7c89e00ecc79c620dd"
+    },
+    {
+      "path": "studio/packed/models/mint_wooden-bathroom-vanity_f6794ad5c768.js",
+      "bytes": 1525230,
+      "sha256": "561c4a0475737e1d24ef2634f0cbbfe2031908fc52d53b1e80e31ff4ee1a9db5"
+    },
+    {
+      "path": "studio/packed/models/mint_wooden-daybed_8f5671d17581.js",
+      "bytes": 1989589,
+      "sha256": "c1bd76a1cdc6696de4c34719c56cfc726095d79609b7967613472495c5a96beb"
+    },
+    {
+      "path": "studio/packed/models/mint_wooden-platform-bed_4b3af27053d4.js",
+      "bytes": 1093375,
+      "sha256": "883b194f07a29d8933b1db344cb3d31849517b18dd3d934fea751a5ff677cf55"
+    },
+    {
+      "path": "studio/packed/models/modern_ceiling_lamp_01_621227ef33e2.js",
+      "bytes": 296273,
+      "sha256": "da49df7224f7164f66b3765befc30f1cd11e244ac397d9fa0bb3bfbc39865030"
+    },
+    {
+      "path": "studio/packed/models/modern_coffee_table_01_f0cbb2acbeda.js",
+      "bytes": 296737,
+      "sha256": "770bd1a22e66c8b036b1d40854ca2d9ddd169d03d24677d06121e3abf396e209"
+    },
+    {
+      "path": "studio/packed/models/modern_coffee_table_02_e0c2046a30ec.js",
+      "bytes": 1308377,
+      "sha256": "569a5b9be4bf77cb9454fb00c81f919b484323e3cb2b93bf8a0294bf7287636f"
+    },
+    {
+      "path": "studio/packed/models/modern_wooden_cabinet_a164ca84fabb.js",
+      "bytes": 1690316,
+      "sha256": "49f36125aaae0e0d0b2ba7c6506da07f5797d1ff3ac87362f9403f06db298296"
+    },
+    {
+      "path": "studio/packed/models/outdoor_table_chair_set_01_703df27e13e7.js",
+      "bytes": 875809,
+      "sha256": "21ce3032de2dfb393a6ffad6b7a924aebca89893938a29e4981b5c7ddacfc20b"
+    },
+    {
+      "path": "studio/packed/models/pachira_aquatica_01_a_edcc321bb27e.js",
+      "bytes": 1072224,
+      "sha256": "cea5442c86f947c09390a97244cf913d26296e25535b18edb0f59b33800530a6"
+    },
+    {
+      "path": "studio/packed/models/pachira_aquatica_01_b_a29eaecc3e23.js",
+      "bytes": 477932,
+      "sha256": "c620773d12d9af2823dd30ed474e109f5379dd3064f745b59b9edbbcbc1adfd1"
+    },
+    {
+      "path": "studio/packed/models/pachira_aquatica_01_c_0a306744f2fb.js",
+      "bytes": 1036528,
+      "sha256": "b16a4d11835a0c968ac886e3d993edca3d20bfbe6c2d7fa791d258714cf06c46"
+    },
+    {
+      "path": "studio/packed/models/pachira_aquatica_01_d_53e6caaf2c4d.js",
+      "bytes": 1307696,
+      "sha256": "82a27dfa9b86919f0b6a0007b0e984a9ecf7cc2f8e7eee0147a94e282276fe57"
+    },
+    {
+      "path": "studio/packed/models/painted_wooden_nightstand_8da89605edfc.js",
+      "bytes": 203012,
+      "sha256": "01d648a886eb9179e7ce63b7ebd7636f099e5e683b75ad00d1efb331f629da8f"
+    },
+    {
+      "path": "studio/packed/models/plant_clematis_purple_aaa0ab0ca52f.js",
+      "bytes": 948103,
+      "sha256": "7d7ef8fcded746e6cab7d6f8ad5dbe3a1deb9bd2c9db01bf23e28e09842cf438"
+    },
+    {
+      "path": "studio/packed/models/plant_clematis_purple_bush_52011b1a90e9.js",
+      "bytes": 6684893,
+      "sha256": "2f1324c5b5e67fd4e2e93f200f20a1f32269e40f5753894f416ed38f587c80fd"
+    },
+    {
+      "path": "studio/packed/models/plant_clematis_sweet_autumn_white_20aa9fac90f8.js",
+      "bytes": 7623160,
+      "sha256": "cbfa8b0e9442ea3220756432dd48637569b660e32583deade5403942422d77e2"
+    },
+    {
+      "path": "studio/packed/models/plant_clematis_white_a07be9085676.js",
+      "bytes": 1061878,
+      "sha256": "996c1eb3d30b06b2982d288d66e1237019015b1feccc7fc972547986c766d335"
+    },
+    {
+      "path": "studio/packed/models/plant_climbing_rose_pink_05a0f57c83ce.js",
+      "bytes": 1940274,
+      "sha256": "0668e7f41c5942d2e43c59c4266ce9bb572409bf82bbee09b00b4d1fb07bd3fa"
+    },
+    {
+      "path": "studio/packed/models/plant_climbing_rose_red_df76b815cc43.js",
+      "bytes": 1987805,
+      "sha256": "d38359aedda07a41291138e95076ce6cf3b1e11abe70f6dd92c88efce4e239ae"
+    },
+    {
+      "path": "studio/packed/models/plant_rose_bush_dark_red_317dec6c00fa.js",
+      "bytes": 3432251,
+      "sha256": "5975c23bb06fb4420aae2bf35c11a973b2ea1a730c80fe594997e95a2b967446"
+    },
+    {
+      "path": "studio/packed/models/plant_rose_climbing_trellis_6fa83308831f.js",
+      "bytes": 6674798,
+      "sha256": "5a1d400c0d0dc7d22ffa417c7177fbcc2d771443f91a22f3925904189c3d3c5b"
+    },
+    {
+      "path": "studio/packed/models/planter_box_01_8f6d48ab42ef.js",
+      "bytes": 524037,
+      "sha256": "b1072c400a430c1255b8aa0be866d67bd94e1d275dc9037887f9019ff60e9620"
+    },
+    {
+      "path": "studio/packed/models/planter_box_03_bbe1cb6283d3.js",
+      "bytes": 764681,
+      "sha256": "11c2e484798bb73e0b92369d5ed0d3fa60ee75c5e349a29871368c79cb0312c9"
+    },
+    {
+      "path": "studio/packed/models/planter_pot_clay_2b2d2d3a12bb.js",
+      "bytes": 235699,
+      "sha256": "ce7e7e4dac055ec47c1058c723abe31689c6a3eb2162049f120048381c1c9426"
+    },
+    {
+      "path": "studio/packed/models/potted_plant_01_65897cc227e6.js",
+      "bytes": 7455554,
+      "sha256": "891bacae4693b69b0274c1c0af29425f13375ee6c08c644fcbb6aa3ee8893449"
+    },
+    {
+      "path": "studio/packed/models/potted_plant_02_85a7386f5a19.js",
+      "bytes": 2726166,
+      "sha256": "a0bc9b3f8f2b2883c6773ddcae3aa876b913eb1ddabdae8cc93e58c173a048c1"
+    },
+    {
+      "path": "studio/packed/models/potted_plant_04_2b4f395d14b7.js",
+      "bytes": 527722,
+      "sha256": "531867748a47318115702af4c544101ec641dbe20b2b26b9d888913a37df49c8"
+    },
+    {
+      "path": "studio/packed/models/quiver_tree_01_37249263ed0d.js",
+      "bytes": 1514665,
+      "sha256": "b8fe5fa2ceef7f41ac13d3f16457f530bcba1f4b4ef8929e29c3b9b0fafbf442"
+    },
+    {
+      "path": "studio/packed/models/quiver_tree_02_dbea5b575787.js",
+      "bytes": 874465,
+      "sha256": "58671ad537d094dd77db93477c16fc6b2d6f8fdd4366773906b3bdc665ae14c6"
+    },
+    {
+      "path": "studio/packed/models/Shelf_01_07252e11686e.js",
+      "bytes": 183135,
+      "sha256": "ea9f64db7de7fd7fd78a7a0d0a26c2cc2e88877b7a19ea2f13660675fa48c5af"
+    },
+    {
+      "path": "studio/packed/models/shrub_02_a_7002053fe267.js",
+      "bytes": 404429,
+      "sha256": "9cfec9e9aefff5052b340dac02b499a77f757e2e841907ff2f533a3d4f4f2a11"
+    },
+    {
+      "path": "studio/packed/models/shrub_02_b_feaed59feae0.js",
+      "bytes": 320573,
+      "sha256": "dd674a0bc232f1ce72fd8e617c2ff01b4c3f284f21b9ca76fa34a04315951d8d"
+    },
+    {
+      "path": "studio/packed/models/shrub_02_c_cf8f33ebc466.js",
+      "bytes": 469665,
+      "sha256": "48b4960a59c6da1e00bd1b48892aa5fb7507b7fb32f96f76c5cee5af16ab5010"
+    },
+    {
+      "path": "studio/packed/models/shrub_02_d_200b3033a0b3.js",
+      "bytes": 317061,
+      "sha256": "a6a3a3690d4bff8bde31a1be0d17c6303d1b5f7f90a9838e7ab5a5e0a387261e"
+    },
+    {
+      "path": "studio/packed/models/shrub_03_8fa875f9c59c.js",
+      "bytes": 475763,
+      "sha256": "fc7e1afd443dd04bab08bbcf50ab0f140af6df4a45856c75458cce7fecbd0c3e"
+    },
+    {
+      "path": "studio/packed/models/side_table_01_ceeee8a97068.js",
+      "bytes": 286836,
+      "sha256": "3e9436333a33f8bd26db66f08293129d1a016178661f1bbe003b00033f147157"
+    },
+    {
+      "path": "studio/packed/models/small_wooden_table_01_3805921007c8.js",
+      "bytes": 220604,
+      "sha256": "13cbb7e50fbacf6d0a550f8bd2bd4d58e5f4750dd13ff57dfa9dd295f043f21b"
+    },
+    {
+      "path": "studio/packed/models/Sofa_01_a61adc2ad647.js",
+      "bytes": 278682,
+      "sha256": "6a464de240de6c46d8cafa0141c383850c2f9b36d60b9a649939795b3fc609d2"
+    },
+    {
+      "path": "studio/packed/models/sofa_02_e0dd007dfaea.js",
+      "bytes": 234010,
+      "sha256": "6b2b7c52d66f0124b402ff9314a7201837e835e2d2ed57bc0b1ab43213d87d68"
+    },
+    {
+      "path": "studio/packed/models/sofa_03_cc9a7c4d5541.js",
+      "bytes": 506110,
+      "sha256": "36bda9554cdcf07091238d4873644c0ae54f2f29a20f589f02aafb6231d5a4a1"
+    },
+    {
+      "path": "studio/packed/models/standing_picture_frame_01_5d944d67177e.js",
+      "bytes": 271264,
+      "sha256": "1554e90db6171bf3c277d736d6cda9cc14f5aed247eeca7b0909e6235439f24d"
+    },
+    {
+      "path": "studio/packed/models/throw_pillows_01_3fef040fab2b.js",
+      "bytes": 466099,
+      "sha256": "5e0e446052b1a5d4ab125371edaf0df7fa8de47092d827b71f534b13a94bfbd8"
+    },
+    {
+      "path": "studio/packed/models/vintage_wooden_drawer_01_25489e867290.js",
+      "bytes": 461711,
+      "sha256": "890b54c30955a77c0f50d6c1f6dab710147361048b090ab375f4ba6c3e2af8cf"
+    },
+    {
+      "path": "studio/packed/models/wall_clock_1085ec596473.js",
+      "bytes": 334129,
+      "sha256": "ad0d122032629b92cc2ebd6c5bc2b0663d89475e6211e5f96513f5845a400e45"
+    },
+    {
+      "path": "studio/packed/models/wicker_basket_01_9071a715265f.js",
+      "bytes": 1023251,
+      "sha256": "b85d399514d5d56fe2698508edf3f87ab61949d2202f72463e33ca911e35f0f1"
+    },
+    {
+      "path": "studio/packed/models/wicker_basket_02_2dc2e9ef2b46.js",
+      "bytes": 824471,
+      "sha256": "e06111f2bab60f9b7d260afcae02ea91dc6796dfb020db616e418673cd3b2999"
+    },
+    {
+      "path": "studio/packed/models/wild_rooibos_bush_dc3a36829b62.js",
+      "bytes": 615444,
+      "sha256": "ea68b01300bb5034cb535d416f4bff6bf064dec1f12ec1d519a6e753d3353cf7"
+    },
+    {
+      "path": "studio/packed/models/wooden_bookshelf_worn_2e5b14bad1bf.js",
+      "bytes": 578744,
+      "sha256": "2fed9065a4d21999b4874dec633b1fb8f18e13f470f973e8cc90ff4a7afb9811"
+    },
+    {
+      "path": "studio/packed/models/wooden_lantern_01_f463979b8759.js",
+      "bytes": 632932,
+      "sha256": "b3c09c48848fd1e74dfb4529571f8e96f7799117323f895d235d2997781ce516"
+    },
+    {
+      "path": "studio/packed/models/wooden_stool_01_8f0e24dc2e5f.js",
+      "bytes": 580026,
+      "sha256": "ea72431d1673bb30191e96fba56b0136c05e67c3f12b32e3e97eb6e6aeae40fd"
+    },
+    {
+      "path": "studio/packed/models/wooden_stool_02_e3fdb4107e2f.js",
+      "bytes": 566218,
+      "sha256": "4745d3d4e48d73aa740a5b31967a38da57e7a03d9f00b25cffd1a5bcb0f2b49c"
+    },
+    {
+      "path": "studio/packed/models/WoodenTable_01_bc9e978e0a9c.js",
+      "bytes": 231729,
+      "sha256": "e86b7d8a18289132c7944c773d67c33403d1f82a351ae00dffb9a9305cc5f811"
+    },
+    {
+      "path": "studio/packed/models/WoodenTable_02_0bafc74b6909.js",
+      "bytes": 233601,
+      "sha256": "fd570682d25e89a0d23d6ccacae0fa2eaa72624f25149f80c58b22b3e1b25395"
+    },
+    {
+      "path": "studio/packed/textures/beam_oak_aged_arm_647cdb1b7a92.js",
+      "bytes": 126738,
+      "sha256": "9f5f11ff3c974cac8e98c76347e540005712974c8d1436d2c88d3efd2019445e"
+    },
+    {
+      "path": "studio/packed/textures/beam_oak_aged_diff_9f9274dd3d1f.js",
+      "bytes": 299715,
+      "sha256": "7c66d986284ed8bb44c9436ea2868cc56659a06760e70fec5fba8819dbb95b94"
+    },
+    {
+      "path": "studio/packed/textures/beam_oak_aged_nor_578e799970d2.js",
+      "bytes": 160074,
+      "sha256": "1aa67f224d8ddd256e3feb49440e77cd292bcd812220d6e8e504dda861441ac3"
+    },
+    {
+      "path": "studio/packed/textures/cabinet_walnut_arm_d2f15786267b.js",
+      "bytes": 1080003,
+      "sha256": "c5475b41efe5ca3db24d58c206bc943705d248ba08d28f003ff7fcdf68d3a8f6"
+    },
+    {
+      "path": "studio/packed/textures/cabinet_walnut_diff_796dfdc7956a.js",
+      "bytes": 790168,
+      "sha256": "0d8407a951f0a3ba15bc6070e0f0b953e7367ee3afea7858aa6f592bb4db5204"
+    },
+    {
+      "path": "studio/packed/textures/cabinet_walnut_nor_2f5cd211c904.js",
+      "bytes": 537783,
+      "sha256": "4a2e430698cf784d9bb78d8c1446b343700fb3f5bf4cb70c7c66ba9406c0d293"
+    },
+    {
+      "path": "studio/packed/textures/counter_quartz_arm_4bac91ac80f1.js",
+      "bytes": 73035,
+      "sha256": "22b2142d7d97586aa0bfa3643537894c25bb0ca3fa0826a5176c7002359454c7"
+    },
+    {
+      "path": "studio/packed/textures/counter_quartz_diff_eb6e30a5f19e.js",
+      "bytes": 406756,
+      "sha256": "77778beeea341515fbfa931c9789746a9bcdee81812a84e7bea420f40e7405ec"
+    },
+    {
+      "path": "studio/packed/textures/counter_quartz_nor_fa1ccd79ebce.js",
+      "bytes": 147023,
+      "sha256": "c8910f480b500a1e0c4b187b53104c9b66f98c1759c12c816d5f8b66fdf235be"
+    },
+    {
+      "path": "studio/packed/textures/kinto_wood_tile_600x1200_arm_b85fad67e243.js",
+      "bytes": 959237,
+      "sha256": "a075aed9b0032a60b9f78b359a6c38a2b10ecdf337d8ae2f0c420d30703c17b6"
+    },
+    {
+      "path": "studio/packed/textures/kinto_wood_tile_600x1200_diff_6d2e5f82f0a9.js",
+      "bytes": 1234446,
+      "sha256": "7c993deef17e6f8c7ced3977fa6159e106ac3d264aca4c111086b05864cd760b"
+    },
+    {
+      "path": "studio/packed/textures/kinto_wood_tile_600x1200_nor_2a68bfd68103.js",
+      "bytes": 886849,
+      "sha256": "5811012e4868c224ee4c1caffd29a628da0e4b2b919d8196a7b3b86bef102bf4"
+    },
+    {
+      "path": "studio/packed/textures/lamp_brass_arm_5c7ee9b29b5c.js",
+      "bytes": 1338767,
+      "sha256": "ee7827b3b44b1bc676004dcaab8f21fda8b4cf36f0eb238f41eb2fd2e92424fb"
+    },
+    {
+      "path": "studio/packed/textures/lamp_brass_diff_cbe63fe96817.js",
+      "bytes": 923024,
+      "sha256": "d30be2c6ea10758ba87a9593eff1ecd74da2e07089aa61b007b3de4a4143fe89"
+    },
+    {
+      "path": "studio/packed/textures/lamp_brass_nor_3ba662bcf46e.js",
+      "bytes": 1027119,
+      "sha256": "9980b925f6dd4fc6ab428bc8b69125660264bafb5f685832d86589e6e59608f3"
+    },
+    {
+      "path": "studio/packed/textures/lamp_linen_shade_arm_4a0d31d4cf23.js",
+      "bytes": 1588573,
+      "sha256": "776a419ecb915f4864178b69acf12c2b2fbf8d0c39f1fb88097efa551d514ed0"
+    },
+    {
+      "path": "studio/packed/textures/lamp_linen_shade_diff_907a85678e57.js",
+      "bytes": 1114454,
+      "sha256": "0d5f3fc6c311f48df04f69c329fa18f5384757e691a19f338a85fa714d46a0e8"
+    },
+    {
+      "path": "studio/packed/textures/lamp_linen_shade_nor_1089db39bcee.js",
+      "bytes": 1222509,
+      "sha256": "d0b04996b93a27b16d5e21cba6ee498781049370b52747cf1f9591f7914d6ae9"
+    },
+    {
+      "path": "studio/visual/jianghan-may-panorama.jpg",
+      "bytes": 1303022,
+      "sha256": "c06e577af504a2686ff99d168d3add7b963f6ca14b942c782ad12ead8846113e"
+    },
+    {
+      "path": "ui-responsive.css",
+      "bytes": 8440,
+      "sha256": "3abd1f0d6b142ebe88b49cdfd23f5538bab60113bd674f084292248928591b63"
+    },
+    {
+      "path": "world-context.js",
+      "bytes": 2981,
+      "sha256": "3ea901794fc26fc2593a07de9a537fd1450c929aec8acaa392565a9a104dbcff"
+    },
+    {
+      "path": "world-hydration.js",
+      "bytes": 4260,
+      "sha256": "87d6d04ac0124275abeb1b6f46a7fb231dff5ebac2e3f9f5bbec909e53742510"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+(()=>{"use strict";
+const source=JSON.parse(document.getElementById("homestudio-studio-data").textContent),catalog=source.materials?.materials||window.HOMESTUDIO_MATERIALS?.materials||[],byId=new Map(catalog.map(m=>[m.materialId,m])),regions=(source.spaces||[]).filter(r=>Array.isArray(r.bounds)&&r.bounds.length===4).sort((a,b)=>((a.bounds[1]-a.bounds[0])*(a.bounds[3]-a.bounds[2])-(b.bounds[1]-b.bounds[0])*(b.bounds[3]-b.bounds[2]))||a.spaceId.localeCompare(b.spaceId));
+const overrides=new Map(),floorKinds={"floor.oak.natural":28,"floor.kinto.wood_tile_600x1200":23,"floor.limestone.300x600":24,"floor.stone.warm":25};
+const get=(id,type)=>overrides.get(id)?.[type]||"",eps=1e-7;
+function split(poly,axis,limit,sign){const on=[],off=[];for(let i=0;i<poly.length;i++){const a=poly[i],b=poly[(i+1)%poly.length],da=sign*(a[axis]-limit),db=sign*(b[axis]-limit),ina=da>=-eps,inb=db>=-eps;(ina?on:off).push(a);if(ina!==inb){const f=da/(da-db),q=a.map((v,j)=>v+(b[j]-v)*f);on.push(q);off.push(q);}}return [on,off];}
+function rectangle(poly,b,ox,oz){let inside=poly,out=[];for(const [axis,k,sign] of [[0,b[0]-ox,1],[0,b[1]-ox,-1],[2,b[2]-oz,1],[2,b[3]-oz,-1]]){if(inside.length<3)break;let [a,c]=split(inside,axis,k,sign);if(c.length>=3)out.push(c);inside=a;}return [inside,out];}
+function flatten(poly,out){for(let i=1;i+1<poly.length;i++){const a=poly[0],b=poly[i],c=poly[i+1],u=b.slice(0,3).map((v,j)=>v-a[j]),v=c.slice(0,3).map((v,j)=>v-a[j]);if(Math.hypot(u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0])<eps)continue;out.push(...a,...b,...c);}}
+const activeFor=(o,type)=>regions.filter(r=>r.level===o.level&&get(r.spaceId,type));
+function partition(o,vertices){let type=o.category==="wall"&&o.mat===1?"wall":o.category==="floor"&&o.id!=="r5_1998"?"floor":null;if(!type||!activeFor(o,type).length)return null;
+const byRegion=regions.filter(r=>r.level===o.level),out=new Map(),base=[];let painted=false;
+const push=(poly,id)=>{let m=byId.get(id);if(!m){flatten(poly,base);return;}let b=out.get(id);if(!b){b={materialId:id,color:m.baseColor,kind:type==="wall"?27:floorKinds[id],data:[]};out.set(id,b);}flatten(poly,b.data);if(b.data.length)painted=true;};
+for(let i=0;i+17<vertices.length;i+=18){const poly=[Array.from(vertices.slice(i,i+6)),Array.from(vertices.slice(i+6,i+12)),Array.from(vertices.slice(i+12,i+18))],n=poly[0].slice(3),ox=type==="wall"?n[0]*.025:0,oz=type==="wall"?n[2]*.025:0;
+if(type==="wall"?Math.abs(n[1])>.15:n[1]<.9){base.push(...vertices.slice(i,i+18));continue;}
+const minX=Math.min(...poly.map(v=>v[0]+ox)),maxX=Math.max(...poly.map(v=>v[0]+ox)),minZ=Math.min(...poly.map(v=>v[2]+oz)),maxZ=Math.max(...poly.map(v=>v[2]+oz)),hit=r=>r.bounds[0]<=maxX+eps&&r.bounds[1]>=minX-eps&&r.bounds[2]<=maxZ+eps&&r.bounds[3]>=minZ-eps;
+if(!byRegion.some(r=>hit(r)&&get(r.spaceId,type))){base.push(...vertices.slice(i,i+18));continue;}
+let remainder=[poly];for(const r of byRegion.filter(hit)){let pending=[];for(const piece of remainder){const [inside,outside]=rectangle(piece,r.bounds,ox,oz);if(inside.length>=3)push(inside,get(r.spaceId,type));pending.push(...outside);}remainder=pending;if(!remainder.length)break;}
+for(const piece of remainder)flatten(piece,base);
+}
+return painted?[{data:base},...out.values()].filter(b=>b.data.length):null;}
+function apply(type,id,context=window.HS_WORLD_CONTEXT?.get()){if(!context||context.domain!=="building")throw Error("请选择一个建筑空间；庭院地面保持原设计");const m=byId.get(id);if(id&&(!m||m.category!==type||type==="floor"&&!floorKinds[id]))throw Error("材质类型不匹配");const row=overrides.get(context.id)||{};if(id)row[type]=id;else delete row[type];if(Object.keys(row).length)overrides.set(context.id,row);else overrides.delete(context.id);dirty=true;return m?.name||"恢复原饰面";}
+let lastContext;
+function syncUI(){const context=window.HS_WORLD_CONTEXT?.get(),key=context?.id||"",w=document.getElementById("hs-wall-material"),f=document.getElementById("hs-floor-material"),st=document.getElementById("hs-hardlight-status");if(!w||!f||!st||key===lastContext)return;lastContext=key;let enabled=context?.domain==="building";w.disabled=f.disabled=!enabled;w.value=get(key,"wall");f.value=get(key,"floor");st.textContent=enabled?context.name+" · 可试色（本次打开有效）":"请选择建筑空间；庭院不更改";
+}
+function bindUI(){const w=document.getElementById("hs-wall-material"),f=document.getElementById("hs-floor-material"),st=document.getElementById("hs-hardlight-status");if(!w||!f||!st)return;for(const [type,el] of [["wall",w],["floor",f]]){el.options[0].textContent=type==="wall"?"恢复原墙面 / 选墙漆":"恢复原地面 / 选材质";for(const m of catalog.filter(m=>m.category===type&&(type!=="floor"||floorKinds[m.materialId]))){const option=document.createElement("option");option.value=m.materialId;option.textContent=m.name||m.materialId;el.appendChild(option);}el.onchange=()=>{try{const name=apply(type,el.value);st.textContent=(window.HS_WORLD_CONTEXT.get()?.name||"")+" · "+name+" 已即时更新（本次打开有效）";}catch(e){st.textContent=e.message;lastContext=undefined;syncUI();}};}syncUI();}
+window.HS_SURFACE_FINISHES={partition,apply,get,syncUI,bindUI};
+})();
