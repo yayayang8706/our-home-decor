@@ -4,8 +4,8 @@
   "packedGlb": 103,
   "native": 88,
   "excludedAssets": 158,
-  "sourceFiles": 148,
-  "bytes": 159536528,
+  "sourceFiles": 149,
+  "bytes": 159655378,
   "files": [
     {
       "path": ".nojekyll",
@@ -68,6 +68,11 @@
       "sha256": "e5992656f3668f1f85964799ede40bd6cf7106a81c85777aadcefab40ed4076f"
     },
     {
+      "path": "runtime/design-layouts.mjs",
+      "bytes": 116611,
+      "sha256": "9f3678b7a026b8cd96cc8cf7a18f48aa273d085f342c5ab90a5b5e72b7b33116"
+    },
+    {
       "path": "runtime/landscape.js",
       "bytes": 2606,
       "sha256": "e87db6340bdd92700d9faef44fa54e207ea7bbec24fc79354e2d024e7d71529b"
@@ -99,8 +104,8 @@
     },
     {
       "path": "runtime/static-startup.js",
-      "bytes": 2679,
-      "sha256": "54413c891dc1db93e015f45f90e100656c17588101a66bf54eb87908399afcd1"
+      "bytes": 4918,
+      "sha256": "0df332e53eb944e1d124f853d2dfd3f58ff486d4d9186cb32a71d7c1686acd6f"
     },
     {
       "path": "runtime/surface-finishes.js",
