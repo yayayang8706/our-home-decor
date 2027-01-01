@@ -4,8 +4,8 @@
   "packedGlb": 103,
   "native": 88,
   "excludedAssets": 158,
-  "sourceFiles": 147,
-  "bytes": 159530624,
+  "sourceFiles": 148,
+  "bytes": 159536528,
   "files": [
     {
       "path": ".nojekyll",
@@ -18,9 +18,24 @@
       "sha256": "5b450c4a4d3b1bf3f910aecce4ad74d606753c9a271344f4ae5ad57e0369f2e6"
     },
     {
+      "path": "LICENSE_AUDIT.json",
+      "bytes": 641,
+      "sha256": "40a2a8924ae19c97c04da77b71aa878489b25da8d83e39c9da1b1d39d7d1b58a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1192,
+      "sha256": "51b999ade6a5b61eb0b3aafae3b752fa3f117dca7f119e393681c5ccf19f8301"
+    },
+    {
       "path": "building-data.js",
       "bytes": 280447,
       "sha256": "6469f0d7272f6aa91fd5e181d2093e89fe3bb5fc41dc53e3a76429d74a048a26"
+    },
+    {
+      "path": "diagnostic.html",
+      "bytes": 1955,
+      "sha256": "5982ae2101f088f35ff219506e86e5336f1cc720dd20ab689f25605452cb840c"
     },
     {
       "path": "ground-visual.js",
@@ -36,16 +51,6 @@
       "path": "index.html",
       "bytes": 3606486,
       "sha256": "e40cc9eaae76d3b867061c3bd2ddae3cafe57471bb18bb3c7e03f47ad1e47f42"
-    },
-    {
-      "path": "LICENSE_AUDIT.json",
-      "bytes": 641,
-      "sha256": "40a2a8924ae19c97c04da77b71aa878489b25da8d83e39c9da1b1d39d7d1b58a"
-    },
-    {
-      "path": "README.md",
-      "bytes": 1192,
-      "sha256": "51b999ade6a5b61eb0b3aafae3b752fa3f117dca7f119e393681c5ccf19f8301"
     },
     {
       "path": "runtime/asset-catalog.js",
@@ -79,8 +84,8 @@
     },
     {
       "path": "runtime/mobile-controls.js",
-      "bytes": 11898,
-      "sha256": "21f2f6abe09a4fdb4237e04c5c0c59d14a34d7f02b9964935158aa6997f7ecb1"
+      "bytes": 12038,
+      "sha256": "f0821a66bbcddc17676a1c056858fd1b8314d9eb9c346b084ab2b001324f09bb"
     },
     {
       "path": "runtime/screenshot.js",
@@ -118,14 +123,34 @@
       "sha256": "4f489898262fe33437e79c7b50a15b1aca2ef50e7e2d832c9a6047ca2c81c7c3"
     },
     {
-      "path": "studio/packed/models/anthurium_botany_01_30c38ab484fc.js",
-      "bytes": 2460310,
-      "sha256": "33142f32e97e12c767e0f57660cda38dd28cd694717f40aba206861e5317b075"
-    },
-    {
       "path": "studio/packed/models/ArmChair_01_0b0d8bfe0b5e.js",
       "bytes": 381710,
       "sha256": "786f70fb723a39e03802a3ebd61572033a8c4b44426a7a35e7e92b5212fbb8d1"
+    },
+    {
+      "path": "studio/packed/models/Shelf_01_07252e11686e.js",
+      "bytes": 183135,
+      "sha256": "ea9f64db7de7fd7fd78a7a0d0a26c2cc2e88877b7a19ea2f13660675fa48c5af"
+    },
+    {
+      "path": "studio/packed/models/Sofa_01_a61adc2ad647.js",
+      "bytes": 278682,
+      "sha256": "6a464de240de6c46d8cafa0141c383850c2f9b36d60b9a649939795b3fc609d2"
+    },
+    {
+      "path": "studio/packed/models/WoodenTable_01_bc9e978e0a9c.js",
+      "bytes": 231729,
+      "sha256": "e86b7d8a18289132c7944c773d67c33403d1f82a351ae00dffb9a9305cc5f811"
+    },
+    {
+      "path": "studio/packed/models/WoodenTable_02_0bafc74b6909.js",
+      "bytes": 233601,
+      "sha256": "fd570682d25e89a0d23d6ccacae0fa2eaa72624f25149f80c58b22b3e1b25395"
+    },
+    {
+      "path": "studio/packed/models/anthurium_botany_01_30c38ab484fc.js",
+      "bytes": 2460310,
+      "sha256": "33142f32e97e12c767e0f57660cda38dd28cd694717f40aba206861e5317b075"
     },
     {
       "path": "studio/packed/models/brass_vase_01_3a2f0026fa26.js",
@@ -513,11 +538,6 @@
       "sha256": "58671ad537d094dd77db93477c16fc6b2d6f8fdd4366773906b3bdc665ae14c6"
     },
     {
-      "path": "studio/packed/models/Shelf_01_07252e11686e.js",
-      "bytes": 183135,
-      "sha256": "ea9f64db7de7fd7fd78a7a0d0a26c2cc2e88877b7a19ea2f13660675fa48c5af"
-    },
-    {
       "path": "studio/packed/models/shrub_02_a_7002053fe267.js",
       "bytes": 404429,
       "sha256": "9cfec9e9aefff5052b340dac02b499a77f757e2e841907ff2f533a3d4f4f2a11"
@@ -551,11 +571,6 @@
       "path": "studio/packed/models/small_wooden_table_01_3805921007c8.js",
       "bytes": 220604,
       "sha256": "13cbb7e50fbacf6d0a550f8bd2bd4d58e5f4750dd13ff57dfa9dd295f043f21b"
-    },
-    {
-      "path": "studio/packed/models/Sofa_01_a61adc2ad647.js",
-      "bytes": 278682,
-      "sha256": "6a464de240de6c46d8cafa0141c383850c2f9b36d60b9a649939795b3fc609d2"
     },
     {
       "path": "studio/packed/models/sofa_02_e0dd007dfaea.js",
@@ -621,16 +636,6 @@
       "path": "studio/packed/models/wooden_stool_02_e3fdb4107e2f.js",
       "bytes": 566218,
       "sha256": "4745d3d4e48d73aa740a5b31967a38da57e7a03d9f00b25cffd1a5bcb0f2b49c"
-    },
-    {
-      "path": "studio/packed/models/WoodenTable_01_bc9e978e0a9c.js",
-      "bytes": 231729,
-      "sha256": "e86b7d8a18289132c7944c773d67c33403d1f82a351ae00dffb9a9305cc5f811"
-    },
-    {
-      "path": "studio/packed/models/WoodenTable_02_0bafc74b6909.js",
-      "bytes": 233601,
-      "sha256": "fd570682d25e89a0d23d6ccacae0fa2eaa72624f25149f80c58b22b3e1b25395"
     },
     {
       "path": "studio/packed/textures/beam_oak_aged_arm_647cdb1b7a92.js",
@@ -729,8 +734,8 @@
     },
     {
       "path": "ui-responsive.css",
-      "bytes": 8440,
-      "sha256": "3abd1f0d6b142ebe88b49cdfd23f5538bab60113bd674f084292248928591b63"
+      "bytes": 12249,
+      "sha256": "aa334b2e86291975d54ef3f883a068de7c7b5867bc0f79ea3f53f5b4f2c10e9b"
     },
     {
       "path": "world-context.js",

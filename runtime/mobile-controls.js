@@ -1,5 +1,5 @@
 (()=>{"use strict";
-const $el=id=>document.getElementById(id),mobileQuery=window.matchMedia("(max-width:760px), (pointer:coarse) and (max-width:900px)");
+const $el=id=>document.getElementById(id),mobileQuery=window.matchMedia("(max-width:760px), (pointer:coarse) and (max-width:900px), (orientation:landscape) and (pointer:coarse) and (max-height:600px), (orientation:landscape) and (max-width:1024px) and (max-height:500px)");
 function mk(tag,id,text){const e=document.createElement(tag);if(id)e.id=id;if(text!=null)e.textContent=text;return e;}
 function button(id,text,fn){const b=mk("button",id,text);b.type="button";if(fn)b.addEventListener("click",fn);return b;}
 function init(){
