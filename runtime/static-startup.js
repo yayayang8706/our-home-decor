@@ -4,7 +4,7 @@ window.HS_REFERENCE_DESIGN=null;
 window.HS_STATIC_READY=import("./browser-storage.mjs").then(async({BrowserStorageAdapter,baselineWorld,validateSnapshot})=>{
  let timer;
  try{
-  const {referenceDesign}=await Promise.race([import("./design-layouts.mjs"),new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('参考设计读取超时')),20000)})]);
+  let referenceDesign;for(let attempt=0;attempt<2;attempt++){try{({referenceDesign}=await Promise.race([import("./design-layouts.mjs"+(attempt?"?retry=1":"")),new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('参考设计读取超时')),15000)})]));break}catch(e){if(attempt)throw e;await new Promise(r=>setTimeout(r,400))}finally{clearTimeout(timer)}}
   const checked=validateSnapshot(baselineWorld(baseline),referenceDesign);
   for(const k of ['layouts','groundLayouts'])baseline[k]=Object.fromEntries(Object.entries(checked[k]).map(([id,v])=>[id,v.items]));
   window.HS_REFERENCE_DESIGN=checked;

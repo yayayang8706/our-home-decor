@@ -81,3 +81,5 @@ body.hs-responsive-ready #hs-furniture-status{display:block;white-space:normal;o
  body.hs-responsive-ready #pad button{height:44px!important;min-height:44px!important;touch-action:none}
  body.hs-responsive-ready .status{left:max(7px,env(safe-area-inset-left))!important;bottom:7px!important;max-width:calc(100% - 145px)!important;font-size:11px!important}
 }
+
+@media (orientation:landscape) and (pointer:coarse) and (max-height:600px), (orientation:landscape) and (max-width:1024px) and (max-height:500px){body.hs-responsive-ready #hs-toolbar-v2{width:calc(100vw - max(6px,env(safe-area-inset-left)) - max(6px,env(safe-area-inset-right)))!important;max-width:100%!important;min-width:0!important;box-sizing:border-box!important}}

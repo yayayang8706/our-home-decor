@@ -33,7 +33,7 @@ function rebuild(){if(!moving8)sunlight();
  
  }
 if(mode==='walk'&&selected&&groups[selected])extra.push(...walkSelectionEdges(groups[selected]));else if(mode==='walk'&&selectedSurface){const so=model.objects.find(o=>o.id===selectedSurface);if(so)extra.push(...walkSelectionEdges([so]));}
-let data=[],map=new Map();ensureVisibleCC0Assets();ensureVisibleWallTextures();refreshWallTextureButtons();for(let o of [...model.objects,...extra]){if(!visible(o))continue;
+let data=[],map=new Map();if(window.HS_QUEUE_VISIBLE_ASSETS)window.HS_QUEUE_VISIBLE_ASSETS();else ensureVisibleCC0Assets();ensureVisibleWallTextures();refreshWallTextureButtons();for(let o of [...model.objects,...extra]){if(!visible(o))continue;
  if(o.center&&['furniture','wall','stair'].includes(o.category)&&o.mat!==5&&!o.name.includes('地毯')){
  let [x,y,z]=o.center,[w,h,t]=o.size;if(y-h/2-(o.level-1)*3.6<.63){
  ctx.fillStyle=o.category==='wall'?'#969696':'#b6b6b6';ctx.shadowColor='#0008';ctx.shadowBlur=13;ctx.shadowOffsetY=4;ctx.fillRect((x-w/2)*50,(z-t/2+(o.level-1)*13)*50,w*50,t*50);ctx.shadowBlur=0;ctx.shadowOffsetY=0;ctx.shadowColor='transparent'}}
