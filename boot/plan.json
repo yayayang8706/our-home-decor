@@ -1,9 +1,9 @@
 {
-  "version": "de5f6f048c5ddc5fdad1",
+  "version": "e8b0b5c480cadf68ac2e",
   "app": {
     "path": "boot/app.html",
-    "bytes": 84525,
-    "sha256": "826adc8e933bd0c5231fb68febe42de01e79b177e1216c6d3df84c9ad115bf65"
+    "bytes": 96941,
+    "sha256": "1eadf302dc7223d41164fd99dc10960849feae360689abba06ce519883683748"
   },
   "parts": [
     {
@@ -110,8 +110,8 @@
     },
     {
       "path": "boot/inline-31.js",
-      "bytes": 3523,
-      "sha256": "20d0228bd1b1729ecae9e3de25bf617a6352a93c1371745158ead6e01a0b762f",
+      "bytes": 4025,
+      "sha256": "d6bb98df89b53b677c3679731910c9e03c4acb2bd8c1501533d423a4ef475446",
       "attr": " id=\"hs-furniture-drawer-script\""
     },
     {
@@ -140,8 +140,8 @@
     },
     {
       "path": "runtime/asset-catalog.js",
-      "bytes": 2750,
-      "sha256": "1f8a22803d78568243edb5a555cbef5bb787ec422634a2b92ddb1c1f7948cc4c",
+      "bytes": 3366,
+      "sha256": "a706339350253236de44e24ceabeaf50671210ba3096a67b0d753857dff76c34",
       "attr": ""
     },
     {
@@ -196,6 +196,12 @@
       "path": "runtime/mobile-boot-ui.js",
       "bytes": 2146,
       "sha256": "8314ad7fb5f7b98ad0541bb34e57a0db193813973766e2f7bfc766c9894fed5d",
+      "attr": ""
+    },
+    {
+      "path": "runtime/landscape-ui.js",
+      "bytes": 6527,
+      "sha256": "f4a1226c0c5e05ee35ecdb13ecc65f39e664341429b732f10cc71399e55dcc6e",
       "attr": ""
     }
   ]

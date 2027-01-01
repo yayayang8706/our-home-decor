@@ -1,0 +1,1707 @@
+{
+  "version": 1,
+  "assets": {
+    "plant.rose_climbing_trellis": {
+      "src": "studio/thumbnails/plant.rose_climbing_trellis.webp",
+      "kind": "existing-model-render",
+      "bytes": 3564,
+      "sha256": "fdbf4c40a7727bbacd76bc5d4b5f9c06130d659f129294c02f0bc1fe07455025",
+      "sourceSha256": "48e24ae29872303b9021056b91c9fe011d66b4286d6948e8326f50a6c5b603db",
+      "license": "CC-BY 4.0",
+      "credit": "Zacxophone · Sketchfab"
+    },
+    "plant.rose_bush_dark_red": {
+      "src": "studio/thumbnails/plant.rose_bush_dark_red.webp",
+      "kind": "existing-model-render",
+      "bytes": 3176,
+      "sha256": "19347c91c8ffb378c1965915c339934b818388ca2d9278bc9e79f20c46d55ab4",
+      "sourceSha256": "0be637eb0533f626d769edf72418b300374a20cac2bffff3d5ea6403d8452501",
+      "license": "CC-BY 4.0",
+      "credit": "RosticOstafi · Sketchfab"
+    },
+    "plant.clematis_sweet_autumn_white": {
+      "src": "studio/thumbnails/plant.clematis_sweet_autumn_white.webp",
+      "kind": "existing-model-render",
+      "bytes": 2608,
+      "sha256": "885e52c788e92e5c4f8d67eebd0f4c4720d0bd9093fc394b883a7d64559d09a6",
+      "sourceSha256": "2d7a59832f34f316be5423cfc8f24bffdab21fc4392c639bcd533595fa7a4af7",
+      "license": "CC0 1.0",
+      "credit": "ffish.asia / floraZia.com · Sketchfab"
+    },
+    "plant.clematis_purple_bush": {
+      "src": "studio/thumbnails/plant.clematis_purple_bush.webp",
+      "kind": "existing-model-render",
+      "bytes": 2132,
+      "sha256": "853d9a7c6ce2a7c42e011389a5dfb5385db01e4239f0b4e1fa24e87830227cf4",
+      "sourceSha256": "da6e72e8344c59384c0fb89458517994b849361fd0e49c071a223d6e1232e713",
+      "license": "CC-BY 4.0",
+      "credit": "jdipierro · Sketchfab"
+    },
+    "soft.dining_chair_02": {
+      "src": "studio/thumbnails/soft.dining_chair_02.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 970,
+      "sha256": "61207c1407d420d3dcd81a6bee0aca2ab126c1c67a7faa521098af6e59ee615b",
+      "modelGlbSha256": "bd4acbc8b86d62129d9e922291a59f46110d8f2cd323c245536f018159a64300",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/dining_chair_02.glb",
+      "bounds": [
+        0.4335707724094391,
+        0.9733776897192001,
+        0.5764201134443283
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_wisteria-tree": {
+      "src": "studio/thumbnails/soft.mint_wisteria-tree.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1882,
+      "sha256": "93f7d39deed76b586fd0dd5cb780e291daf9757a514b26353cf148a5135af56a",
+      "modelGlbSha256": "e895540882404036358a75a03850d9cfe1ea0f053c7f9c0561346ec9277d7b9a",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_wisteria-tree.glb",
+      "bounds": [
+        1.8841502935410002,
+        1.651262278866,
+        1.818481623724
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_flowering-hydrangea-shrub": {
+      "src": "studio/thumbnails/soft.mint_flowering-hydrangea-shrub.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 2530,
+      "sha256": "dc32e7e38334b3ec8acd8dd7d85ccedb4b36066da1dc2368e949c5d6e73470bb",
+      "modelGlbSha256": "4bd689b3feb96980e88e5eb37ffb09eb41beb5cf941c68658ed359c00d06212e",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_flowering-hydrangea-shrub.glb",
+      "bounds": [
+        1.88196309539,
+        1.790114988466,
+        1.8903863514269998
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "plant.climbing_rose_pink": {
+      "src": "studio/thumbnails/plant.climbing_rose_pink.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 2104,
+      "sha256": "403073cd67b3d14c806d7e7a14526c640bbc43a5e3884c01ab19667f39a94288",
+      "modelGlbSha256": "89e579c73c65e601c83a8ece1b4bad3b98fe6063fbd3c14e0a209dc5884b5326",
+      "license": "CC0 1.0",
+      "credit": "HomeStudio 原创生成",
+      "modelFile": "models/plant.climbing_rose_pink.glb",
+      "bounds": [
+        1.9927555918693542,
+        2.38464848510921,
+        1.2223967611789703
+      ],
+      "meshes": 3,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.potted_plant_02": {
+      "src": "studio/thumbnails/soft.potted_plant_02.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 2090,
+      "sha256": "30127c601a3a06af9a80279e2ba110453df26d4f7906875a2127234442f018f5",
+      "modelGlbSha256": "6c028a9af00f26c6282038f19f84ef038808338739d9f55686da70bae3e9395e",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/potted_plant_02.glb",
+      "bounds": [
+        0.7011570334434509,
+        0.8411787391305552,
+        0.6573865756508894
+      ],
+      "meshes": 3,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.ArmChair_01": {
+      "src": "studio/thumbnails/soft.ArmChair_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1504,
+      "sha256": "098ebce7d1768fa059e81dcd4ea6810375169155b37d178f72f3f29ba62154d1",
+      "modelGlbSha256": "a5b3611f23bdc8d4e99ec02f9b58abeadb0903037c7e36aecfbe43fa71092b6b",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/ArmChair_01.glb",
+      "bounds": [
+        0.8484309017658234,
+        1.065087635157397,
+        0.7657602727413177
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_lemongrass-plant": {
+      "src": "studio/thumbnails/soft.mint_lemongrass-plant.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 2126,
+      "sha256": "b9da376d55818435bf8d66272af85f8d4c798ce9d169e7ef7466e82024133830",
+      "modelGlbSha256": "f8710f5cdacadbf254ecdb18d32c5927aabdb40d5925e904fba3a5c97da72f74",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_lemongrass-plant.glb",
+      "bounds": [
+        1.233070703744,
+        1.900950158976,
+        1.234927213696
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_olive-tree": {
+      "src": "studio/thumbnails/soft.mint_olive-tree.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1680,
+      "sha256": "eb3a56c86b1f042fb5914be864d56d2e08b29006ae8ca261822c1c8d563086a3",
+      "modelGlbSha256": "2e91f48e03a497449fc901a3a03bdf4ed1dee449ccb630ce209e2456f52539f4",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_olive-tree.glb",
+      "bounds": [
+        1.635245280144,
+        1.786729586808,
+        1.588894790344
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_potted-mint-plant": {
+      "src": "studio/thumbnails/soft.mint_potted-mint-plant.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 2516,
+      "sha256": "b47ed7e7aa47538877a50db5a656a6cdd46a75a319f7b51a405c01ad14cea193",
+      "modelGlbSha256": "2e2a5a4aab6fcfe0bebbf42dbd2f80bf0ced2495fc1efe142050ef89096e2485",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_potted-mint-plant.glb",
+      "bounds": [
+        1.761625545962,
+        1.8939960178169999,
+        1.7634752643459999
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_potted-pink-hydrangea": {
+      "src": "studio/thumbnails/soft.mint_potted-pink-hydrangea.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1800,
+      "sha256": "6e53a04fc02d6e71823ba37c71524f3feb80ed171c64e239ac8686aca47d6b69",
+      "modelGlbSha256": "8b0db104d048307f99099ed264f705d7dd675aaeb1d805f4541e2416ddb3dfa0",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_potted-pink-hydrangea.glb",
+      "bounds": [
+        1.580301277917,
+        1.908031235619,
+        1.49190503133
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.pachira_aquatica_01_d": {
+      "src": "studio/thumbnails/soft.pachira_aquatica_01_d.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1914,
+      "sha256": "9a3e6b33b3e76bff4e07eb1d2b275a1726e29e7b5a93ee2135d7801c10bdef5f",
+      "modelGlbSha256": "079a2eb34f7136510c454ba3d28509e11cd82258e0f734264209a525bdb05f01",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/pachira_aquatica_01_d.glb",
+      "bounds": [
+        1.0544601082801819,
+        1.9020075518637896,
+        0.9970420300960541
+      ],
+      "meshes": 2,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.wicker_basket_01": {
+      "src": "studio/thumbnails/soft.wicker_basket_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 2010,
+      "sha256": "37394ef8375751041182d622503c79ce22441c3798e16ae7779fc04a15c25da1",
+      "modelGlbSha256": "67101ec8475eeac9cda3539bad52dde6bce3503e521a7d1b0c4e572d12ac0262",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/wicker_basket_01.glb",
+      "bounds": [
+        0.3832242637872696,
+        0.11742293369024992,
+        0.29501520097255707
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.dining_table": {
+      "src": "studio/thumbnails/soft.dining_table.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1328,
+      "sha256": "7f94da19107f5e025ff305d65a88c35c97e2ab08bc8a11bed00e3be429861b8b",
+      "modelGlbSha256": "5fadccf25d6067311b5cdd2eb810006e630e0c553a94cc6d5b10bddb2de68efb",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/dining_table.glb",
+      "bounds": [
+        2.255895972251892,
+        0.876989221200347,
+        1.3902360200881958
+      ],
+      "meshes": 2,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_pampas-grass-plant": {
+      "src": "studio/thumbnails/soft.mint_pampas-grass-plant.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1490,
+      "sha256": "07053f0f89f3d0c2ccec79ff12e4f52a77bc2ca6c351b4fb77dca4760819e751",
+      "modelGlbSha256": "c43094fe3fc0a47f84b081d9668080abe35367422e75dacf5dc24facc15c4b93",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_pampas-grass-plant.glb",
+      "bounds": [
+        1.126015858098,
+        1.886828045742,
+        1.259267402316
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.modern_wooden_cabinet": {
+      "src": "studio/thumbnails/soft.modern_wooden_cabinet.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1194,
+      "sha256": "07b7c8c1d95ebae18f0b42268e2ff11cf2e63ea8927a80a2b4e59399aafe847f",
+      "modelGlbSha256": "bc89d26c5f2caa7dcc471427cfff1dfb7a4d9c3b24cd535abae545b5cc74b9a2",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/modern_wooden_cabinet.glb",
+      "bounds": [
+        2.4400004148483276,
+        0.6801425069570541,
+        0.5200000107288361
+      ],
+      "meshes": 3,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.potted_plant_04": {
+      "src": "studio/thumbnails/soft.potted_plant_04.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1488,
+      "sha256": "885dc44408de564e082dbca03a0492cf8778f8eaa74b39d8da2b69a517df89eb",
+      "modelGlbSha256": "478fd033c1bddb632cd0858cf93bd68886c8ece619c90aa9812c157a157b57c4",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/potted_plant_04.glb",
+      "bounds": [
+        0.16788632422685623,
+        0.2674576655845158,
+        0.18475142866373062
+      ],
+      "meshes": 4,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.side_table_01": {
+      "src": "studio/thumbnails/soft.side_table_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 2250,
+      "sha256": "174c25c0f680443c5cdfb10d7b3dad413841e56cbdb879cd9bb8a0ec040626e8",
+      "modelGlbSha256": "67d5fbb59f4b8ac68d059e6334fcb2483b3cf3eb9e18a3c7093bb6f8ee9f2ca2",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/side_table_01.glb",
+      "bounds": [
+        0.5500000715255737,
+        0.5506622816901654,
+        0.45000001788139343
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "finish.mint_climbing-ivy-vine": {
+      "src": "studio/thumbnails/finish.mint_climbing-ivy-vine.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1666,
+      "sha256": "3fab8fc4c9e3757635fcbba0187ee17f8109524e3b7ab56fed6f493557a57aa2",
+      "modelGlbSha256": "20f1520d6d895988bec402f1c7cce8e1fcb608f686cb0e4b3214f0ee2c4d0a6e",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_climbing-ivy-vine.glb",
+      "bounds": [
+        1.048379725533,
+        1.866710688339,
+        0.31220089642
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "finish.mint_magenta-bougainvillea-plant": {
+      "src": "studio/thumbnails/finish.mint_magenta-bougainvillea-plant.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 2612,
+      "sha256": "76dda4d07bd1a76665d864e6b96a24b92a2844e76e033e39f9982815c2eb6271",
+      "modelGlbSha256": "584f953d1901a47c8f8676a5262d3a5a11c688dcdf4cb53f5e977ce365574282",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_magenta-bougainvillea-plant.glb",
+      "bounds": [
+        1.861036254875,
+        1.723745763523,
+        1.8619454634269998
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.anthurium_botany_01": {
+      "src": "studio/thumbnails/soft.anthurium_botany_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 970,
+      "sha256": "f4c6eea665f5b8e2028bbb75f409c9211763fb1f57800133c976f5cbc7c7a22e",
+      "modelGlbSha256": "eb858b87660997ee2960e15a83930c7b63ed9ddda5cea25dbb6de5a4ca123538",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/anthurium_botany_01.glb",
+      "bounds": [
+        2.7960692942142487,
+        0.4996843384578824,
+        1.7977513819932938
+      ],
+      "meshes": 6,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.calathea_orbifolia_01": {
+      "src": "studio/thumbnails/soft.calathea_orbifolia_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 746,
+      "sha256": "ad24598ca680abb929fdbe6e34233c0f7a5d8a254b2d8b5166238b09e12579a1",
+      "modelGlbSha256": "d666475861addd63328be522e16f3faef4ed6aa1b2e1780818163ec67db151e5",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/calathea_orbifolia_01.glb",
+      "bounds": [
+        2.491507440805435,
+        0.4242942640557885,
+        1.1935922279953957
+      ],
+      "meshes": 5,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.ceramic_vase_01": {
+      "src": "studio/thumbnails/soft.ceramic_vase_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 566,
+      "sha256": "36c2b381ab786a60544b67d7416db880dc2a3ff5c9155158a5c6f0bfec2754ca",
+      "modelGlbSha256": "41516f542f28cd5d2d8a346b04176b37f902c54aad31cdcb01e083e7d4007c07",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/ceramic_vase_01.glb",
+      "bounds": [
+        0.20363447070121765,
+        0.40026828937698156,
+        0.20363633334636688
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.coffee_table_round_01": {
+      "src": "studio/thumbnails/soft.coffee_table_round_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1810,
+      "sha256": "6cafd3ddda15a2c97fb6a3bfcc69203469cb2132f660ada36eded6074a2bbf03",
+      "modelGlbSha256": "fca09cf9d9d1bf774b57590733b21e2d598c1d60fe6012d1b1594ec04103bb48",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/coffee_table_round_01.glb",
+      "bounds": [
+        1.3013009428977966,
+        0.4910094439983368,
+        1.3013015985488892
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.fern_02": {
+      "src": "studio/thumbnails/soft.fern_02.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1138,
+      "sha256": "3feb829cb5d8a2283b4fc66814b327515c2fc09abfc360e57a8edf9b44d6534e",
+      "modelGlbSha256": "5ebab39dd2f9cdfaaba1584eedc2f109848e1f1c648f9dfffc3ae42051775e44",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/fern_02.glb",
+      "bounds": [
+        1.9725297689437866,
+        0.4276947118341923,
+        1.7240276038646698
+      ],
+      "meshes": 4,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_blue-hydrangea-flower": {
+      "src": "studio/thumbnails/soft.mint_blue-hydrangea-flower.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1760,
+      "sha256": "839e5f9760c3eeffc55421dd8c1d07430075e6dd1c932475f1f70301d4dd4b88",
+      "modelGlbSha256": "9607d38d6542cff1d7a5e66e10ef653ec2f078ec885b3eab38991ab3d5e98e68",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_blue-hydrangea-flower.glb",
+      "bounds": [
+        1.5358060807979999,
+        1.873360957614,
+        1.4407830108
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.pachira_aquatica_01_a": {
+      "src": "studio/thumbnails/soft.pachira_aquatica_01_a.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1654,
+      "sha256": "5e81288e33804a22d2eb72f24b9c1e53da565048b2fbf599038551c9c03321de",
+      "modelGlbSha256": "7b91f408c80a3be36d0b16714fee2022ce9621fe29821ebccc9042eac479c23e",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/pachira_aquatica_01_a.glb",
+      "bounds": [
+        0.7439081370830536,
+        1.3015092927962542,
+        0.6465187966823578
+      ],
+      "meshes": 2,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.potted_plant_01": {
+      "src": "studio/thumbnails/soft.potted_plant_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1686,
+      "sha256": "c8817cec222eb15c70f449adf235124c179d102a28b98cea3622895677f10795",
+      "modelGlbSha256": "d37536dd131d53b662be7120962eb709cd602afad6022e1afb678171b3c38838",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/potted_plant_01.glb",
+      "bounds": [
+        0.5873871296644211,
+        1.3501639960852199,
+        0.6335648000240326
+      ],
+      "meshes": 4,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.shrub_02_a": {
+      "src": "studio/thumbnails/soft.shrub_02_a.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1554,
+      "sha256": "b2f5dd0f821891d3124ab0ae4711e9104ad35e734f1e33dd2014a44176cfae55",
+      "modelGlbSha256": "e049e685160dc1b1ce87ac838f0fffa021dcf6e286b758c23fd9e63c6ce85520",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/shrub_02_a.glb",
+      "bounds": [
+        1.312005430825253,
+        1.6889772733376955,
+        1.6410069502735865
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.shrub_02_d": {
+      "src": "studio/thumbnails/soft.shrub_02_d.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1228,
+      "sha256": "2fad8f01a0e221c49d70cf7f897b124849cab1a1f8b39dfcc5151b79245543f6",
+      "modelGlbSha256": "5ee4e71f145318c6d33eec9f64d3a77aa7bb7c47d6ac6ebd182c6f790e39c51d",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/shrub_02_d.glb",
+      "bounds": [
+        1.080237795914132,
+        1.2292378661981231,
+        1.0980038653004003
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.sofa_03": {
+      "src": "studio/thumbnails/soft.sofa_03.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1610,
+      "sha256": "15cf30e933601ea399a1551fe914debcc63568530d255619f177dac90047e2fd",
+      "modelGlbSha256": "5ba35dfb32e23a8c2750e0d1dbdde03092a71e89e1246aca9d2bda09fef0029b",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/sofa_03.glb",
+      "bounds": [
+        2.73117733001709,
+        1.1182640366605483,
+        0.9250842034816742
+      ],
+      "meshes": 2,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.wild_rooibos_bush": {
+      "src": "studio/thumbnails/soft.wild_rooibos_bush.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1126,
+      "sha256": "9f2f3cfb16eec0ed0d7c4f9e955acdea0ae0ee66f616178b78e370ce2b199072",
+      "modelGlbSha256": "827342f17c64d2f8dc2b3ed6eef5a059db4a96b05c93d6666ecb82195c28ca80",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/wild_rooibos_bush.glb",
+      "bounds": [
+        2.2731721483380003,
+        0.540993603514,
+        0.843195211222
+      ],
+      "meshes": 3,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.wooden_lantern_01": {
+      "src": "studio/thumbnails/soft.wooden_lantern_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1286,
+      "sha256": "e48256a7e2ab8586bd480b595ea7f8e16cc272a7ccec0e91b3976e070e18af0a",
+      "modelGlbSha256": "4973ed6eb31ca5421e193b11d5a6e2270fd7035b415c951d06597f8b5482873e",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/wooden_lantern_01.glb",
+      "bounds": [
+        0.22104809433221817,
+        0.5301365606719628,
+        0.23472442105412483
+      ],
+      "meshes": 5,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "finish.hanging_picture_frame_01": {
+      "src": "studio/thumbnails/finish.hanging_picture_frame_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 794,
+      "sha256": "f73b91db84c2c27adfc8d1f21e59dc02f98a67b45dece2e00de65eac288c4b24",
+      "modelGlbSha256": "c897f7200269309ffe3c797e2b8e3b74712e1245b170389b4d6c193d3109068a",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/hanging_picture_frame_01.glb",
+      "bounds": [
+        0.593999981880188,
+        0.840999960899353,
+        0.01574931560753612
+      ],
+      "meshes": 2,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "finish.mint_full-length-floor-mirror": {
+      "src": "studio/thumbnails/finish.mint_full-length-floor-mirror.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 968,
+      "sha256": "ac6e02d34fc684a45a70220926292414fc9d0c308d56d197949b83a13d24ccdc",
+      "modelGlbSha256": "78abe46c2a9b12874463a254152dba0e9dc4e0505fc79af1a76ccbdcc8d0b3e4",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_full-length-floor-mirror.glb",
+      "bounds": [
+        0.62579816925,
+        1.8936925391250001,
+        0.477266464875
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "finish.mint_heated-towel-radiator": {
+      "src": "studio/thumbnails/finish.mint_heated-towel-radiator.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1516,
+      "sha256": "a506ae453c277c12a3c35de3e3941a8d21e7db7c07103c49b56ba095bfcfa9be",
+      "modelGlbSha256": "45e35f9253cc991fd6bcd18305c7472cf8f4d371bfa1285fc35ee63686d4b8a1",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_heated-towel-radiator.glb",
+      "bounds": [
+        0.998067899079,
+        1.911767378769,
+        0.321836930394
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "finish.mint_wall-mounted-toilet": {
+      "src": "studio/thumbnails/finish.mint_wall-mounted-toilet.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 916,
+      "sha256": "4d7ad4a968d14c35f0a4c1f5d3f10fd9fddf0a8c890225c1ddf19572de7e5d66",
+      "modelGlbSha256": "c839fd92f156f9999136438aadd8abcb7f38dbf76f36b8b410f0ee237c85f2d4",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_wall-mounted-toilet.glb",
+      "bounds": [
+        1.421370640327,
+        1.446317098303,
+        1.892119541763
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "finish.painted_wooden_nightstand": {
+      "src": "studio/thumbnails/finish.painted_wooden_nightstand.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1410,
+      "sha256": "287b87274dfbc5b3f5b8fc42249dc8a7acf181834b60b803134dd48e2201f45d",
+      "modelGlbSha256": "2e5b3afb7828176310d50ae62301822994da0af79f00bc9f86e10efa5c7f38d8",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/painted_wooden_nightstand.glb",
+      "bounds": [
+        0.5045645833015442,
+        0.6155209708555738,
+        0.5087160021066666
+      ],
+      "meshes": 2,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "finish.wall_clock": {
+      "src": "studio/thumbnails/finish.wall_clock.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 2422,
+      "sha256": "fc0c1c6e799483f4df5897152b956f7ad99e92e9c1b53902eb64779222e292e5",
+      "modelGlbSha256": "e4ab5f648de144e50b72b82c1d9183c3ed28d335ffbdcebd06dcf6ecb414f250",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/wall_clock.glb",
+      "bounds": [
+        0.3204909861087799,
+        0.3204909861087799,
+        0.03540470421092934
+      ],
+      "meshes": 4,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "kitchen.fridge_french_door_steel": {
+      "src": "studio/thumbnails/kitchen.fridge_french_door_steel.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 688,
+      "sha256": "f8b126d46fbd0dbe94c225241fd7b5e7db391b5048a1520f47f3db47051ba15a",
+      "modelGlbSha256": "e9f5fbfd8b62936222cdda4868718960994dce86a9c78ad33846d42282f2685b",
+      "license": "CC0 1.0",
+      "credit": "mint.gg（CC0 1.0）",
+      "modelFile": "models/kitchen.fridge_french_door_steel.glb",
+      "bounds": [
+        0.9013075828552246,
+        1.9214999675750732,
+        0.7916145920753479
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "kitchen.fridge_retro_cream": {
+      "src": "studio/thumbnails/kitchen.fridge_retro_cream.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 752,
+      "sha256": "b65e7eecaa2d6e16cfd1c2fbd9c149b01cf5ebc1b26cbd335d7df3c7b9772b2e",
+      "modelGlbSha256": "6532664937813a213eedb08cdf4c67e1bee359f2e193c131847ee2ae8516d8dc",
+      "license": "CC0 1.0",
+      "credit": "grab3d.com（CC0 1.0）",
+      "modelFile": "models/kitchen.fridge_retro_cream.glb",
+      "bounds": [
+        0.6000000238418579,
+        1.5,
+        0.7013252973556519
+      ],
+      "meshes": 3,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "kitchen.fridge_top_freezer_white": {
+      "src": "studio/thumbnails/kitchen.fridge_top_freezer_white.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 634,
+      "sha256": "35ff8cf6c6f2ed5efd24c5e1ebe1d52509dd4c7229a1037c967f890f2eb81966",
+      "modelGlbSha256": "25f583e7f503775225ffbe6c91b3130a2d1209208597eed53ba8edf7759bcd0d",
+      "license": "CC0 1.0",
+      "credit": "mint.gg（CC0 1.0）",
+      "modelFile": "models/kitchen.fridge_top_freezer_white.glb",
+      "bounds": [
+        0.8462856411933899,
+        1.910965919494629,
+        0.896125853061676
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "plant.clematis_purple": {
+      "src": "studio/thumbnails/plant.clematis_purple.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1230,
+      "sha256": "9ca85826ae3cd2fd7eb1c482fb98cb424993137ec0f52b641cbe5f3902505535",
+      "modelGlbSha256": "2b4130f7b3a7f6f48402f5fa92199adcb7b2372b40662582db31c938f2b05bb6",
+      "license": "CC0 1.0",
+      "credit": "HomeStudio 原创生成",
+      "modelFile": "models/plant.clematis_purple.glb",
+      "bounds": [
+        0.9736702740192413,
+        2.4375887606292963,
+        0.3738525062799454
+      ],
+      "meshes": 3,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "plant.clematis_white": {
+      "src": "studio/thumbnails/plant.clematis_white.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1282,
+      "sha256": "bfa24ee6b616b5be1783d06a7853684fed8ad984cb6d348eeed74fcba32ec612",
+      "modelGlbSha256": "dc9c827f68303e6db64e54bd363c0a65976e604f42a22f5c3c5442b0c3a70098",
+      "license": "CC0 1.0",
+      "credit": "HomeStudio 原创生成",
+      "modelFile": "models/plant.clematis_white.glb",
+      "bounds": [
+        1.0155163705348969,
+        2.607279360294342,
+        0.46955224871635437
+      ],
+      "meshes": 3,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "plant.climbing_rose_red": {
+      "src": "studio/thumbnails/plant.climbing_rose_red.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 2260,
+      "sha256": "9cb15f177e64d59f818b58c27c9e68dfdd9a05d785237982baf871d75fc30f85",
+      "modelGlbSha256": "f9f2adda66010de269e67cea64d7faf92352cd40b5557e2a5c3b84e4ec049e0d",
+      "license": "CC0 1.0",
+      "credit": "HomeStudio 原创生成",
+      "modelFile": "models/plant.climbing_rose_red.glb",
+      "bounds": [
+        2.3205825835466385,
+        2.506225739605725,
+        1.2212352752685547
+      ],
+      "meshes": 3,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.Shelf_01": {
+      "src": "studio/thumbnails/soft.Shelf_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1032,
+      "sha256": "c5372ff981924d78ccccfc57a529aa2fa47321e24461f672fe755da16e8cf2e3",
+      "modelGlbSha256": "3148b1d6f398511648480d44d93456eac124b1355d661b6131a27800567e2c19",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/Shelf_01.glb",
+      "bounds": [
+        1.003443717956543,
+        2.080310344696045,
+        0.2569795063869833
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.Sofa_01": {
+      "src": "studio/thumbnails/soft.Sofa_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1412,
+      "sha256": "7254058280ce94b48981f3b42d9d72d6020df3eff213948d632c37edd4fd5dd5",
+      "modelGlbSha256": "28490ac95969778d758ae7c4744a5eaa16ebfeefa7e278e7217a2d0b977f4ef0",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/Sofa_01.glb",
+      "bounds": [
+        1.5714675784111023,
+        0.796515051391907,
+        0.6580145359039307
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.WoodenTable_01": {
+      "src": "studio/thumbnails/soft.WoodenTable_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1630,
+      "sha256": "1add43f355d8b3cce81c0633dd6e624e8a9ae8a763fdca1665b14f1de7ff6b94",
+      "modelGlbSha256": "0b2ad7884b4cfb0480ea9378dd64d51a8fbc83029894f12e057297244609a89f",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/WoodenTable_01.glb",
+      "bounds": [
+        1.7996479272842407,
+        0.5488492709302584,
+        0.6571746468544006
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.WoodenTable_02": {
+      "src": "studio/thumbnails/soft.WoodenTable_02.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1312,
+      "sha256": "3e81b89c0e5e9b2b5ce689fe2417464423fa07ab275ed1c5da930677d89e6c87",
+      "modelGlbSha256": "3a67c8a4becd9bfca8d829580c628b6ea48b7ae8373e51f5796d214c7f9d18a6",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/WoodenTable_02.glb",
+      "bounds": [
+        0.30067646503448486,
+        0.4176570537537643,
+        0.30067646503448486
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.brass_vase_01": {
+      "src": "studio/thumbnails/soft.brass_vase_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 874,
+      "sha256": "542961ea92277ba7aebf317ad824313a00a4b34daabe7c86b416e0fef6fb2052",
+      "modelGlbSha256": "cfa901e5fa7c8ebd6cad96fce6053981bd484dbcfe50ae5ca417ca446460f53e",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/brass_vase_01.glb",
+      "bounds": [
+        0.2273191586136818,
+        0.6924719526432455,
+        0.22731918096542358
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.ceramic_pot": {
+      "src": "studio/thumbnails/soft.ceramic_pot.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 2042,
+      "sha256": "fb172601b33c775eb8ff59886febb5c6d867323d339723bd2ae49dc9c7d6c91f",
+      "modelGlbSha256": "152466897d211e642bee7df8462fc7d47723df8cde0c6ad7f919afa6f8d219c1",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/ceramic_pot.glb",
+      "bounds": [
+        0.6562502980232239,
+        0.37166545377112925,
+        0.5017523765563965
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.ceramic_vase_02": {
+      "src": "studio/thumbnails/soft.ceramic_vase_02.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 834,
+      "sha256": "fe0d923e2c38979e03dea7f031a88e513e1e551806136790e81cb749bb811aa2",
+      "modelGlbSha256": "8aae0cd184825c6ddb77f5b6ad22eb8754c6a23c604db1a15a49b9f9323c4d84",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/ceramic_vase_02.glb",
+      "bounds": [
+        0.21837973594665527,
+        0.3091848080512136,
+        0.21838171780109406
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.ceramic_vase_03": {
+      "src": "studio/thumbnails/soft.ceramic_vase_03.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 458,
+      "sha256": "0fd22e1e27c0c229557a5d4557ce8ccdd648452b3811e010c3fdd3557f23fba1",
+      "modelGlbSha256": "e7001272f76610c544a354c8cfdc28ad02021d442a690b0fd66408e39f6f9a26",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/ceramic_vase_03.glb",
+      "bounds": [
+        0.1122405156493187,
+        0.4143718169798376,
+        0.11223961040377617
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.ceramic_vase_04": {
+      "src": "studio/thumbnails/soft.ceramic_vase_04.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 722,
+      "sha256": "e9e210fb58f47abe18e3199670bd541eb76e88dd938c3e8dbed7d73c32c471bd",
+      "modelGlbSha256": "9822b013182c45856584f111ceaf45f91cd67e12d1812ab3147de5c55ee6b29e",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/ceramic_vase_04.glb",
+      "bounds": [
+        0.18112153559923172,
+        0.3419442092999816,
+        0.1811198815703392
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.drawer_cabinet": {
+      "src": "studio/thumbnails/soft.drawer_cabinet.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1984,
+      "sha256": "bb6fa5b652bcf426a8b87acf835a7625048643eea49a17e3ae311c8f7741ba4d",
+      "modelGlbSha256": "a0e02d24fdd4ea14f820d98a146435c7bdcb9c3c0cfd057d8e77339bfc0daddf",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/drawer_cabinet.glb",
+      "bounds": [
+        1.1410778760910034,
+        1.881253957748413,
+        0.48808470368385315
+      ],
+      "meshes": 5,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.folding_wooden_stool": {
+      "src": "studio/thumbnails/soft.folding_wooden_stool.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 2306,
+      "sha256": "76e0b53cf80b7a7d129197a2d30b7fb8e14b8c9caec9cee97671934545965f5b",
+      "modelGlbSha256": "e123b843c1644e5b44f58ce15c709ee1f02ac1e4ac3372c3b75b2d62434b90b1",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/folding_wooden_stool.glb",
+      "bounds": [
+        0.5278338193893433,
+        0.44196850061416626,
+        0.5470837950706482
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.hanging_picture_frame_02": {
+      "src": "studio/thumbnails/soft.hanging_picture_frame_02.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1922,
+      "sha256": "ac5392872d0f5c828f3a36aa288518157f7d9e1e4c4683103ddc66730f754415",
+      "modelGlbSha256": "a9baf33fdc15801b2dd10403d30ab95496aa242368ecd06c1efa6a4af0b0a31e",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/hanging_picture_frame_02.glb",
+      "bounds": [
+        0.7518134415149689,
+        0.4999999701976776,
+        0.03307514381594956
+      ],
+      "meshes": 2,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mid_century_lounge_chair": {
+      "src": "studio/thumbnails/soft.mid_century_lounge_chair.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1630,
+      "sha256": "cca82dd08715225a35e9ccd5958672b3400af2939751a1613a7e31bb8e2c54ee",
+      "modelGlbSha256": "e2cdc3bd2963c907a188efebba723ab7e7d10fb9235a86e5a4ca2a2d79e2c2e0",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/mid_century_lounge_chair.glb",
+      "bounds": [
+        1.0086143612861633,
+        1.1690847246776137,
+        1.190310776233673
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_bathroom-sink": {
+      "src": "studio/thumbnails/soft.mint_bathroom-sink.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 632,
+      "sha256": "81ad12babca391ccdfcbbc5d03cf07f24d8a7cc7a4b1070b1ade96adec566979",
+      "modelGlbSha256": "c153f0377a787e35c085b719a32bbbdc009e0488d704b6b9b9402e085d2b7e79",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_bathroom-sink.glb",
+      "bounds": [
+        1.3908849689260976,
+        1.900876124199,
+        0.8131196898240001
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_boxwood-hedge-section": {
+      "src": "studio/thumbnails/soft.mint_boxwood-hedge-section.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1604,
+      "sha256": "604e15f3a64dc28014bba6dfddd6e591d01e58653579499787d1cecda883e943",
+      "modelGlbSha256": "1aa12a2e62f5a4b945c8b695ebb3aed689f8091416485ef5f3a60618bb82e5d9",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_boxwood-hedge-section.glb",
+      "bounds": [
+        1.899693042237,
+        0.860039265963,
+        0.635897982276
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_chrome-bathroom-faucet": {
+      "src": "studio/thumbnails/soft.mint_chrome-bathroom-faucet.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 924,
+      "sha256": "65afbea2445bd806f75279c980785c5d2262444966f43585021c5c4ca71d5b8d",
+      "modelGlbSha256": "faf641ddcdd3a05f54df7db101f41cc3e13b7c5f01364b298b3aa192418affc4",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_chrome-bathroom-faucet.glb",
+      "bounds": [
+        1.31260317024,
+        1.898338430265,
+        1.59463672571
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_glass-shower-cabin": {
+      "src": "studio/thumbnails/soft.mint_glass-shower-cabin.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 612,
+      "sha256": "3df987542f1c1c9d7c76982fc45316a0a5f903bbdb49b3fe75a048d140ee936f",
+      "modelGlbSha256": "999ebde9167c406e1e5a5ff9289d7ae798f326be128c29283f15f0a3d58cc6b1",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_glass-shower-cabin.glb",
+      "bounds": [
+        0.95152791992,
+        1.8754670250299998,
+        0.91283489334
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_hanging-basket-plant": {
+      "src": "studio/thumbnails/soft.mint_hanging-basket-plant.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 2768,
+      "sha256": "5ab92f7631cfa2b4161802af72fb84e1acc142cc45ee585598f1d66d86bc352c",
+      "modelGlbSha256": "b4fd0910202887749a55fffa7b614fd362aaa3006efda6bab74e3da20ee53f1a",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_hanging-basket-plant.glb",
+      "bounds": [
+        0.9752557521492,
+        1.2408834255561,
+        0.9988872987996
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_italian-cypress-tree": {
+      "src": "studio/thumbnails/soft.mint_italian-cypress-tree.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1064,
+      "sha256": "015aaa1debaafb4320520ae2101c6e651cf505d61458c8f96271c5982305d7a0",
+      "modelGlbSha256": "e4270c42c43a1d8278725037fdd8b8625c2bf03b02e39f8aa3001ae6a2c47c3f",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_italian-cypress-tree.glb",
+      "bounds": [
+        0.6323857176,
+        1.89750461748,
+        0.64350458736
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_king-size-bed": {
+      "src": "studio/thumbnails/soft.mint_king-size-bed.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1492,
+      "sha256": "929707043fdba3fbe320f374af0c15f1860c01ee3941f2381f90fcea05146925",
+      "modelGlbSha256": "0536428dfc537ca9dfbf7f9839c4ceb763ea193007a22e10f768260d05f0cacc",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_king-size-bed.glb",
+      "bounds": [
+        1.82016966551,
+        1.161827675134,
+        1.897539906462
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_mattress": {
+      "src": "studio/thumbnails/soft.mint_mattress.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1124,
+      "sha256": "eef521286b55526453410778468463143a59e6099c7b67dfe8c7abe612d2d463",
+      "modelGlbSha256": "af0f2db370e9b9911bb8b57a5d41646bc9b1f5701ef6785e9c71c90909058360",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_mattress.glb",
+      "bounds": [
+        1.74595920444,
+        0.41002000776,
+        1.9061741734200002
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_modern-freestanding-bathtub": {
+      "src": "studio/thumbnails/soft.mint_modern-freestanding-bathtub.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 812,
+      "sha256": "233294520996384dd502c7623b9c3974d026f5b0045caf47f62e640cb96ed9bd",
+      "modelGlbSha256": "5893fb397d926fb5931aaffa017651d6e5119fcff8a2096e509fc96499d87562",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_modern-freestanding-bathtub.glb",
+      "bounds": [
+        1.9013100279539998,
+        0.6898240130719999,
+        0.96672847054
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_pedestal-bathroom-sink": {
+      "src": "studio/thumbnails/soft.mint_pedestal-bathroom-sink.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 604,
+      "sha256": "a70f103c66a89a810174f73ae05accece32effeac0369838a1253a8bfdd9ace6",
+      "modelGlbSha256": "c153f0377a787e35c085b719a32bbbdc009e0488d704b6b9b9402e085d2b7e79",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_pedestal-bathroom-sink.glb",
+      "bounds": [
+        1.191832970016,
+        1.900876124199,
+        0.8131196898240001
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_rain-shower-head": {
+      "src": "studio/thumbnails/soft.mint_rain-shower-head.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 820,
+      "sha256": "a8d129d5c50ac3ae97f10a9ad0982e8ddffe4468beddbc4d29eb02cc709b0e0e",
+      "modelGlbSha256": "52492efa30aaaf5d4571a3af042a0b0003da84f31c75f20b7767e94e50e6919f",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_rain-shower-head.glb",
+      "bounds": [
+        1.455368026918,
+        1.2162991401480001,
+        1.896690349614
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_stone-vessel-sink-bowl": {
+      "src": "studio/thumbnails/soft.mint_stone-vessel-sink-bowl.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 874,
+      "sha256": "6adda9c0d93beda46a3bbd0c1726cc711f5684468b82a791fdea0cc18fa47c47",
+      "modelGlbSha256": "cc6d4cb7abd66f682472319d0429ad60ad4982a2041cee086d1dd654b2d7940e",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_stone-vessel-sink-bowl.glb",
+      "bounds": [
+        0.48,
+        0.15,
+        0.38
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_upholstered-queen-bed": {
+      "src": "studio/thumbnails/soft.mint_upholstered-queen-bed.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1428,
+      "sha256": "70cfffbeaf5fd5297ea9c52925c2c148592e320f39286aed8e47e89d47933045",
+      "modelGlbSha256": "ec6fe4bf500905d70f900ed7899b9606bd9a45c536879109b400085db4a928e9",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_upholstered-queen-bed.glb",
+      "bounds": [
+        1.890586138392,
+        1.325376244332,
+        1.917149833206
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_white-porcelain-toilet": {
+      "src": "studio/thumbnails/soft.mint_white-porcelain-toilet.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 730,
+      "sha256": "f66dac2600016606e0a76e62e9f0ec290281fff8adcd977d69db561b711e6298",
+      "modelGlbSha256": "e1448428ca506b866d0870d7d02472991049fe5d2a3aa8130e71256e502751cd",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_white-porcelain-toilet.glb",
+      "bounds": [
+        0.928161375531,
+        1.908152568117,
+        1.663678891716
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_wooden-baby-crib": {
+      "src": "studio/thumbnails/soft.mint_wooden-baby-crib.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1306,
+      "sha256": "2755fab108ffdeb39aa211684f5fe12ba2ef51b8d579715a0f7543c617f1e8f8",
+      "modelGlbSha256": "600f6368a61b2da20ee2f54423254e843c79930190a7432b1c4a82508984ece3",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_wooden-baby-crib.glb",
+      "bounds": [
+        1.880659354752,
+        1.439278947072,
+        1.053688104576
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_wooden-bathroom-vanity": {
+      "src": "studio/thumbnails/soft.mint_wooden-bathroom-vanity.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1424,
+      "sha256": "6c9dbbe9e503293c53da8324a1745e16099e2f2a16ba1cc122913e82f9cb0858",
+      "modelGlbSha256": "88bd0c1bbd7c1619f63347a6e6566ba140e3842d4c0f6dec57bcf5ca8110f184",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_wooden-bathroom-vanity.glb",
+      "bounds": [
+        1.874988829235122,
+        1.921863549966,
+        0.94550572012
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_wooden-daybed": {
+      "src": "studio/thumbnails/soft.mint_wooden-daybed.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1756,
+      "sha256": "88d1fe993cc89920bea7678da75de17c055f4656596887e141fc2354a52b24c9",
+      "modelGlbSha256": "3eda1914cb4d6695bb0e6913f77b67d373266dedb6e6f229fd6f61979f19f7ec",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_wooden-daybed.glb",
+      "bounds": [
+        1.8961770702240002,
+        0.760068047376,
+        0.8445586328160001
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.mint_wooden-platform-bed": {
+      "src": "studio/thumbnails/soft.mint_wooden-platform-bed.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1294,
+      "sha256": "817e401e7e1061956935bbce1aaef7dba6521ec0d3e6d682801a5e4f7f943ea0",
+      "modelGlbSha256": "83cd0cea3339861b1290f0facccc28dae2bfbc79db756d2b59741fa273fe4e7f",
+      "license": "CC0 1.0",
+      "credit": "Mint (mint.gg)",
+      "modelFile": "models/mint_wooden-platform-bed.glb",
+      "bounds": [
+        1.925558686467,
+        0.8771558613870001,
+        1.911924748383
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.modern_ceiling_lamp_01": {
+      "src": "studio/thumbnails/soft.modern_ceiling_lamp_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 574,
+      "sha256": "fc66cb357ee8b20f3dc33d1e77d5da60e931a7ba99ff58bf2ced6fb54bc3a6cc",
+      "modelGlbSha256": "0f3834d984432d2eac956109e8e8e0215c8d7b92cc3a00aa47babbc4c01d839b",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/modern_ceiling_lamp_01.glb",
+      "bounds": [
+        0.4316493272781372,
+        0.9515514969825745,
+        0.4316607564687729
+      ],
+      "meshes": 3,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.modern_coffee_table_01": {
+      "src": "studio/thumbnails/soft.modern_coffee_table_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1514,
+      "sha256": "fcc159a0d9c6cafc5c5b8343a9d67325f5886471ed871b324925d621b14287f3",
+      "modelGlbSha256": "2823619619ea4449734b62a400b9be42efbcf315913fc5f7000396fbd218c9be",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/modern_coffee_table_01.glb",
+      "bounds": [
+        0.6000000238418579,
+        0.38999998569488525,
+        1.2018300294876099
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.modern_coffee_table_02": {
+      "src": "studio/thumbnails/soft.modern_coffee_table_02.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1472,
+      "sha256": "a40876a0bd017613de05c1b4bc8b0fc095f81779bc83c9b76a190fbe89a0aa90",
+      "modelGlbSha256": "721e2b6e798851e8abacccebfd000423d6998abdba19a9edb7faa697df598410",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/modern_coffee_table_02.glb",
+      "bounds": [
+        1.1991113424301147,
+        0.3692496716976166,
+        1.1996567845344543
+      ],
+      "meshes": 2,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.outdoor_table_chair_set_01": {
+      "src": "studio/thumbnails/soft.outdoor_table_chair_set_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 2642,
+      "sha256": "3e6c38fed6250989b000c019c4175a5568a1192c2fde4d17378084eb4e5e6137",
+      "modelGlbSha256": "c79bb9c0968d0e6035c2f986977d92540e337bf8da25289eb0a24f5a35108b30",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/outdoor_table_chair_set_01.glb",
+      "bounds": [
+        0.7416651475364862,
+        0.8585816156119108,
+        1.717319749339894
+      ],
+      "meshes": 3,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.pachira_aquatica_01_b": {
+      "src": "studio/thumbnails/soft.pachira_aquatica_01_b.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1916,
+      "sha256": "be0f0011392bb7ef72b6726f931d6d68f3bda9bbef6bb1bcb3ce5da7bf594c75",
+      "modelGlbSha256": "66f4f0de6bb3c07c1ea453d874a63510b19b238f3bbf0f43322914a6d7d83fed",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/pachira_aquatica_01_b.glb",
+      "bounds": [
+        0.5031452029943466,
+        0.7350474167615175,
+        0.607356920838356
+      ],
+      "meshes": 2,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.pachira_aquatica_01_c": {
+      "src": "studio/thumbnails/soft.pachira_aquatica_01_c.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 2406,
+      "sha256": "af81d6adab5b45a94835e80eaf22077c8468412447023bb321aa206863cd2c16",
+      "modelGlbSha256": "201e5b0ffe7425ea903fdd7135597b18abdeab86eb9068222f3c08dc64555b48",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/pachira_aquatica_01_c.glb",
+      "bounds": [
+        0.9752868711948395,
+        1.1490382479387335,
+        0.9236829876899719
+      ],
+      "meshes": 2,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.planter_box_01": {
+      "src": "studio/thumbnails/soft.planter_box_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1536,
+      "sha256": "822e4fead63c171b29c03a59cf83a09914abd50dfce13bd03687a829aaaaf040",
+      "modelGlbSha256": "cd6dc8a212f34ce9b6a44c8f6a314556673af4f1d19342b4be8cbb19724fc546",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/planter_box_01.glb",
+      "bounds": [
+        0.9126113951206207,
+        0.42496823612600565,
+        0.4136679768562317
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.planter_box_03": {
+      "src": "studio/thumbnails/soft.planter_box_03.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1856,
+      "sha256": "05bedfb750d485dceef31dad6eb52e1ac93c5d0be987a8c312843da0f2e89a80",
+      "modelGlbSha256": "7e700141189fb99a34925cfc1fc4151871dfeb6f85de6a6db01be610cd7e0e6b",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/planter_box_03.glb",
+      "bounds": [
+        0.9143069684505463,
+        0.8551032352806942,
+        0.6555436849594116
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.planter_pot_clay": {
+      "src": "studio/thumbnails/soft.planter_pot_clay.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1700,
+      "sha256": "1d0b24c0336eb9d87535d1d811a2dc8e8a6df9d3a2bdce7d35b4e88df8033aa0",
+      "modelGlbSha256": "64ec59b1d98803a796af60f21f93ca21a31176503bec44247cabca9338c4519d",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/planter_pot_clay.glb",
+      "bounds": [
+        0.2659967243671417,
+        0.22187034250237048,
+        0.2634630501270294
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.quiver_tree_01": {
+      "src": "studio/thumbnails/soft.quiver_tree_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 930,
+      "sha256": "e9bd7997280d95fa2c195808f18cdde4fb613378c3438d311ef43f9a193762bc",
+      "modelGlbSha256": "728fd6d1e8a9f310d7e2e6e1d4e55208f3ebd33d22a5042c620f85b17d4f68d1",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/quiver_tree_01.glb",
+      "bounds": [
+        1.1805943125560001,
+        2.715383493276,
+        0.967613308536
+      ],
+      "meshes": 2,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.quiver_tree_02": {
+      "src": "studio/thumbnails/soft.quiver_tree_02.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1500,
+      "sha256": "4e2ecb4f10d59a0e2f0917a6e06d46720ce511bbf7b0fa9f9ba55a35ba71c19c",
+      "modelGlbSha256": "38d730a19e3ed1e47a4a5da6bac5eff519d38c7cb34805f9df52c6d992522aa3",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/quiver_tree_02.glb",
+      "bounds": [
+        0.8700374416176,
+        1.4688606148002,
+        0.8805273819174
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.shrub_02_b": {
+      "src": "studio/thumbnails/soft.shrub_02_b.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1516,
+      "sha256": "6abbcb989cb4ab855f5c3c41df59cdf21cfb97acc4bbc508674f2c9ee31001aa",
+      "modelGlbSha256": "4c66780fcc8433fda36558a6c4769bc8cc4ea468337a47302ee352978fe3ac29",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/shrub_02_b.glb",
+      "bounds": [
+        1.1102343950703006,
+        1.5063126551675146,
+        1.2799167856814568
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.shrub_02_c": {
+      "src": "studio/thumbnails/soft.shrub_02_c.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1254,
+      "sha256": "2574a6c39ad69449ad3a02100d673d18a72d07a4b32f3f1e9a5362c62830f4a1",
+      "modelGlbSha256": "09955db9dbd092c74e8f9495f62185f65dc6356c1d3ddee953719bfb0d81ac8b",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/shrub_02_c.glb",
+      "bounds": [
+        1.7667787601610687,
+        1.3147666689065074,
+        2.2850624789320917
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.shrub_03": {
+      "src": "studio/thumbnails/soft.shrub_03.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 768,
+      "sha256": "52ae4328137599719e07092992c93c0c4b279d7ed0c539ad0674d81f0a8e3a5b",
+      "modelGlbSha256": "efd267427cde8b5ce71f621ff34e768aa6ce16e77c303fbade7641d629dcb70f",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/shrub_03.glb",
+      "bounds": [
+        1.366919405758381,
+        0.40278380597010255,
+        0.15120302885770798
+      ],
+      "meshes": 4,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.small_wooden_table_01": {
+      "src": "studio/thumbnails/soft.small_wooden_table_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1820,
+      "sha256": "55530bf36e95858188a5768a8b90ba09ee2c60d268b5cbc5576c701a120b7753",
+      "modelGlbSha256": "3984ade99bd55281fa34758ef052c5627ab09e565bdac4171b314c1ebfcd9592",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/small_wooden_table_01.glb",
+      "bounds": [
+        0.9161878228187561,
+        0.5330857671797276,
+        0.43996262550354004
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.sofa_02": {
+      "src": "studio/thumbnails/soft.sofa_02.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1022,
+      "sha256": "f8a65f3fa008861fbba216af5926f3440c83bba4799cbfd264d18c6fc5a6854e",
+      "modelGlbSha256": "ec3e12e3cc64ca2a87df5dc687ff57bc9f92d53056a0d36bee2c5f0ccdc90e26",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/sofa_02.glb",
+      "bounds": [
+        1.8071673512458801,
+        0.7094889283180237,
+        0.8177513778209686
+      ],
+      "meshes": 2,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.standing_picture_frame_01": {
+      "src": "studio/thumbnails/soft.standing_picture_frame_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1480,
+      "sha256": "70537ea7b400b9ccfff06eb7cf3bacc80c939de62bf07b0eda98fa48693f4e58",
+      "modelGlbSha256": "b03dc06368938951ccc115ad82b3bd05d010fb349780636a77ae5670499db789",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/standing_picture_frame_01.glb",
+      "bounds": [
+        0.1002768725156784,
+        0.24965811520814896,
+        0.2007998526096344
+      ],
+      "meshes": 2,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.throw_pillows_01": {
+      "src": "studio/thumbnails/soft.throw_pillows_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 2612,
+      "sha256": "7553b5dbe2c92ffa42650e96d5b27a546be0a3fae2e678b044f7393dcafafdb2",
+      "modelGlbSha256": "7a4bdf2312e82cc03f23fd672ecaf4c0060973b7f8da1415b4f916cb5f2bf3f2",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/throw_pillows_01.glb",
+      "bounds": [
+        0.9400650532965764,
+        0.4501592620377952,
+        0.45186097984792933
+      ],
+      "meshes": 2,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.vintage_wooden_drawer_01": {
+      "src": "studio/thumbnails/soft.vintage_wooden_drawer_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1856,
+      "sha256": "3dd428e1ba98d5370d1fd5e79a99c74bdf1ff6bfdc8375004ecc0c150f99d287",
+      "modelGlbSha256": "d3b228726fa473ddcfbef52f0d8e525773cbecfb47f77a3afc7a0acba73c4528",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/vintage_wooden_drawer_01.glb",
+      "bounds": [
+        1.7151139974594116,
+        1.090839296579361,
+        1.0069128721952438
+      ],
+      "meshes": 7,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.wicker_basket_02": {
+      "src": "studio/thumbnails/soft.wicker_basket_02.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 2038,
+      "sha256": "233191fc5ac1018f26d7f07b0ac3315373c776955eb2f3f16070bdf19b466df8",
+      "modelGlbSha256": "e7ec78390d3ae86f6d7f072c1afef05a8a9a926b90891535f25a792e0a829459",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/wicker_basket_02.glb",
+      "bounds": [
+        0.34691686945035877,
+        0.2004578558553476,
+        0.2544505510348839
+      ],
+      "meshes": 2,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.wooden_bookshelf_worn": {
+      "src": "studio/thumbnails/soft.wooden_bookshelf_worn.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1776,
+      "sha256": "ec73492a0ce0b7be9b403fb56770493028a263ac36a104772e83bf341af0aeb5",
+      "modelGlbSha256": "9662c7edcc4b024e000159b385a88d3f3c97d0091305b73715dd95f1b7553c6d",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/wooden_bookshelf_worn.glb",
+      "bounds": [
+        1.37395179271698,
+        2.063442051410675,
+        0.5813020169734955
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.wooden_stool_01": {
+      "src": "studio/thumbnails/soft.wooden_stool_01.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 1872,
+      "sha256": "d854419b73fb18ba90e91a07f74bb3566b7b187fd2a97427df5dda9d73c922cf",
+      "modelGlbSha256": "aea037c59156c532214794f95761d165e02899042a12e4bfaa7af1a82155cbb8",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/wooden_stool_01.glb",
+      "bounds": [
+        0.4253551661968231,
+        0.43735266576914,
+        0.44236281514167786
+      ],
+      "meshes": 1,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    },
+    "soft.wooden_stool_02": {
+      "src": "studio/thumbnails/soft.wooden_stool_02.webp",
+      "kind": "generated-from-public-model",
+      "bytes": 2484,
+      "sha256": "ea29fe1f2110442945b3e5c42b09a3a7f0838dbf09eb513224a86aebf0084095",
+      "modelGlbSha256": "1b5cae912e1742791805eea9e3d1ab708d0f0ebd7f9c408f1627b7971a9a9d25",
+      "license": "CC0 1.0",
+      "credit": "Poly Haven",
+      "modelFile": "models/wooden_stool_02.glb",
+      "bounds": [
+        0.2651771306991577,
+        0.18192848344915546,
+        0.18312730640172958
+      ],
+      "meshes": 2,
+      "sourceCommit": "6b941404e4ba7425723bebfc7d66f744a73f3180"
+    }
+  }
+}

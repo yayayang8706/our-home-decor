@@ -1,0 +1,12 @@
+# Existing model render previews
+
+Four original thumbnails were locally generated from the actual Sketchfab/Objaverse original models, documented in the original studio README (software raster render at 256x256). Public and local model packs match byte-for-byte. Images downsampled/padded to WebP 96x96; no external website render reused. For CC-BY retain source model author/license links and note derivative thumbnail conversion as below. 
+
+- plant.rose_climbing_trellis; Zacxophone · Sketchfab; CC-BY 4.0; 256px local software model render → 96px WebP; source SHA256 48e24ae29872303b9021056b91c9fe011d66b4286d6948e8326f50a6c5b603db; artifact SHA256 fdbf4c40a7727bbacd76bc5d4b5f9c06130d659f129294c02f0bc1fe07455025
+- plant.rose_bush_dark_red; RosticOstafi · Sketchfab; CC-BY 4.0; 256px local software model render → 96px WebP; source SHA256 0be637eb0533f626d769edf72418b300374a20cac2bffff3d5ea6403d8452501; artifact SHA256 19347c91c8ffb378c1965915c339934b818388ca2d9278bc9e79f20c46d55ab4
+- plant.clematis_sweet_autumn_white; ffish.asia / floraZia.com · Sketchfab; CC0 1.0; 256px local software model render → 96px WebP; source SHA256 2d7a59832f34f316be5423cfc8f24bffdab21fc4392c639bcd533595fa7a4af7; artifact SHA256 885e52c788e92e5c4f8d67eebd0f4c4720d0bd9093fc394b883a7d64559d09a6
+- plant.clematis_purple_bush; jdipierro · Sketchfab; CC-BY 4.0; 256px local software model render → 96px WebP; source SHA256 da6e72e8344c59384c0fb89458517994b849361fd0e49c071a223d6e1232e713; artifact SHA256 853d9a7c6ce2a7c42e011389a5dfb5385db01e4239f0b4e1fa24e87830227cf4
+
+Poly Haven website examples are explicitly not CC0 assets (https://polyhaven.com/license §4). Other source images not proven as locally-generated were excluded even when model itself is under CC0. Public source attribution already in ATTRIBUTION.md; keep it.
+## Additional public-model previews
+98 additional 96x96 WebP thumbnails were generated offline from the exact already-whitelisted public GLB model data in commit 6b941404e4ba7425723bebfc7d66f744a73f3180. These are rendered previews, not downloaded website screenshots. The runtime/asset-thumbnails.json mapping records the corresponding asset ID, GLB SHA-256, thumbnail SHA-256, source license, and credit. Four pre-existing licensed model-render previews were retained. Assets lacking a verified preview retain a name placeholder. Original CC-BY attribution and license links remain in ATTRIBUTION.md.

@@ -4,8 +4,8 @@
   "packedGlb": 103,
   "native": 88,
   "excludedAssets": 158,
-  "sourceFiles": 243,
-  "bytes": 163494614,
+  "sourceFiles": 348,
+  "bytes": 163752994,
   "files": [
     {
       "path": ".nojekyll",
@@ -18,9 +18,24 @@
       "sha256": "e5ef75495b84b4e65488736fc8396b442e487234fd02575a9e43ad4aa739c33a"
     },
     {
+      "path": "LICENSE_AUDIT.json",
+      "bytes": 641,
+      "sha256": "40a2a8924ae19c97c04da77b71aa878489b25da8d83e39c9da1b1d39d7d1b58a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1798,
+      "sha256": "3c2a9053dcc5e951d03feaf004534b4771ddd77737eb3b02c24b2896c79efcf2"
+    },
+    {
+      "path": "THUMBNAIL_ATTRIBUTION.md",
+      "bytes": 2443,
+      "sha256": "98810ead9cb6dafb94556301ce1e77b2ea72cbdf05afd864dac382635d1c57b6"
+    },
+    {
       "path": "boot/app.html",
-      "bytes": 84525,
-      "sha256": "826adc8e933bd0c5231fb68febe42de01e79b177e1216c6d3df84c9ad115bf65"
+      "bytes": 96941,
+      "sha256": "1eadf302dc7223d41164fd99dc10960849feae360689abba06ce519883683748"
     },
     {
       "path": "boot/inline-1.js",
@@ -79,8 +94,8 @@
     },
     {
       "path": "boot/inline-31.js",
-      "bytes": 3523,
-      "sha256": "20d0228bd1b1729ecae9e3de25bf617a6352a93c1371745158ead6e01a0b762f"
+      "bytes": 4025,
+      "sha256": "d6bb98df89b53b677c3679731910c9e03c4acb2bd8c1501533d423a4ef475446"
     },
     {
       "path": "boot/inline-8.js",
@@ -94,8 +109,8 @@
     },
     {
       "path": "boot/plan.json",
-      "bytes": 6045,
-      "sha256": "c02a93b12cd05e584844bb99dd2eb4b768194167d78b1cb0532c8c6f2cc7c83a"
+      "bytes": 6222,
+      "sha256": "a6ed2166dc24a740f9793aad7a876e836cf1efef0360953792915efe34a85187"
     },
     {
       "path": "boot/static-startup.js",
@@ -124,23 +139,18 @@
     },
     {
       "path": "index.html",
-      "bytes": 9911,
-      "sha256": "1792b7f8e84f0d2368c705d3eb88065cb28306f7ecd54e501f800cf034825e03"
-    },
-    {
-      "path": "LICENSE_AUDIT.json",
-      "bytes": 641,
-      "sha256": "40a2a8924ae19c97c04da77b71aa878489b25da8d83e39c9da1b1d39d7d1b58a"
-    },
-    {
-      "path": "README.md",
-      "bytes": 1798,
-      "sha256": "3c2a9053dcc5e951d03feaf004534b4771ddd77737eb3b02c24b2896c79efcf2"
+      "bytes": 10045,
+      "sha256": "286f528dbf94aa0e04c65104b0afd0855077688281408911b3786b5956051ee7"
     },
     {
       "path": "runtime/asset-catalog.js",
-      "bytes": 2750,
-      "sha256": "1f8a22803d78568243edb5a555cbef5bb787ec422634a2b92ddb1c1f7948cc4c"
+      "bytes": 3366,
+      "sha256": "a706339350253236de44e24ceabeaf50671210ba3096a67b0d753857dff76c34"
+    },
+    {
+      "path": "runtime/asset-thumbnails.json",
+      "bytes": 67158,
+      "sha256": "8aa550c51f8c7c11c8b09346391834fb1829c28e2ed5fc95a4076621ab67af4b"
     },
     {
       "path": "runtime/browser-storage.mjs",
@@ -156,6 +166,11 @@
       "path": "runtime/design-layouts.mjs",
       "bytes": 116611,
       "sha256": "9f3678b7a026b8cd96cc8cf7a18f48aa273d085f342c5ab90a5b5e72b7b33116"
+    },
+    {
+      "path": "runtime/landscape-ui.js",
+      "bytes": 6527,
+      "sha256": "f4a1226c0c5e05ee35ecdb13ecc65f39e664341429b732f10cc71399e55dcc6e"
     },
     {
       "path": "runtime/landscape.js",
@@ -283,14 +298,34 @@
       "sha256": "36a19cebbaf67ea923621f1dac84a279528b8f46f62d8309f1ce379165d15013"
     },
     {
-      "path": "studio/packed/models/anthurium_botany_01_30c38ab484fc.js",
-      "bytes": 2460310,
-      "sha256": "33142f32e97e12c767e0f57660cda38dd28cd694717f40aba206861e5317b075"
-    },
-    {
       "path": "studio/packed/models/ArmChair_01_0b0d8bfe0b5e.js",
       "bytes": 381710,
       "sha256": "786f70fb723a39e03802a3ebd61572033a8c4b44426a7a35e7e92b5212fbb8d1"
+    },
+    {
+      "path": "studio/packed/models/Shelf_01_07252e11686e.js",
+      "bytes": 183135,
+      "sha256": "ea9f64db7de7fd7fd78a7a0d0a26c2cc2e88877b7a19ea2f13660675fa48c5af"
+    },
+    {
+      "path": "studio/packed/models/Sofa_01_a61adc2ad647.js",
+      "bytes": 278682,
+      "sha256": "6a464de240de6c46d8cafa0141c383850c2f9b36d60b9a649939795b3fc609d2"
+    },
+    {
+      "path": "studio/packed/models/WoodenTable_01_bc9e978e0a9c.js",
+      "bytes": 231729,
+      "sha256": "e86b7d8a18289132c7944c773d67c33403d1f82a351ae00dffb9a9305cc5f811"
+    },
+    {
+      "path": "studio/packed/models/WoodenTable_02_0bafc74b6909.js",
+      "bytes": 233601,
+      "sha256": "fd570682d25e89a0d23d6ccacae0fa2eaa72624f25149f80c58b22b3e1b25395"
+    },
+    {
+      "path": "studio/packed/models/anthurium_botany_01_30c38ab484fc.js",
+      "bytes": 2460310,
+      "sha256": "33142f32e97e12c767e0f57660cda38dd28cd694717f40aba206861e5317b075"
     },
     {
       "path": "studio/packed/models/brass_vase_01_3a2f0026fa26.js",
@@ -678,11 +713,6 @@
       "sha256": "58671ad537d094dd77db93477c16fc6b2d6f8fdd4366773906b3bdc665ae14c6"
     },
     {
-      "path": "studio/packed/models/Shelf_01_07252e11686e.js",
-      "bytes": 183135,
-      "sha256": "ea9f64db7de7fd7fd78a7a0d0a26c2cc2e88877b7a19ea2f13660675fa48c5af"
-    },
-    {
       "path": "studio/packed/models/shrub_02_a_7002053fe267.js",
       "bytes": 404429,
       "sha256": "9cfec9e9aefff5052b340dac02b499a77f757e2e841907ff2f533a3d4f4f2a11"
@@ -716,11 +746,6 @@
       "path": "studio/packed/models/small_wooden_table_01_3805921007c8.js",
       "bytes": 220604,
       "sha256": "13cbb7e50fbacf6d0a550f8bd2bd4d58e5f4750dd13ff57dfa9dd295f043f21b"
-    },
-    {
-      "path": "studio/packed/models/Sofa_01_a61adc2ad647.js",
-      "bytes": 278682,
-      "sha256": "6a464de240de6c46d8cafa0141c383850c2f9b36d60b9a649939795b3fc609d2"
     },
     {
       "path": "studio/packed/models/sofa_02_e0dd007dfaea.js",
@@ -786,16 +811,6 @@
       "path": "studio/packed/models/wooden_stool_02_e3fdb4107e2f.js",
       "bytes": 566218,
       "sha256": "4745d3d4e48d73aa740a5b31967a38da57e7a03d9f00b25cffd1a5bcb0f2b49c"
-    },
-    {
-      "path": "studio/packed/models/WoodenTable_01_bc9e978e0a9c.js",
-      "bytes": 231729,
-      "sha256": "e86b7d8a18289132c7944c773d67c33403d1f82a351ae00dffb9a9305cc5f811"
-    },
-    {
-      "path": "studio/packed/models/WoodenTable_02_0bafc74b6909.js",
-      "bytes": 233601,
-      "sha256": "fd570682d25e89a0d23d6ccacae0fa2eaa72624f25149f80c58b22b3e1b25395"
     },
     {
       "path": "studio/packed/textures/beam_oak_aged_arm_647cdb1b7a92.js",
@@ -886,6 +901,516 @@
       "path": "studio/packed/textures/lamp_linen_shade_nor_1089db39bcee.js",
       "bytes": 1222509,
       "sha256": "d0b04996b93a27b16d5e21cba6ee498781049370b52747cf1f9591f7914d6ae9"
+    },
+    {
+      "path": "studio/thumbnails/finish.hanging_picture_frame_01.webp",
+      "bytes": 794,
+      "sha256": "f73b91db84c2c27adfc8d1f21e59dc02f98a67b45dece2e00de65eac288c4b24"
+    },
+    {
+      "path": "studio/thumbnails/finish.mint_climbing-ivy-vine.webp",
+      "bytes": 1666,
+      "sha256": "3fab8fc4c9e3757635fcbba0187ee17f8109524e3b7ab56fed6f493557a57aa2"
+    },
+    {
+      "path": "studio/thumbnails/finish.mint_full-length-floor-mirror.webp",
+      "bytes": 968,
+      "sha256": "ac6e02d34fc684a45a70220926292414fc9d0c308d56d197949b83a13d24ccdc"
+    },
+    {
+      "path": "studio/thumbnails/finish.mint_heated-towel-radiator.webp",
+      "bytes": 1516,
+      "sha256": "a506ae453c277c12a3c35de3e3941a8d21e7db7c07103c49b56ba095bfcfa9be"
+    },
+    {
+      "path": "studio/thumbnails/finish.mint_magenta-bougainvillea-plant.webp",
+      "bytes": 2612,
+      "sha256": "76dda4d07bd1a76665d864e6b96a24b92a2844e76e033e39f9982815c2eb6271"
+    },
+    {
+      "path": "studio/thumbnails/finish.mint_wall-mounted-toilet.webp",
+      "bytes": 916,
+      "sha256": "4d7ad4a968d14c35f0a4c1f5d3f10fd9fddf0a8c890225c1ddf19572de7e5d66"
+    },
+    {
+      "path": "studio/thumbnails/finish.painted_wooden_nightstand.webp",
+      "bytes": 1410,
+      "sha256": "287b87274dfbc5b3f5b8fc42249dc8a7acf181834b60b803134dd48e2201f45d"
+    },
+    {
+      "path": "studio/thumbnails/finish.wall_clock.webp",
+      "bytes": 2422,
+      "sha256": "fc0c1c6e799483f4df5897152b956f7ad99e92e9c1b53902eb64779222e292e5"
+    },
+    {
+      "path": "studio/thumbnails/kitchen.fridge_french_door_steel.webp",
+      "bytes": 688,
+      "sha256": "f8b126d46fbd0dbe94c225241fd7b5e7db391b5048a1520f47f3db47051ba15a"
+    },
+    {
+      "path": "studio/thumbnails/kitchen.fridge_retro_cream.webp",
+      "bytes": 752,
+      "sha256": "b65e7eecaa2d6e16cfd1c2fbd9c149b01cf5ebc1b26cbd335d7df3c7b9772b2e"
+    },
+    {
+      "path": "studio/thumbnails/kitchen.fridge_top_freezer_white.webp",
+      "bytes": 634,
+      "sha256": "35ff8cf6c6f2ed5efd24c5e1ebe1d52509dd4c7229a1037c967f890f2eb81966"
+    },
+    {
+      "path": "studio/thumbnails/plant.clematis_purple.webp",
+      "bytes": 1230,
+      "sha256": "9ca85826ae3cd2fd7eb1c482fb98cb424993137ec0f52b641cbe5f3902505535"
+    },
+    {
+      "path": "studio/thumbnails/plant.clematis_purple_bush.webp",
+      "bytes": 2132,
+      "sha256": "853d9a7c6ce2a7c42e011389a5dfb5385db01e4239f0b4e1fa24e87830227cf4"
+    },
+    {
+      "path": "studio/thumbnails/plant.clematis_sweet_autumn_white.webp",
+      "bytes": 2608,
+      "sha256": "885e52c788e92e5c4f8d67eebd0f4c4720d0bd9093fc394b883a7d64559d09a6"
+    },
+    {
+      "path": "studio/thumbnails/plant.clematis_white.webp",
+      "bytes": 1282,
+      "sha256": "bfa24ee6b616b5be1783d06a7853684fed8ad984cb6d348eeed74fcba32ec612"
+    },
+    {
+      "path": "studio/thumbnails/plant.climbing_rose_pink.webp",
+      "bytes": 2104,
+      "sha256": "403073cd67b3d14c806d7e7a14526c640bbc43a5e3884c01ab19667f39a94288"
+    },
+    {
+      "path": "studio/thumbnails/plant.climbing_rose_red.webp",
+      "bytes": 2260,
+      "sha256": "9cb15f177e64d59f818b58c27c9e68dfdd9a05d785237982baf871d75fc30f85"
+    },
+    {
+      "path": "studio/thumbnails/plant.rose_bush_dark_red.webp",
+      "bytes": 3176,
+      "sha256": "19347c91c8ffb378c1965915c339934b818388ca2d9278bc9e79f20c46d55ab4"
+    },
+    {
+      "path": "studio/thumbnails/plant.rose_climbing_trellis.webp",
+      "bytes": 3564,
+      "sha256": "fdbf4c40a7727bbacd76bc5d4b5f9c06130d659f129294c02f0bc1fe07455025"
+    },
+    {
+      "path": "studio/thumbnails/soft.ArmChair_01.webp",
+      "bytes": 1504,
+      "sha256": "098ebce7d1768fa059e81dcd4ea6810375169155b37d178f72f3f29ba62154d1"
+    },
+    {
+      "path": "studio/thumbnails/soft.Shelf_01.webp",
+      "bytes": 1032,
+      "sha256": "c5372ff981924d78ccccfc57a529aa2fa47321e24461f672fe755da16e8cf2e3"
+    },
+    {
+      "path": "studio/thumbnails/soft.Sofa_01.webp",
+      "bytes": 1412,
+      "sha256": "7254058280ce94b48981f3b42d9d72d6020df3eff213948d632c37edd4fd5dd5"
+    },
+    {
+      "path": "studio/thumbnails/soft.WoodenTable_01.webp",
+      "bytes": 1630,
+      "sha256": "1add43f355d8b3cce81c0633dd6e624e8a9ae8a763fdca1665b14f1de7ff6b94"
+    },
+    {
+      "path": "studio/thumbnails/soft.WoodenTable_02.webp",
+      "bytes": 1312,
+      "sha256": "3e81b89c0e5e9b2b5ce689fe2417464423fa07ab275ed1c5da930677d89e6c87"
+    },
+    {
+      "path": "studio/thumbnails/soft.anthurium_botany_01.webp",
+      "bytes": 970,
+      "sha256": "f4c6eea665f5b8e2028bbb75f409c9211763fb1f57800133c976f5cbc7c7a22e"
+    },
+    {
+      "path": "studio/thumbnails/soft.brass_vase_01.webp",
+      "bytes": 874,
+      "sha256": "542961ea92277ba7aebf317ad824313a00a4b34daabe7c86b416e0fef6fb2052"
+    },
+    {
+      "path": "studio/thumbnails/soft.calathea_orbifolia_01.webp",
+      "bytes": 746,
+      "sha256": "ad24598ca680abb929fdbe6e34233c0f7a5d8a254b2d8b5166238b09e12579a1"
+    },
+    {
+      "path": "studio/thumbnails/soft.ceramic_pot.webp",
+      "bytes": 2042,
+      "sha256": "fb172601b33c775eb8ff59886febb5c6d867323d339723bd2ae49dc9c7d6c91f"
+    },
+    {
+      "path": "studio/thumbnails/soft.ceramic_vase_01.webp",
+      "bytes": 566,
+      "sha256": "36c2b381ab786a60544b67d7416db880dc2a3ff5c9155158a5c6f0bfec2754ca"
+    },
+    {
+      "path": "studio/thumbnails/soft.ceramic_vase_02.webp",
+      "bytes": 834,
+      "sha256": "fe0d923e2c38979e03dea7f031a88e513e1e551806136790e81cb749bb811aa2"
+    },
+    {
+      "path": "studio/thumbnails/soft.ceramic_vase_03.webp",
+      "bytes": 458,
+      "sha256": "0fd22e1e27c0c229557a5d4557ce8ccdd648452b3811e010c3fdd3557f23fba1"
+    },
+    {
+      "path": "studio/thumbnails/soft.ceramic_vase_04.webp",
+      "bytes": 722,
+      "sha256": "e9e210fb58f47abe18e3199670bd541eb76e88dd938c3e8dbed7d73c32c471bd"
+    },
+    {
+      "path": "studio/thumbnails/soft.coffee_table_round_01.webp",
+      "bytes": 1810,
+      "sha256": "6cafd3ddda15a2c97fb6a3bfcc69203469cb2132f660ada36eded6074a2bbf03"
+    },
+    {
+      "path": "studio/thumbnails/soft.dining_chair_02.webp",
+      "bytes": 970,
+      "sha256": "61207c1407d420d3dcd81a6bee0aca2ab126c1c67a7faa521098af6e59ee615b"
+    },
+    {
+      "path": "studio/thumbnails/soft.dining_table.webp",
+      "bytes": 1328,
+      "sha256": "7f94da19107f5e025ff305d65a88c35c97e2ab08bc8a11bed00e3be429861b8b"
+    },
+    {
+      "path": "studio/thumbnails/soft.drawer_cabinet.webp",
+      "bytes": 1984,
+      "sha256": "bb6fa5b652bcf426a8b87acf835a7625048643eea49a17e3ae311c8f7741ba4d"
+    },
+    {
+      "path": "studio/thumbnails/soft.fern_02.webp",
+      "bytes": 1138,
+      "sha256": "3feb829cb5d8a2283b4fc66814b327515c2fc09abfc360e57a8edf9b44d6534e"
+    },
+    {
+      "path": "studio/thumbnails/soft.folding_wooden_stool.webp",
+      "bytes": 2306,
+      "sha256": "76e0b53cf80b7a7d129197a2d30b7fb8e14b8c9caec9cee97671934545965f5b"
+    },
+    {
+      "path": "studio/thumbnails/soft.hanging_picture_frame_02.webp",
+      "bytes": 1922,
+      "sha256": "ac5392872d0f5c828f3a36aa288518157f7d9e1e4c4683103ddc66730f754415"
+    },
+    {
+      "path": "studio/thumbnails/soft.mid_century_lounge_chair.webp",
+      "bytes": 1630,
+      "sha256": "cca82dd08715225a35e9ccd5958672b3400af2939751a1613a7e31bb8e2c54ee"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_bathroom-sink.webp",
+      "bytes": 632,
+      "sha256": "81ad12babca391ccdfcbbc5d03cf07f24d8a7cc7a4b1070b1ade96adec566979"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_blue-hydrangea-flower.webp",
+      "bytes": 1760,
+      "sha256": "839e5f9760c3eeffc55421dd8c1d07430075e6dd1c932475f1f70301d4dd4b88"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_boxwood-hedge-section.webp",
+      "bytes": 1604,
+      "sha256": "604e15f3a64dc28014bba6dfddd6e591d01e58653579499787d1cecda883e943"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_chrome-bathroom-faucet.webp",
+      "bytes": 924,
+      "sha256": "65afbea2445bd806f75279c980785c5d2262444966f43585021c5c4ca71d5b8d"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_flowering-hydrangea-shrub.webp",
+      "bytes": 2530,
+      "sha256": "dc32e7e38334b3ec8acd8dd7d85ccedb4b36066da1dc2368e949c5d6e73470bb"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_glass-shower-cabin.webp",
+      "bytes": 612,
+      "sha256": "3df987542f1c1c9d7c76982fc45316a0a5f903bbdb49b3fe75a048d140ee936f"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_hanging-basket-plant.webp",
+      "bytes": 2768,
+      "sha256": "5ab92f7631cfa2b4161802af72fb84e1acc142cc45ee585598f1d66d86bc352c"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_italian-cypress-tree.webp",
+      "bytes": 1064,
+      "sha256": "015aaa1debaafb4320520ae2101c6e651cf505d61458c8f96271c5982305d7a0"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_king-size-bed.webp",
+      "bytes": 1492,
+      "sha256": "929707043fdba3fbe320f374af0c15f1860c01ee3941f2381f90fcea05146925"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_lemongrass-plant.webp",
+      "bytes": 2126,
+      "sha256": "b9da376d55818435bf8d66272af85f8d4c798ce9d169e7ef7466e82024133830"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_mattress.webp",
+      "bytes": 1124,
+      "sha256": "eef521286b55526453410778468463143a59e6099c7b67dfe8c7abe612d2d463"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_modern-freestanding-bathtub.webp",
+      "bytes": 812,
+      "sha256": "233294520996384dd502c7623b9c3974d026f5b0045caf47f62e640cb96ed9bd"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_olive-tree.webp",
+      "bytes": 1680,
+      "sha256": "eb3a56c86b1f042fb5914be864d56d2e08b29006ae8ca261822c1c8d563086a3"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_pampas-grass-plant.webp",
+      "bytes": 1490,
+      "sha256": "07053f0f89f3d0c2ccec79ff12e4f52a77bc2ca6c351b4fb77dca4760819e751"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_pedestal-bathroom-sink.webp",
+      "bytes": 604,
+      "sha256": "a70f103c66a89a810174f73ae05accece32effeac0369838a1253a8bfdd9ace6"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_potted-mint-plant.webp",
+      "bytes": 2516,
+      "sha256": "b47ed7e7aa47538877a50db5a656a6cdd46a75a319f7b51a405c01ad14cea193"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_potted-pink-hydrangea.webp",
+      "bytes": 1800,
+      "sha256": "6e53a04fc02d6e71823ba37c71524f3feb80ed171c64e239ac8686aca47d6b69"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_rain-shower-head.webp",
+      "bytes": 820,
+      "sha256": "a8d129d5c50ac3ae97f10a9ad0982e8ddffe4468beddbc4d29eb02cc709b0e0e"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_stone-vessel-sink-bowl.webp",
+      "bytes": 874,
+      "sha256": "6adda9c0d93beda46a3bbd0c1726cc711f5684468b82a791fdea0cc18fa47c47"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_upholstered-queen-bed.webp",
+      "bytes": 1428,
+      "sha256": "70cfffbeaf5fd5297ea9c52925c2c148592e320f39286aed8e47e89d47933045"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_white-porcelain-toilet.webp",
+      "bytes": 730,
+      "sha256": "f66dac2600016606e0a76e62e9f0ec290281fff8adcd977d69db561b711e6298"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_wisteria-tree.webp",
+      "bytes": 1882,
+      "sha256": "93f7d39deed76b586fd0dd5cb780e291daf9757a514b26353cf148a5135af56a"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_wooden-baby-crib.webp",
+      "bytes": 1306,
+      "sha256": "2755fab108ffdeb39aa211684f5fe12ba2ef51b8d579715a0f7543c617f1e8f8"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_wooden-bathroom-vanity.webp",
+      "bytes": 1424,
+      "sha256": "6c9dbbe9e503293c53da8324a1745e16099e2f2a16ba1cc122913e82f9cb0858"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_wooden-daybed.webp",
+      "bytes": 1756,
+      "sha256": "88d1fe993cc89920bea7678da75de17c055f4656596887e141fc2354a52b24c9"
+    },
+    {
+      "path": "studio/thumbnails/soft.mint_wooden-platform-bed.webp",
+      "bytes": 1294,
+      "sha256": "817e401e7e1061956935bbce1aaef7dba6521ec0d3e6d682801a5e4f7f943ea0"
+    },
+    {
+      "path": "studio/thumbnails/soft.modern_ceiling_lamp_01.webp",
+      "bytes": 574,
+      "sha256": "fc66cb357ee8b20f3dc33d1e77d5da60e931a7ba99ff58bf2ced6fb54bc3a6cc"
+    },
+    {
+      "path": "studio/thumbnails/soft.modern_coffee_table_01.webp",
+      "bytes": 1514,
+      "sha256": "fcc159a0d9c6cafc5c5b8343a9d67325f5886471ed871b324925d621b14287f3"
+    },
+    {
+      "path": "studio/thumbnails/soft.modern_coffee_table_02.webp",
+      "bytes": 1472,
+      "sha256": "a40876a0bd017613de05c1b4bc8b0fc095f81779bc83c9b76a190fbe89a0aa90"
+    },
+    {
+      "path": "studio/thumbnails/soft.modern_wooden_cabinet.webp",
+      "bytes": 1194,
+      "sha256": "07b7c8c1d95ebae18f0b42268e2ff11cf2e63ea8927a80a2b4e59399aafe847f"
+    },
+    {
+      "path": "studio/thumbnails/soft.outdoor_table_chair_set_01.webp",
+      "bytes": 2642,
+      "sha256": "3e6c38fed6250989b000c019c4175a5568a1192c2fde4d17378084eb4e5e6137"
+    },
+    {
+      "path": "studio/thumbnails/soft.pachira_aquatica_01_a.webp",
+      "bytes": 1654,
+      "sha256": "5e81288e33804a22d2eb72f24b9c1e53da565048b2fbf599038551c9c03321de"
+    },
+    {
+      "path": "studio/thumbnails/soft.pachira_aquatica_01_b.webp",
+      "bytes": 1916,
+      "sha256": "be0f0011392bb7ef72b6726f931d6d68f3bda9bbef6bb1bcb3ce5da7bf594c75"
+    },
+    {
+      "path": "studio/thumbnails/soft.pachira_aquatica_01_c.webp",
+      "bytes": 2406,
+      "sha256": "af81d6adab5b45a94835e80eaf22077c8468412447023bb321aa206863cd2c16"
+    },
+    {
+      "path": "studio/thumbnails/soft.pachira_aquatica_01_d.webp",
+      "bytes": 1914,
+      "sha256": "9a3e6b33b3e76bff4e07eb1d2b275a1726e29e7b5a93ee2135d7801c10bdef5f"
+    },
+    {
+      "path": "studio/thumbnails/soft.planter_box_01.webp",
+      "bytes": 1536,
+      "sha256": "822e4fead63c171b29c03a59cf83a09914abd50dfce13bd03687a829aaaaf040"
+    },
+    {
+      "path": "studio/thumbnails/soft.planter_box_03.webp",
+      "bytes": 1856,
+      "sha256": "05bedfb750d485dceef31dad6eb52e1ac93c5d0be987a8c312843da0f2e89a80"
+    },
+    {
+      "path": "studio/thumbnails/soft.planter_pot_clay.webp",
+      "bytes": 1700,
+      "sha256": "1d0b24c0336eb9d87535d1d811a2dc8e8a6df9d3a2bdce7d35b4e88df8033aa0"
+    },
+    {
+      "path": "studio/thumbnails/soft.potted_plant_01.webp",
+      "bytes": 1686,
+      "sha256": "c8817cec222eb15c70f449adf235124c179d102a28b98cea3622895677f10795"
+    },
+    {
+      "path": "studio/thumbnails/soft.potted_plant_02.webp",
+      "bytes": 2090,
+      "sha256": "30127c601a3a06af9a80279e2ba110453df26d4f7906875a2127234442f018f5"
+    },
+    {
+      "path": "studio/thumbnails/soft.potted_plant_04.webp",
+      "bytes": 1488,
+      "sha256": "885dc44408de564e082dbca03a0492cf8778f8eaa74b39d8da2b69a517df89eb"
+    },
+    {
+      "path": "studio/thumbnails/soft.quiver_tree_01.webp",
+      "bytes": 930,
+      "sha256": "e9bd7997280d95fa2c195808f18cdde4fb613378c3438d311ef43f9a193762bc"
+    },
+    {
+      "path": "studio/thumbnails/soft.quiver_tree_02.webp",
+      "bytes": 1500,
+      "sha256": "4e2ecb4f10d59a0e2f0917a6e06d46720ce511bbf7b0fa9f9ba55a35ba71c19c"
+    },
+    {
+      "path": "studio/thumbnails/soft.shrub_02_a.webp",
+      "bytes": 1554,
+      "sha256": "b2f5dd0f821891d3124ab0ae4711e9104ad35e734f1e33dd2014a44176cfae55"
+    },
+    {
+      "path": "studio/thumbnails/soft.shrub_02_b.webp",
+      "bytes": 1516,
+      "sha256": "6abbcb989cb4ab855f5c3c41df59cdf21cfb97acc4bbc508674f2c9ee31001aa"
+    },
+    {
+      "path": "studio/thumbnails/soft.shrub_02_c.webp",
+      "bytes": 1254,
+      "sha256": "2574a6c39ad69449ad3a02100d673d18a72d07a4b32f3f1e9a5362c62830f4a1"
+    },
+    {
+      "path": "studio/thumbnails/soft.shrub_02_d.webp",
+      "bytes": 1228,
+      "sha256": "2fad8f01a0e221c49d70cf7f897b124849cab1a1f8b39dfcc5151b79245543f6"
+    },
+    {
+      "path": "studio/thumbnails/soft.shrub_03.webp",
+      "bytes": 768,
+      "sha256": "52ae4328137599719e07092992c93c0c4b279d7ed0c539ad0674d81f0a8e3a5b"
+    },
+    {
+      "path": "studio/thumbnails/soft.side_table_01.webp",
+      "bytes": 2250,
+      "sha256": "174c25c0f680443c5cdfb10d7b3dad413841e56cbdb879cd9bb8a0ec040626e8"
+    },
+    {
+      "path": "studio/thumbnails/soft.small_wooden_table_01.webp",
+      "bytes": 1820,
+      "sha256": "55530bf36e95858188a5768a8b90ba09ee2c60d268b5cbc5576c701a120b7753"
+    },
+    {
+      "path": "studio/thumbnails/soft.sofa_02.webp",
+      "bytes": 1022,
+      "sha256": "f8a65f3fa008861fbba216af5926f3440c83bba4799cbfd264d18c6fc5a6854e"
+    },
+    {
+      "path": "studio/thumbnails/soft.sofa_03.webp",
+      "bytes": 1610,
+      "sha256": "15cf30e933601ea399a1551fe914debcc63568530d255619f177dac90047e2fd"
+    },
+    {
+      "path": "studio/thumbnails/soft.standing_picture_frame_01.webp",
+      "bytes": 1480,
+      "sha256": "70537ea7b400b9ccfff06eb7cf3bacc80c939de62bf07b0eda98fa48693f4e58"
+    },
+    {
+      "path": "studio/thumbnails/soft.throw_pillows_01.webp",
+      "bytes": 2612,
+      "sha256": "7553b5dbe2c92ffa42650e96d5b27a546be0a3fae2e678b044f7393dcafafdb2"
+    },
+    {
+      "path": "studio/thumbnails/soft.vintage_wooden_drawer_01.webp",
+      "bytes": 1856,
+      "sha256": "3dd428e1ba98d5370d1fd5e79a99c74bdf1ff6bfdc8375004ecc0c150f99d287"
+    },
+    {
+      "path": "studio/thumbnails/soft.wicker_basket_01.webp",
+      "bytes": 2010,
+      "sha256": "37394ef8375751041182d622503c79ce22441c3798e16ae7779fc04a15c25da1"
+    },
+    {
+      "path": "studio/thumbnails/soft.wicker_basket_02.webp",
+      "bytes": 2038,
+      "sha256": "233191fc5ac1018f26d7f07b0ac3315373c776955eb2f3f16070bdf19b466df8"
+    },
+    {
+      "path": "studio/thumbnails/soft.wild_rooibos_bush.webp",
+      "bytes": 1126,
+      "sha256": "9f2f3cfb16eec0ed0d7c4f9e955acdea0ae0ee66f616178b78e370ce2b199072"
+    },
+    {
+      "path": "studio/thumbnails/soft.wooden_bookshelf_worn.webp",
+      "bytes": 1776,
+      "sha256": "ec73492a0ce0b7be9b403fb56770493028a263ac36a104772e83bf341af0aeb5"
+    },
+    {
+      "path": "studio/thumbnails/soft.wooden_lantern_01.webp",
+      "bytes": 1286,
+      "sha256": "e48256a7e2ab8586bd480b595ea7f8e16cc272a7ccec0e91b3976e070e18af0a"
+    },
+    {
+      "path": "studio/thumbnails/soft.wooden_stool_01.webp",
+      "bytes": 1872,
+      "sha256": "d854419b73fb18ba90e91a07f74bb3566b7b187fd2a97427df5dda9d73c922cf"
+    },
+    {
+      "path": "studio/thumbnails/soft.wooden_stool_02.webp",
+      "bytes": 2484,
+      "sha256": "ea29fe1f2110442945b3e5c42b09a3a7f0838dbf09eb513224a86aebf0084095"
     },
     {
       "path": "studio/visual/jianghan-may-panorama.jpg",
@@ -1209,8 +1734,8 @@
     },
     {
       "path": "ui-responsive.css",
-      "bytes": 12620,
-      "sha256": "409813a7a652e2a537d7ab904dbad96cc6d38bc1bf8dc41449d0912420a8ebf5"
+      "bytes": 24417,
+      "sha256": "62e816988c52fd85d724e0a6087002230fa5c588d5db6c0e1790c9ac6dc3f54b"
     },
     {
       "path": "world-context.js",
@@ -1224,9 +1749,11 @@
     }
   ],
   "mobileBoot": {
-    "version": "de5f6f048c5ddc5fdad1",
+    "version": "e8b0b5c480cadf68ac2e",
     "extractedJpeg": 63,
     "mobileVariants": 9,
-    "indexBytes": 9911
+    "indexBytes": 10045,
+    "thumbnailCount": 102,
+    "thumbnailBytes": 156610
   }
 }
