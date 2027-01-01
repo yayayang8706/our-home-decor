@@ -5,7 +5,7 @@
   "native": 88,
   "excludedAssets": 158,
   "sourceFiles": 349,
-  "bytes": 163791296,
+  "bytes": 163805822,
   "files": [
     {
       "path": ".nojekyll",
@@ -34,8 +34,8 @@
     },
     {
       "path": "boot/app.html",
-      "bytes": 113109,
-      "sha256": "81dbb1eb4e5e2c45cd423d567996c04e68668dbf64f919b6a18ad08998fa7681"
+      "bytes": 118626,
+      "sha256": "4d3923c9ecfa6cdac8fe3e05c5191c2a518833413487f6193dc361095fe05363"
     },
     {
       "path": "boot/inline-1.js",
@@ -99,8 +99,8 @@
     },
     {
       "path": "boot/inline-8.js",
-      "bytes": 191350,
-      "sha256": "4b38741b039cf7ce143e60538ba9a85cc82bde66050c11361ca0a0cb14f32ff8"
+      "bytes": 191473,
+      "sha256": "58ae52e47ac965d35e02739171d5e43bd35030207acbfd557457d6ec9f0d106f"
     },
     {
       "path": "boot/legacy-bridge.mjs",
@@ -110,7 +110,7 @@
     {
       "path": "boot/plan.json",
       "bytes": 6402,
-      "sha256": "9d3b050d488ccd3d95570db5ecc6ed5efe1ff2e005c2a440726592c156959274"
+      "sha256": "20040ffe7685de26741eeaf89384d65c164a118d350640a5614dfe0a3b6ef727"
     },
     {
       "path": "boot/static-startup.js",
@@ -140,7 +140,7 @@
     {
       "path": "index.html",
       "bytes": 10183,
-      "sha256": "5ed90d59d99d28eae7b175aac3c362cf7e3409f061da9616a81f9e8ba725c6bb"
+      "sha256": "26c103fffd75d8acb231a093b1cb31df5aaa9dab7487d727edabf3407deea7d9"
     },
     {
       "path": "runtime/asset-catalog.js",
@@ -174,8 +174,8 @@
     },
     {
       "path": "runtime/landscape-ui.js",
-      "bytes": 9056,
-      "sha256": "e172598c9708229c61bbedcdf9026ef5e20f04f80585a65fa6c3a8f2437be0c7"
+      "bytes": 9092,
+      "sha256": "6e2e575e14c153a4292ae34d79ffef9aad87553ae6afca74e64ee9a14c05be40"
     },
     {
       "path": "runtime/landscape.js",
@@ -204,8 +204,8 @@
     },
     {
       "path": "runtime/mobile-controls.js",
-      "bytes": 12406,
-      "sha256": "d5f75dac5d5fe63f751f9f2aac4b07e401b2ce523fd90dd57773e0a897f1f70f"
+      "bytes": 15739,
+      "sha256": "6b70d2772910ff44de4c4874fc7109b5212f83c08d3387bd0f9ca65868259655"
     },
     {
       "path": "runtime/mobile-model-cache.js",
@@ -1739,8 +1739,8 @@
     },
     {
       "path": "ui-responsive.css",
-      "bytes": 40494,
-      "sha256": "b64a9a31d77d083399d650849448af0cd62cb21a7f564041e108b6a7e8cab4a7"
+      "bytes": 46011,
+      "sha256": "a05abfe7014de98ce4df699ca14ad531ef7d5fffd968f5d5e163b95f3ea9e04f"
     },
     {
       "path": "world-context.js",
@@ -1754,7 +1754,7 @@
     }
   ],
   "mobileBoot": {
-    "version": "41f449008ae4fc93a7f7",
+    "version": "fa3ae76ded3d214d4b42",
     "extractedJpeg": 63,
     "mobileVariants": 9,
     "indexBytes": 10183,

@@ -1,9 +1,9 @@
 {
-  "version": "41f449008ae4fc93a7f7",
+  "version": "fa3ae76ded3d214d4b42",
   "app": {
     "path": "boot/app.html",
-    "bytes": 113109,
-    "sha256": "81dbb1eb4e5e2c45cd423d567996c04e68668dbf64f919b6a18ad08998fa7681"
+    "bytes": 118626,
+    "sha256": "4d3923c9ecfa6cdac8fe3e05c5191c2a518833413487f6193dc361095fe05363"
   },
   "parts": [
     {
@@ -50,8 +50,8 @@
     },
     {
       "path": "boot/inline-8.js",
-      "bytes": 191350,
-      "sha256": "4b38741b039cf7ce143e60538ba9a85cc82bde66050c11361ca0a0cb14f32ff8",
+      "bytes": 191473,
+      "sha256": "58ae52e47ac965d35e02739171d5e43bd35030207acbfd557457d6ec9f0d106f",
       "attr": ""
     },
     {
@@ -170,8 +170,8 @@
     },
     {
       "path": "runtime/mobile-controls.js",
-      "bytes": 12406,
-      "sha256": "d5f75dac5d5fe63f751f9f2aac4b07e401b2ce523fd90dd57773e0a897f1f70f",
+      "bytes": 15739,
+      "sha256": "6b70d2772910ff44de4c4874fc7109b5212f83c08d3387bd0f9ca65868259655",
       "attr": ""
     },
     {
@@ -200,8 +200,8 @@
     },
     {
       "path": "runtime/landscape-ui.js",
-      "bytes": 9056,
-      "sha256": "e172598c9708229c61bbedcdf9026ef5e20f04f80585a65fa6c3a8f2437be0c7",
+      "bytes": 9092,
+      "sha256": "6e2e575e14c153a4292ae34d79ffef9aad87553ae6afca74e64ee9a14c05be40",
       "attr": ""
     },
     {

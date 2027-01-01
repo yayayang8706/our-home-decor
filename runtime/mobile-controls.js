@@ -16,7 +16,7 @@ function init(){
  function cancelMove(){if(typeof carry7!=="undefined"&&carry7){cancelCarry();return true;}if(window.__HSPlace3D?.state())return window.__HSPlace3D.cancel();return false;}
  function runEdit(id){if(id!=="moveHere")cancelMove();$el(id)?.click();if(id==="moveHere"&&window.HS_MOVE_STATE?.()){if(mobileQuery.matches)setDrawer(false);live.textContent="轻触目标位置落位，或点取消";}if(placedView&&opened)renderPlaced();}
  for(const [id,label,fn] of [["hs-touch-move","移动",()=>runEdit("moveHere")],["hs-touch-rotate","旋转",()=>runEdit("plusRot")],["hs-touch-cancel","取消移动",()=>{if(!cancelMove())live.textContent="当前没有搬运中的物品";}],["hs-touch-delete","删除",()=>runEdit("eraseHere")]])dock.append(button(id,label,fn));dock.append(live);document.body.append(dock);
- function setDrawer(on){opened=!!on;document.body.classList.toggle("hs-drawer-open",opened);toggle.setAttribute("aria-expanded",String(opened));toggle.textContent=opened?"收起物品":"物品";if(opened&&placedView)renderPlaced();if(!opened)drawer.scrollTop=0;}
+ function setDrawer(on){window.HS_DIRECTION_PAD?.stop();opened=!!on;document.body.classList.toggle("hs-drawer-open",opened);toggle.setAttribute("aria-expanded",String(opened));toggle.textContent=opened?"收起物品":"物品";if(opened&&placedView)renderPlaced();if(!opened)drawer.scrollTop=0;}
  function setPlaced(on){placedView=!!on;drawer.classList.toggle("hs-placed-view",placedView);list.hidden=!placedView;library.setAttribute("aria-pressed",String(!placedView));placed.setAttribute("aria-pressed",String(placedView));if(placedView)renderPlaced();}
  function chooseGroup(gid){const W=window.HS_WORLD_CONTEXT,g=typeof groups!=="undefined"?groups[gid]:null;if(!g?.length)return false;const r=W?.owner(g[0]);if(!r||r.editable===false||r.editableFurniture===false||!g.every(o=>o.category==="furniture"&&(o.hsSpaceId||o.hsGroundId)&&W.owner(o)?.id===r.id))return false;if(mode==="walk"&&W.get()?.id!==r.id){live.textContent="请先进入物品所在空间";return false;}if(mode!=="walk")W.select(r.id,false);cancelMove();const ob=$el("object");if(!ob)return false;ob.value=gid;if(ob.value!==gid)return false;choose();if(typeof selectedSurface!=="undefined")selectedSurface=null;dirty=true;live.textContent="已选中："+(g[0].name||gid);if(placedView&&opened)renderPlaced();return true;}
  function renderPlaced(){if(!opened||!placedView)return;const W=window.HS_WORLD_CONTEXT,r=W?.get();list.replaceChildren();if(!r){list.textContent="请先选择一个可编辑空间";return;}const rows=Object.entries(typeof groups!=="undefined"?groups:{}).filter(([k,g])=>g?.length&&g.every(o=>o.category==="furniture"&&(o.hsSpaceId||o.hsGroundId))&&W.owner(g[0])?.id===r.id);placed.textContent="已摆放 "+rows.length;if(!rows.length){list.textContent="当前空间没有物品";return;}for(const [gid,g] of rows){const b=button("",g[0].name||gid,()=>chooseGroup(gid));b.setAttribute("aria-pressed",String(typeof selected!=="undefined"&&selected===gid));if(g[0].hsNativePart!=null)b.append(mk("small",null,"手绘"));list.append(b);}}
@@ -25,8 +25,31 @@ function init(){
  document.body.classList.add("hs-responsive-ready");setDrawer(opened);setPlaced(false);
  mobileQuery.addEventListener?.("change",e=>setDrawer(!e.matches));
  const resize=()=>document.documentElement.style.setProperty("--hs-bottom-height",Math.max(56,Math.ceil(dock.offsetHeight))+"px");resize();if(window.ResizeObserver)new ResizeObserver(resize).observe(dock);
- // Existing directional pad drives the same WASD key-state machine. Release on lost capture as well.
- for(const b of document.querySelectorAll("#pad [data-key]")){b.addEventListener("lostpointercapture",()=>{if(typeof keys!=="undefined")keys[b.dataset.key]=false;});b.addEventListener("pointerup",()=>queueMicrotask(renderPlaced));}
+
+ // Track every physical pad pointer separately from keyboard WASD. All interruptions release captures.
+ if(window.HS_BOOT_MOBILE){
+  const pad=$el("pad"),active=new Map(),hardware=new Set(),directions=new Set(["w","a","s","d","arrowup","arrowleft","arrowdown","arrowright"]);
+  const sync=k=>{keys[k]=hardware.has(k)||[...active.values()].some(p=>p.key===k)};
+  function release(id){const p=active.get(id);if(!p)return;active.delete(id);clearTimeout(p.timer);sync(p.key);try{if(p.button.hasPointerCapture(id))p.button.releasePointerCapture(id)}catch{}}
+  function stop(clearKeyboard=false){for(const id of [...active.keys()])release(id);if(clearKeyboard){hardware.clear();for(const k of directions)sync(k)}}
+  const inside=(b,x,y)=>{const r=b.getBoundingClientRect();return x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom};
+  for(const b of pad?.querySelectorAll("[data-key]")||[]){
+   b.addEventListener("pointerdown",e=>{if(mode!=="walk"||e.button!==0||opened)return;e.preventDefault();e.stopPropagation();release(e.pointerId);const p={key:b.dataset.key,button:b,x:e.clientX,y:e.clientY,kind:e.pointerType};active.set(e.pointerId,p);sync(p.key);try{b.setPointerCapture(e.pointerId);p.captured=b.hasPointerCapture(e.pointerId)}catch{};p.timer=setTimeout(()=>release(e.pointerId),10000)}, {passive:false});
+   b.addEventListener("lostpointercapture",e=>release(e.pointerId));
+   b.addEventListener("pointerleave",e=>{if(active.has(e.pointerId)&&!inside(b,e.clientX,e.clientY))release(e.pointerId)});
+   b.addEventListener("contextmenu",e=>{e.preventDefault();stop()});
+  }
+  window.addEventListener("pointermove",e=>{const p=active.get(e.pointerId);if(!p)return;p.x=e.clientX;p.y=e.clientY;if(!inside(p.button,p.x,p.y)||e.pointerType==="mouse"&&!(e.buttons&1))release(e.pointerId)},true);
+  for(const type of ["pointerup","pointercancel"])window.addEventListener(type,e=>release(e.pointerId),true);
+  // WebViews may lose pointerup yet still deliver touchend. Match surviving touch positions, not incompatible pointer/touch IDs.
+  for(const type of ["touchend","touchcancel"])window.addEventListener(type,e=>{const remaining=[...e.touches];for(const [id,p] of [...active])if(p.kind==="touch"&&!remaining.some(t=>inside(p.button,t.clientX,t.clientY)))release(id)}, {capture:true,passive:true});
+  window.addEventListener("blur",()=>stop(true));window.addEventListener("pagehide",()=>stop(true));document.addEventListener("visibilitychange",()=>{if(document.hidden)stop(true)});
+  document.addEventListener("click",e=>{if(e.target.closest("#hs-toolbar-v2,#hs-mobile-right-edit,#hs-furniture-drawer,#hs-responsive-bottom,dialog"))stop()},true);
+  document.addEventListener("change",e=>{if(e.target.closest("#hs-toolbar-v2,#hs-furniture-drawer"))stop()},true);
+  const watch=new MutationObserver(()=>{if(mode!=="walk"||document.body.classList.contains("hs-drawer-open")||document.body.classList.contains("hs-mobile-menu-open")||document.querySelector("dialog[open]"))stop()});watch.observe(document.body,{attributes:true,attributeFilter:["class"],subtree:false});if(pad)watch.observe(pad,{attributes:true,attributeFilter:["style","class","hidden"]});
+  setInterval(()=>{if(!active.size)return;if(mode!=="walk"||document.hidden||opened){stop();return}for(const [id,p] of [...active])if(p.captured&&!p.button.hasPointerCapture(id))release(id)},80);
+  window.HS_DIRECTION_PAD={stop,keyboard(k,on){if(!directions.has(k))return false;if(on)hardware.add(k);else hardware.delete(k);sync(k);return true},state:()=>({active:[...active.keys()],keys:[...active.values()].map(p=>p.key),hardware:[...hardware]})};
+ }
  // Last touch-only capture layer prevents older nested pointer handlers from committing a move on first touch.
  const fingers=new Map();let pinched=false,pair=null;const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
  const pairData=()=>{const [a,b]=[...fingers.values()];return {x:(a.x+b.x)/2,y:(a.y+b.y)/2,d:Math.hypot(a.x-b.x,a.y-b.y)}};
@@ -44,7 +67,7 @@ function init(){
  function end(e,canceled){if(!fingers.has(e.pointerId))return;consume(e);const f=fingers.get(e.pointerId);fingers.delete(e.pointerId);if(pinched){if(!fingers.size){pinched=false;pair=null;}else if(fingers.size===2)pair=pairData();return;}if(canceled){cancelMove();return;}if(!commit(e)&&!f.moved)tap(e);renderPlaced();}
  scene.addEventListener("pointerup",e=>end(e,false),{capture:true,passive:false});scene.addEventListener("pointercancel",e=>end(e,true),{capture:true,passive:false});scene.addEventListener("lostpointercapture",e=>end(e,true),true);
  scene.addEventListener("contextmenu",e=>{if(e.pointerType==="touch")consume(e)},true);
- function resetPointers(){const ids=[...fingers.keys()];fingers.clear();pinched=false;pair=null;for(const id of ids){try{if(scene.hasPointerCapture(id))scene.releasePointerCapture(id)}catch{}}cancelMove();try{if(typeof keys!=="undefined")for(const k of Object.keys(keys))keys[k]=false}catch{}}
+ function resetPointers(){window.HS_DIRECTION_PAD?.stop(true);const ids=[...fingers.keys()];fingers.clear();pinched=false;pair=null;for(const id of ids){try{if(scene.hasPointerCapture(id))scene.releasePointerCapture(id)}catch{}}cancelMove();try{if(typeof keys!=="undefined")for(const k of Object.keys(keys))keys[k]=false}catch{}}
  window.HS_RESPONSIVE_UI={setDrawer,setPlaced,renderPlaced,chooseGroup,mobile:()=>mobileQuery.matches,drawerOpen:()=>opened,touchState:()=>({pointers:fingers.size,pinched}),resetPointers};
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();

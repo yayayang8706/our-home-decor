@@ -14,7 +14,7 @@ function start(){
  menu.addEventListener("close",()=>{body.classList.remove("hs-mobile-menu-open");backdrop.hidden=true;more.setAttribute("aria-expanded","false");releaseKeys();more.focus()});
  more.addEventListener("click",()=>more.setAttribute("aria-expanded",String(menu.open)));
  menu.addEventListener("click",ev=>{if(ev.target===menu){const r=menu.getBoundingClientRect();if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)menu.close()}});
- function releaseKeys(){try{if(typeof keys!=="undefined")for(const k of Object.keys(keys))keys[k]=false}catch{}}
+ function releaseKeys(){window.HS_DIRECTION_PAD?.stop(true);try{if(typeof keys!=="undefined")for(const k of Object.keys(keys))keys[k]=false}catch{}}
  const hide=button("hs-mobile-hide","收起",()=>{if(menu.open)menu.close();body.classList.add("hs-mobile-toolbar-hidden");expand.focus()});
  const expand=button("hs-mobile-expand","显示工具",()=>{body.classList.remove("hs-mobile-toolbar-hidden");hide.focus()});
  hide.setAttribute("aria-label","收起顶部工具栏");
