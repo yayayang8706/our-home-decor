@@ -4,8 +4,8 @@
   "packedGlb": 103,
   "native": 88,
   "excludedAssets": 158,
-  "sourceFiles": 149,
-  "bytes": 159657747,
+  "sourceFiles": 151,
+  "bytes": 159676027,
   "files": [
     {
       "path": ".nojekyll",
@@ -49,8 +49,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 3606486,
-      "sha256": "e40cc9eaae76d3b867061c3bd2ddae3cafe57471bb18bb3c7e03f47ad1e47f42"
+      "bytes": 3607572,
+      "sha256": "06b85a649948a870b0386034197e91577de308c1990440c66957c66dba5c016b"
     },
     {
       "path": "runtime/asset-catalog.js",
@@ -103,6 +103,11 @@
       "sha256": "a990a44fc88d75b155b6f0479278e2d98864d12a61224420c0399bddd6302ea2"
     },
     {
+      "path": "runtime/space-detail.js",
+      "bytes": 8552,
+      "sha256": "68cd6bc24e43459ce40e4b493184046d4d9719e5ad91f31622877c35b3ee86a7"
+    },
+    {
       "path": "runtime/static-startup.js",
       "bytes": 5104,
       "sha256": "9861b3032c08889325e67d6ea24dd12127315d1da1fbf521e16ec1240d217fb4"
@@ -118,9 +123,14 @@
       "sha256": "b0424fb5345ca8b8701249fb116986f9c16cec693e012f64e1e18dc0510720a7"
     },
     {
+      "path": "runtime/view-startup.js",
+      "bytes": 450,
+      "sha256": "b2f6a46e1b4733f557cb04034696c0a17724ebddbcce6653fb2e4cae1c9a68fc"
+    },
+    {
       "path": "scene-renderer.js",
-      "bytes": 9362,
-      "sha256": "6dc1e075a94b14f8f24b1f779a2baea608e2297f639df6be67a8a85d196a04ea"
+      "bytes": 19532,
+      "sha256": "2ab7ecca9a1f574f100d709c1e54615792974ba666c03a6b220a11626a69e58e"
     },
     {
       "path": "studio/lighting.json",
@@ -749,8 +759,8 @@
     },
     {
       "path": "world-hydration.js",
-      "bytes": 6000,
-      "sha256": "265648fdbb81f85cb2b46200ac283b2d5afa370d7704a4a463d0868e884ee2ad"
+      "bytes": 4022,
+      "sha256": "36ed4d42140b3119d16ac9d99dbd699908693694feec54ab172209395f1ba1e0"
     }
   ]
 }

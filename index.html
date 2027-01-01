@@ -4366,8 +4366,8 @@ function ensurePacked(file){
  if(!p){
   p=new Promise((ok,bad)=>{
    const s=document.createElement('script');s.async=true;s.src=url;
-   s.onload=()=>packed[file]?ok(packed[file]):bad(new Error('资源为空: '+file));
-   s.onerror=()=>bad(new Error('资源读取失败: '+url));
+   s.onload=()=>{s.remove();packed[file]?ok(packed[file]):bad(new Error('资源为空: '+file));};
+   s.onerror=()=>{s.remove();bad(new Error('资源读取失败: '+url));};
    document.head.appendChild(s);
   });
   packChunkPending.set(url,p.catch(e=>{packChunkPending.delete(url);throw e}));p=packChunkPending.get(url);
@@ -4572,7 +4572,7 @@ function finish32(T,renderer,camera,scene,button){
  }}
 }
 
-async function studio(){
+async function studio(){if(window.HS_VIEW_DETAIL){walkEntranceView();msg("精细模型按漫游空间加载");return;}
  const T=THREE
  const MATERIALS=window.HOMESTUDIO_MATERIALS||{materials:[],defaults:{}}; const byId=Object.fromEntries((MATERIALS.materials||[]).map(m=>[m.materialId,m]));
  await initCC0Pack()
@@ -4673,7 +4673,7 @@ async function studio(){
  const pending=[]
  for(const o of objects){
   const left=o.center?.[0]>=14.74
-  if(o.assetKey&&cc0Meta.has(o.assetKey)){
+  if(o.assetKey&&cc0Meta.has(o.assetKey)&&hsDetailAllowed(o)){
    pending.push(sceneFile(cc0Meta.get(o.assetKey).file).then(gltf=>{
     const root=gltf.scene.clone(true)
     const bounds=new T.Box3().setFromObject(root),size=bounds.getSize(new T.Vector3()),center=bounds.getCenter(new T.Vector3())
@@ -5608,13 +5608,18 @@ cc0Three=window.THREE;cc0Loader=new window.THREE.GLTFLoader();
  })();
  return cc0InitPromise;
 }
-async function loadCC0Geometry(key){
+async function hsLoadDetailScene(file,key){try{await ensurePacked(file);if(!window.HS_VIEW_DETAIL?.canLoad(key))throw Error("detail request cancelled");return await new THREE.GLTFLoader().loadAsync(resource(file));}finally{if(PACK_FILES[file]&&/.glb$/i.test(file)){delete packed[file];packChunkPending.delete(PACK_FILES[file]);}}}
+ function hsDisposeDetailScene(gltf){const geometries=new Set(),materials=new Set(),textures=new Set();gltf.scene?.traverse(node=>{if(node.geometry)geometries.add(node.geometry);for(const m of Array.isArray(node.material)?node.material:[node.material])if(m)materials.add(m);});for(const g of geometries)g.dispose?.();for(const m of materials){for(const v of Object.values(m))if(v?.isTexture)textures.add(v);m.dispose?.();}const images=new Set();for(const tex of textures){if(tex.image)images.add(tex.image);tex.dispose?.();}for(const img of images)img.close?.();}
+ function hsPruneDetailTextures(){const kept=new Set();for(const data of cc0Runtime.values())for(const part of data.parts||[])if(part.map)kept.add(part.map);for(const [img,tex] of [...assetTextures])if(!kept.has(tex)){gl.deleteTexture(tex);assetTextures.delete(img);}}
+ async function loadCC0Geometry(key){
+ if(!window.HS_VIEW_DETAIL?.canLoad(key))throw Error("精细模型仅由漫游加载队列请求");
  if(cc0Runtime.has(key))return cc0Runtime.get(key);
  if(cc0Pending.has(key))return cc0Pending.get(key);
- const task=(async()=>{
+ const task=(async()=>{let detailScene=null;const parts=[],allocated=[];try{
   await initCC0Pack();
   const meta=cc0Meta.get(key);if(!meta)throw new Error('清单中不存在：'+key);if(!cc0Loader)throw new Error('GLTFLoader未初始化');
-const gltf=await sceneFile(meta.file);
+if(!window.HS_VIEW_DETAIL?.canLoad(key))throw Error("漫游空间已切换");
+const gltf=await hsLoadDetailScene(meta.file,key);detailScene=gltf;
   const THREE=cc0Three,scene=gltf.scene;
   if(meta.zUp){scene.rotation.x=-Math.PI/2;}
   scene.updateMatrixWorld(true);
@@ -5633,7 +5638,7 @@ if(key==='mint_stone-vessel-sink-bowl'&&!scene.userData.fitted){const s=new THRE
   const scale=Math.min(target.x/raw.x,target.y/raw.y,target.z/raw.z);
   const center=box.getCenter(new THREE.Vector3());
   const origin=meta.pivot==='bottom'?new THREE.Vector3(center.x,box.min.y,center.z):center.clone();
-  const vertices=[],faces=[];let colorSum=[0,0,0],colorN=0;const parts=[];
+  const vertices=[],faces=[];let colorSum=[0,0,0],colorN=0;
   scene.traverse(node=>{
    if(!node.isMesh||!node.geometry?.attributes?.position)return;
    const geo=node.geometry,pos=geo.attributes.position,idx=geo.index,total=idx?idx.count:pos.count;
@@ -5671,11 +5676,11 @@ if(key==='mint_stone-vessel-sink-bowl'&&!scene.userData.fitted){const s=new THRE
      }
 
     }
-    const vbo=gl.createBuffer()
+    const vbo=gl.createBuffer();if(!vbo)throw Error("GPU buffer unavailable");allocated.push(vbo);
     gl.bindBuffer(gl.ARRAY_BUFFER,vbo)
     gl.bufferData(gl.ARRAY_BUFFER,stream,gl.STATIC_DRAW)
     const tint=material.color.clone().convertLinearToSRGB().toArray()
-    parts.push({stream,vbo,count:offset/11,tint,map:assetTexture(map),cut:material.alphaTest||0})
+    const img=map?.image,w=img?.width||img?.naturalWidth||1,h=img?.height||img?.naturalHeight||1;parts.push({stream,vbo,count:offset/11,tint,map:assetTexture(map),texBytes:Math.ceil(w*h*4*2.34),cut:material.alphaTest||0})
    }
   });
   if(!parts.length)throw new Error('GLB没有可用三角面：'+key);
@@ -5683,31 +5688,12 @@ if(key==='mint_stone-vessel-sink-bowl'&&!scene.userData.fitted){const s=new THRE
   const color=colorN?'#'+[0,1,2].map(i=>Math.round(colorSum[i]/colorN*255).toString(16).padStart(2,'0')).join(''):'#b59a78';
   const data={vertices,faces,size,color,meta,parts};
   cc0Runtime.set(key,data);return data;
+ }catch(e){for(const b of allocated)gl.deleteBuffer(b);hsPruneDetailTextures();throw e;}finally{if(detailScene)hsDisposeDetailScene(detailScene);}
  })().finally(()=>cc0Pending.delete(key));
  cc0Pending.set(key,task);return task;
 }
-async function ensureCC0Asset(key){
- if(cc0Failed.has(key))return;
- try{
-  const data=await loadCC0Geometry(key);
-  for(const o of model.objects.filter(x=>x.assetKey===key)){
-   const factor=o.assetScale||1,oldBottom=o.center[1]-o.size[1]/2;
-   o.size=data.size.map(v=>v*factor);
-   if(o.assetPivot==='bottom')o.center[1]=oldBottom+o.size[1]/2;
-   o.color=data.color;o.shape='asset';o.assetLoaded=true;o.rot=o.rotation||o.rot||0;
-  }
-  dirty=true;revision++;if(selected&&groups[selected]?.some(o=>o.assetKey===key))choose();labels9();queueSave25();
- }catch(err){
-  cc0Failed.add(key);
-  for(const o of model.objects.filter(x=>x.assetKey===key)){o.shape='box';o.assetLoaded=false;o.assetLoadFailed=true}if(typeof rebuild==='function')rebuild();
-  console.warn('[CC0资产加载失败，保留原有体块回退]',key,err);
-  dirty=true;
- }
-}
-function ensureVisibleCC0Assets(){
- const l=cc0ActiveLevel();
- for(const o of model.objects)if(o.assetKey&&o.level===l&&!cc0Runtime.has(o.assetKey)&&!cc0Failed.has(o.assetKey))ensureCC0Asset(o.assetKey);
-}
+async function ensureCC0Asset(key){window.HS_VIEW_DETAIL?.requestVisible();}
+function ensureVisibleCC0Assets(){window.HS_VIEW_DETAIL?.requestVisible();}
 function cc0WallSide(o){
  if(o.category!=='wall'||o.level!==1||!o.center)return null;
  const x=o.center[0],z=o.center[2];
@@ -6014,7 +6000,7 @@ function addCC0Asset(key,opts={}){
  return (window.HS_ASSET_REGISTRY?.ready||initCC0Manifest()).then(async()=>{
   const registry=window.HS_ASSET_REGISTRY,e=registry?.resolve(key);if(registry&&(!e?.placeable||e.kind==="native"))throw registry.fail(e);key=e?.key||key;
   const meta=cc0Meta.get(key);if(!meta)throw new Error("该资产没有匹配的本地模型："+key);
-  try{await loadCC0Geometry(key);cc0Failed.delete(key);}catch(err){throw Error("模型资源加载失败："+meta.name_zh+"（"+err.message+"）");}
+  // Formal metadata defines placement; detail queue performs visual resource loading only.
   if(requested&&window.HS_WORLD_CONTEXT?.get()?.id!==requested)throw Error("模型加载期间空间已切换，请在目标空间重新添加");
 
   const hsCtx=window.HOMESTUDIO_EDIT_CONTEXT||{};
@@ -6106,11 +6092,11 @@ gl.uniform1i(loc('wallDiffMap'),3);gl.uniform1i(loc('wallNormalMap'),4);gl.unifo
   const pose=new THREE.Matrix4()
   for(const obj of model.objects){
    const data=cc0Runtime.get(obj.assetKey)
-   if(!data||obj.shape!=='asset'||!visible(obj))continue
-   const [x,y,z]=obj.center,s=obj.assetScale||1
+   if(!data||!visible(obj)||!hsDetailAllowed(obj))continue
+   const [x,y,z]=obj.center,s=hsDetailScale(obj,data)
    pose.makeRotationY(-THREE.MathUtils.degToRad(obj.rotation??obj.rot??0))
    pose.scale(new THREE.Vector3(s,s,s))
-   pose.setPosition(x,y-(obj.assetPivot==='bottom'?obj.size[1]/2:0),z)
+   pose.setPosition(x,hsDetailY(obj,data),z)
    gl.uniformMatrix4fv(loc('assetPose'),false,pose.elements)
    const gs9=typeof __hsGhost==='function'?__hsGhost(obj):0;if(gs9){gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);gl.uniform1f(ua,gs9===2?.34:.55)}else{gl.disable(gl.BLEND);gl.depthMask(true);gl.uniform1f(ua,1)}
    gl.uniform1f(loc('highlight'),gs9?0:(selected===obj.group&&mode!=='walk' ? .3 : 0))
@@ -6679,7 +6665,7 @@ restoreLocal24().then(async()=>{
   if(obj.center[1]>floor+2.05){obj.center[1]=floor+obj.size[1]/2;correctedFloorLamps++;}
  }
  if(correctedFloorLamps){revision++;dirty=true;}
- for(const obj of model.objects)if(obj.assetKey)ensureCC0Asset(obj.assetKey);ensureVisibleWallTextures();/* 启动停在屋外总览：由 homestudio-intro 的按钮调用 walkEntranceView() */setTimeout(()=>{startWorkspace();safeStart33();if(correctedFloorLamps){queueSave25();} /* 启动不自动切换空间，保持编辑主界面的初始视图。 */ /* 启动不再自动跳到上次空间（会把人物瞬移到房间中心、可能正压在家具上）；当前空间由 hs_active_space 在 load 时应用 */ (function paletteUI(){
+ ensureVisibleWallTextures();/* 启动停在屋外总览：由 homestudio-intro 的按钮调用 walkEntranceView() */const startLegacyWorkspace=()=>{startWorkspace();safeStart33();if(correctedFloorLamps){queueSave25();} /* 启动不自动切换空间，保持编辑主界面的初始视图。 */ /* 启动不再自动跳到上次空间（会把人物瞬移到房间中心、可能正压在家具上）；当前空间由 hs_active_space 在 load 时应用 */ (function paletteUI(){
  const target=document.getElementById('spaceBar')
  const line=document.createElement('details')
  line.innerHTML='<summary>Room Canvas · 客厅试色</summary><p>本机试色后，在换材面板导出方案，选取导出的 project.json。仅在主画面预览两间客厅的墙地底色，刷新后恢复。</p><a href="http://127.0.0.1:4178" target="_blank" rel="noopener">打开本机空间画布</a><input type="file" accept=".json" style="display:block;width:100%;margin:8px 0"><button>恢复原色</button><span role="status"></span>'
@@ -6710,7 +6696,7 @@ restoreLocal24().then(async()=>{
   gl.uniform1f(loc('trialPalette'),0)
   dirty=true;status.textContent=' 已恢复'
  }
-})()},0);setTimeout(compare31,0);
+})()};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',startLegacyWorkspace,{once:true});else setTimeout(startLegacyWorkspace,0);setTimeout(compare31,0);
 }).catch(e=>console.warn('[CC0资产初始化不影响首屏]',e));
 document.addEventListener('DOMContentLoaded',()=>{(window.HS_ASSET_REGISTRY?.ready||initCC0Manifest()).then(()=>populateCC0Drawer()).then(()=>populateCC0WallControls()).then(()=>populateCC0FloorControls()).catch(e=>{console.warn('[正式资产目录读取失败]',e);const h=$('cc0AssetGroups');if(h)h.textContent='正式资产目录暂时无法读取：'+e.message;});},{once:true});
 cv.addEventListener('dragover',e=>{if(e.dataTransfer?.types?.includes('text/plain'))e.preventDefault()});
@@ -10032,10 +10018,12 @@ body.hs-walk .toolbar{display:none!important}
 async function init(){const el=$('homestudio-studio-data');if(!el)return;const d=JSON.parse(el.textContent),sel=$('hs-furniture-region');for(const x of d.spaces||[]){const o=document.createElement('option');o.value='building:'+x.spaceId;o.textContent='建筑 · '+x.name;sel.appendChild(o)}for(const x of (d.grounds||[]).filter(x=>x.editable!==false)){const o=document.createElement('option');o.value='ground:'+x.groundId;o.textContent='室外 · '+x.name;sel.appendChild(o)}sel.onchange=()=>{const [domain,id]=sel.value.split(':');window.HOMESTUDIO_EDIT_CONTEXT={domain,id};$('hs-furniture-status').textContent=(domain==='ground'?'室外':'建筑')+' · '+id};$('hs-furniture-search').oninput=()=>{limit=100;render()};try{all=await window.HS_ASSET_REGISTRY.ready}catch(e){$('hs-furniture-status').textContent='资产目录加载失败：'+e.message;return}const tabs=$('hs-furniture-tabs');cats.forEach(c=>{const b=document.createElement('button');b.className='hs-ftab'+(c==='全部'?' active':'');const count=all.filter(e=>c==='已停用'?!e.placeable:e.placeable&&(c==='全部'||e.asset.category===c)).length;b.textContent=c+' '+count;b.onclick=()=>{cat=c;limit=100;tabs.querySelectorAll('button').forEach(x=>x.classList.remove('active'));b.classList.add('active');render()};tabs.appendChild(b)});render()}
 document.addEventListener('DOMContentLoaded',()=>setTimeout(init,1600));document.addEventListener('click',e=>{const b=e.target.closest('[data-hs-edit]');if(!b)return;const a=b.dataset.hsEdit;try{if(a==='move')clickOld('moveHere');if(a==='rotate')clickOld('plusRot');if(a==='copy')clickOld('copyHere');if(a==='delete')clickOld('eraseHere');if(a==='replace')clickOld('cc0AssetDrawer');if(a==='save'){if(window.HOMESTUDIO_STUDIO?.syncNow)window.HOMESTUDIO_STUDIO.syncNow();else if(typeof saveLocal24==='function')saveLocal24()}$('hs-furniture-status').textContent='已执行：'+a}catch(err){$('hs-furniture-status').textContent='操作失败：'+err.message}})})();</script><script id="homestudio-ground-layout-renderer">/* hydration consolidated */</script><script id="homestudio-indoor-layout-renderer">/* hydration consolidated */</script><script id="homestudio-position-domain-indicator">/* disabled: disk JSON authoritative */</script><script id="homestudio-ground-debug-overlay">/* replaced by visual ground labels */</script>
 <script id="hs-runtime-snapshot-v2">/* disabled: disk JSON authoritative */</script><script type="module" src="runtime/legacy-bridge.mjs"></script><script src="world-context.js"></script><script src="runtime/surface-finishes.js"></script><script src="ground-visual.js"></script><script src="runtime/asset-catalog.js"></script>
+<script src="runtime/space-detail.js"></script>
 <script src="world-hydration.js"></script>
 <script src="runtime/ui-feedback.js"></script>
 <link rel="stylesheet" href="ui-responsive.css">
-<script src="runtime/mobile-controls.js"></script><script src="runtime/screenshot.js"></script><script src="runtime/landscape.js"></script></body></html>
+<script src="runtime/mobile-controls.js"></script><script src="runtime/screenshot.js"></script><script src="runtime/landscape.js"></script>
+<script src="runtime/view-startup.js"></script></body></html>
 
 
 
