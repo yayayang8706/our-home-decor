@@ -8,3 +8,6 @@
 
 - 六段江汉平原风格平旱田全景：为本项目生成的AI插图，并非实际住宅附近照片。
 - Three.js / GLTFLoader：MIT（保留内嵌上游版权声明）。
+
+## Mobile boot (2027-01-02)
+63 JPEG material images already embedded in the authorized public candidate were decoded byte-for-byte into the existing texture names, with the same source notices/material mapping. Nine mobile GLB derivatives are optimized copies of existing whitelisted assets; original PC files and attribution remain unchanged. No new assets or private data.

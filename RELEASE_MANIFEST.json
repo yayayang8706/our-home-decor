@@ -4,8 +4,8 @@
   "packedGlb": 103,
   "native": 88,
   "excludedAssets": 158,
-  "sourceFiles": 151,
-  "bytes": 159676843,
+  "sourceFiles": 243,
+  "bytes": 163494614,
   "files": [
     {
       "path": ".nojekyll",
@@ -14,18 +14,93 @@
     },
     {
       "path": "ATTRIBUTION.md",
-      "bytes": 1378,
-      "sha256": "5b450c4a4d3b1bf3f910aecce4ad74d606753c9a271344f4ae5ad57e0369f2e6"
+      "bytes": 1754,
+      "sha256": "e5ef75495b84b4e65488736fc8396b442e487234fd02575a9e43ad4aa739c33a"
     },
     {
-      "path": "LICENSE_AUDIT.json",
-      "bytes": 641,
-      "sha256": "40a2a8924ae19c97c04da77b71aa878489b25da8d83e39c9da1b1d39d7d1b58a"
+      "path": "boot/app.html",
+      "bytes": 84525,
+      "sha256": "826adc8e933bd0c5231fb68febe42de01e79b177e1216c6d3df84c9ad115bf65"
     },
     {
-      "path": "README.md",
-      "bytes": 1192,
-      "sha256": "51b999ade6a5b61eb0b3aafae3b752fa3f117dca7f119e393681c5ccf19f8301"
+      "path": "boot/inline-1.js",
+      "bytes": 606304,
+      "sha256": "8c5281cda581e248cb5d97c6f16cd37513e7e63ce214a00bc530b35d6fd0cdb4"
+    },
+    {
+      "path": "boot/inline-10.js",
+      "bytes": 22407,
+      "sha256": "35760fd11694fd006925971ab98bf621c9fc63e49f4e2936477eddce31ec99ec"
+    },
+    {
+      "path": "boot/inline-17.json",
+      "bytes": 22798,
+      "sha256": "75bce3343890695f61455fe27a4246af604e7ae2c94836425438f1be3f8fba71"
+    },
+    {
+      "path": "boot/inline-19.json",
+      "bytes": 321754,
+      "sha256": "78b3204acb9e75e52f4a3098221d43fa7038c64f91999e05c727787520d37c6a"
+    },
+    {
+      "path": "boot/inline-2.js",
+      "bytes": 116110,
+      "sha256": "33627d2386fc05cf61bcbc2b1b9fb44d7e4b8c765dc1ad06015d4aa376d7a806"
+    },
+    {
+      "path": "boot/inline-21.js",
+      "bytes": 2272,
+      "sha256": "b284dee30e79c552c3286e10432eb8c9b6af1f3fb7b94ae5832db867602c001f"
+    },
+    {
+      "path": "boot/inline-22.js",
+      "bytes": 22981,
+      "sha256": "0a47da3dc4d52d1bd3cc58110169266a5df95d31bc3a45793ece5ac20b94b25c"
+    },
+    {
+      "path": "boot/inline-23.js",
+      "bytes": 18083,
+      "sha256": "66e2db139bf2fc8530ab32a7a1cd12b48663f0c25c5dc2b1604829a4ad1b7aa0"
+    },
+    {
+      "path": "boot/inline-24.js",
+      "bytes": 47963,
+      "sha256": "76319c8288d5680ef1d0b86f3a6af6c8dad72e79faf50a6b9555503d8a04d262"
+    },
+    {
+      "path": "boot/inline-26.js",
+      "bytes": 2080,
+      "sha256": "a171b8525ce9eb03bc77398d7d99b65bae8f3be790b40e2d7aebd6046aeeddc7"
+    },
+    {
+      "path": "boot/inline-3.js",
+      "bytes": 60528,
+      "sha256": "478fd1688ebdd528782994d6fdaad8bc94387859bd5fc999a2b84d413764fcdc"
+    },
+    {
+      "path": "boot/inline-31.js",
+      "bytes": 3523,
+      "sha256": "20d0228bd1b1729ecae9e3de25bf617a6352a93c1371745158ead6e01a0b762f"
+    },
+    {
+      "path": "boot/inline-8.js",
+      "bytes": 191132,
+      "sha256": "d29693392aaa09db75e0260a686066037df2f6427a9e60ac223df1e01b06834d"
+    },
+    {
+      "path": "boot/legacy-bridge.mjs",
+      "bytes": 5468,
+      "sha256": "20eb05ae8bc54b206c06e2877d37f9a3fe3d874536e8b63734f159d63821d53d"
+    },
+    {
+      "path": "boot/plan.json",
+      "bytes": 6045,
+      "sha256": "c02a93b12cd05e584844bb99dd2eb4b768194167d78b1cb0532c8c6f2cc7c83a"
+    },
+    {
+      "path": "boot/static-startup.js",
+      "bytes": 132995,
+      "sha256": "a98ca531f9ff7a18c4854ccb8086ceb93925a12f2978c62d5821f6fecd66d3f8"
     },
     {
       "path": "building-data.js",
@@ -49,8 +124,18 @@
     },
     {
       "path": "index.html",
-      "bytes": 3607572,
-      "sha256": "06b85a649948a870b0386034197e91577de308c1990440c66957c66dba5c016b"
+      "bytes": 9911,
+      "sha256": "1792b7f8e84f0d2368c705d3eb88065cb28306f7ecd54e501f800cf034825e03"
+    },
+    {
+      "path": "LICENSE_AUDIT.json",
+      "bytes": 641,
+      "sha256": "40a2a8924ae19c97c04da77b71aa878489b25da8d83e39c9da1b1d39d7d1b58a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1798,
+      "sha256": "3c2a9053dcc5e951d03feaf004534b4771ddd77737eb3b02c24b2896c79efcf2"
     },
     {
       "path": "runtime/asset-catalog.js",
@@ -74,8 +159,8 @@
     },
     {
       "path": "runtime/landscape.js",
-      "bytes": 2606,
-      "sha256": "e87db6340bdd92700d9faef44fa54e207ea7bbec24fc79354e2d024e7d71529b"
+      "bytes": 2675,
+      "sha256": "52cca7f8c5bb7605f593f3fa6afaf80186052df7187d0c15073919e9384b2cdd"
     },
     {
       "path": "runtime/legacy-bridge.mjs",
@@ -88,9 +173,24 @@
       "sha256": "0f3afcbef9788f990a4cea1bf8bc211099156ebc98df656418c968842d979eb9"
     },
     {
+      "path": "runtime/mobile-asset-variants.json",
+      "bytes": 2819,
+      "sha256": "ec932a36e977b331b2034e42b54d4f63ae34299d8ea864d9d2ac29fcf1d2e422"
+    },
+    {
+      "path": "runtime/mobile-boot-ui.js",
+      "bytes": 2146,
+      "sha256": "8314ad7fb5f7b98ad0541bb34e57a0db193813973766e2f7bfc766c9894fed5d"
+    },
+    {
       "path": "runtime/mobile-controls.js",
       "bytes": 12038,
       "sha256": "f0821a66bbcddc17676a1c056858fd1b8314d9eb9c346b084ab2b001324f09bb"
+    },
+    {
+      "path": "runtime/mobile-model-cache.js",
+      "bytes": 6883,
+      "sha256": "90adfd443133e6fb577a25c73ca13896742e856921fd243a851e5689b2cbb099"
     },
     {
       "path": "runtime/screenshot.js",
@@ -104,8 +204,8 @@
     },
     {
       "path": "runtime/space-detail.js",
-      "bytes": 9205,
-      "sha256": "553c9d2a890d006a3d19aadf5e9847f8ffe576c4c306dcd6f365c5b772bacae1"
+      "bytes": 10921,
+      "sha256": "bad8295c4784e796689c8fe19c6c6cf6b0bf46b3e5d05aed60344da29622e657"
     },
     {
       "path": "runtime/static-startup.js",
@@ -124,8 +224,8 @@
     },
     {
       "path": "runtime/view-startup.js",
-      "bytes": 552,
-      "sha256": "4de34f1441fb23e48d42ae33526807537ad55eec630e9d5cbbfcddbf9722ad77"
+      "bytes": 510,
+      "sha256": "0f6caee8c968e11fef8f44f2145882ea25070c430046b60d69e9a7a24f9d34e7"
     },
     {
       "path": "scene-renderer.js",
@@ -138,34 +238,59 @@
       "sha256": "4f489898262fe33437e79c7b50a15b1aca2ef50e7e2d832c9a6047ca2c81c7c3"
     },
     {
-      "path": "studio/packed/models/ArmChair_01_0b0d8bfe0b5e.js",
-      "bytes": 381710,
-      "sha256": "786f70fb723a39e03802a3ebd61572033a8c4b44426a7a35e7e92b5212fbb8d1"
+      "path": "studio/mobile-models/ArmChair_01.glb",
+      "bytes": 251112,
+      "sha256": "6aa381e09e8981105811545c620a62554b4856b088f450be354f28c199f40987"
     },
     {
-      "path": "studio/packed/models/Shelf_01_07252e11686e.js",
-      "bytes": 183135,
-      "sha256": "ea9f64db7de7fd7fd78a7a0d0a26c2cc2e88877b7a19ea2f13660675fa48c5af"
+      "path": "studio/mobile-models/coffee_table_round_01.glb",
+      "bytes": 199064,
+      "sha256": "7f99807e929acbe5db51c4454634a1198a385cbe8b874e45b277808bbf3a81b4"
     },
     {
-      "path": "studio/packed/models/Sofa_01_a61adc2ad647.js",
-      "bytes": 278682,
-      "sha256": "6a464de240de6c46d8cafa0141c383850c2f9b36d60b9a649939795b3fc609d2"
+      "path": "studio/mobile-models/mint_flowering-hydrangea-shrub.glb",
+      "bytes": 384068,
+      "sha256": "456d9e887653bd597f49d96ad9ae92768166cd0e73f7f80d41678a9723521f51"
     },
     {
-      "path": "studio/packed/models/WoodenTable_01_bc9e978e0a9c.js",
-      "bytes": 231729,
-      "sha256": "e86b7d8a18289132c7944c773d67c33403d1f82a351ae00dffb9a9305cc5f811"
+      "path": "studio/mobile-models/mint_magenta-bougainvillea-plant.glb",
+      "bytes": 523412,
+      "sha256": "853d1a2c983f914e2d6f24a345c88ff3d52a2f2bc265105dd02fd0f0c21e1847"
     },
     {
-      "path": "studio/packed/models/WoodenTable_02_0bafc74b6909.js",
-      "bytes": 233601,
-      "sha256": "fd570682d25e89a0d23d6ccacae0fa2eaa72624f25149f80c58b22b3e1b25395"
+      "path": "studio/mobile-models/mint_olive-tree.glb",
+      "bytes": 386452,
+      "sha256": "18abf3fc1e5b00e025fc848efa78fdd7a7fc0e259ef64e17254bbef4491e0d84"
+    },
+    {
+      "path": "studio/mobile-models/mint_potted-mint-plant.glb",
+      "bytes": 437568,
+      "sha256": "24618ef15e5ac35e20b2dde14d9e67adddd405dc68c3a53478626afddf504442"
+    },
+    {
+      "path": "studio/mobile-models/mint_wisteria-tree.glb",
+      "bytes": 379540,
+      "sha256": "a28fb6434149ac58b43e01adc34355ea73e83e63582f9fbfbf6787486e6ffd7d"
+    },
+    {
+      "path": "studio/mobile-models/modern_wooden_cabinet.glb",
+      "bytes": 1248528,
+      "sha256": "669d85f14c683812388e3c740316bb188d0c5959c251b4fd0fd50316d5438e35"
+    },
+    {
+      "path": "studio/mobile-models/sofa_03.glb",
+      "bytes": 351456,
+      "sha256": "36a19cebbaf67ea923621f1dac84a279528b8f46f62d8309f1ce379165d15013"
     },
     {
       "path": "studio/packed/models/anthurium_botany_01_30c38ab484fc.js",
       "bytes": 2460310,
       "sha256": "33142f32e97e12c767e0f57660cda38dd28cd694717f40aba206861e5317b075"
+    },
+    {
+      "path": "studio/packed/models/ArmChair_01_0b0d8bfe0b5e.js",
+      "bytes": 381710,
+      "sha256": "786f70fb723a39e03802a3ebd61572033a8c4b44426a7a35e7e92b5212fbb8d1"
     },
     {
       "path": "studio/packed/models/brass_vase_01_3a2f0026fa26.js",
@@ -553,6 +678,11 @@
       "sha256": "58671ad537d094dd77db93477c16fc6b2d6f8fdd4366773906b3bdc665ae14c6"
     },
     {
+      "path": "studio/packed/models/Shelf_01_07252e11686e.js",
+      "bytes": 183135,
+      "sha256": "ea9f64db7de7fd7fd78a7a0d0a26c2cc2e88877b7a19ea2f13660675fa48c5af"
+    },
+    {
       "path": "studio/packed/models/shrub_02_a_7002053fe267.js",
       "bytes": 404429,
       "sha256": "9cfec9e9aefff5052b340dac02b499a77f757e2e841907ff2f533a3d4f4f2a11"
@@ -586,6 +716,11 @@
       "path": "studio/packed/models/small_wooden_table_01_3805921007c8.js",
       "bytes": 220604,
       "sha256": "13cbb7e50fbacf6d0a550f8bd2bd4d58e5f4750dd13ff57dfa9dd295f043f21b"
+    },
+    {
+      "path": "studio/packed/models/Sofa_01_a61adc2ad647.js",
+      "bytes": 278682,
+      "sha256": "6a464de240de6c46d8cafa0141c383850c2f9b36d60b9a649939795b3fc609d2"
     },
     {
       "path": "studio/packed/models/sofa_02_e0dd007dfaea.js",
@@ -651,6 +786,16 @@
       "path": "studio/packed/models/wooden_stool_02_e3fdb4107e2f.js",
       "bytes": 566218,
       "sha256": "4745d3d4e48d73aa740a5b31967a38da57e7a03d9f00b25cffd1a5bcb0f2b49c"
+    },
+    {
+      "path": "studio/packed/models/WoodenTable_01_bc9e978e0a9c.js",
+      "bytes": 231729,
+      "sha256": "e86b7d8a18289132c7944c773d67c33403d1f82a351ae00dffb9a9305cc5f811"
+    },
+    {
+      "path": "studio/packed/models/WoodenTable_02_0bafc74b6909.js",
+      "bytes": 233601,
+      "sha256": "fd570682d25e89a0d23d6ccacae0fa2eaa72624f25149f80c58b22b3e1b25395"
     },
     {
       "path": "studio/packed/textures/beam_oak_aged_arm_647cdb1b7a92.js",
@@ -748,6 +893,321 @@
       "sha256": "c06e577af504a2686ff99d168d3add7b963f6ca14b942c782ad12ead8846113e"
     },
     {
+      "path": "textures/beige_wall_001_arm.jpg",
+      "bytes": 9387,
+      "sha256": "60f858475edc32bd111ca7dbed9cdb9f588ae10aea3bdcbad1a4614aa7e4cc37"
+    },
+    {
+      "path": "textures/beige_wall_001_diff.jpg",
+      "bytes": 2524,
+      "sha256": "a5e41f7c65709101d7f3007f42f78abd9bd2b2a2c7f12bd0022dcb6c031752d7"
+    },
+    {
+      "path": "textures/beige_wall_001_nor.jpg",
+      "bytes": 12980,
+      "sha256": "1aa0a307c2addc89f3358ff6cea7dbda35b6c96faa27f731eb47ef718e311dcc"
+    },
+    {
+      "path": "textures/black_walnut_veneer_02_arm.jpg",
+      "bytes": 19869,
+      "sha256": "a7b366122a1ed3733c8b05b65275a8b801a6e4ac7edf7185b3765ccd571f3d31"
+    },
+    {
+      "path": "textures/black_walnut_veneer_02_diff.jpg",
+      "bytes": 30363,
+      "sha256": "347d478fee156f1ec63c55afb223a85f123e223550faea55cebc88684be41b82"
+    },
+    {
+      "path": "textures/black_walnut_veneer_02_nor.jpg",
+      "bytes": 7279,
+      "sha256": "978fd86a6a21c37fa767750289ee404378e8a18eb932a34c2ad93bb8a36cb730"
+    },
+    {
+      "path": "textures/clay_plaster_arm.jpg",
+      "bytes": 12397,
+      "sha256": "3f9ed89be2ebb8dac91d4270466fa8c7ea18dd1dc89e7865208ba0c88e97c9c7"
+    },
+    {
+      "path": "textures/clay_plaster_diff.jpg",
+      "bytes": 7299,
+      "sha256": "40fa7082f582294fdcf76962e2a3325de23b59da793c7757902ae0ac95d9980c"
+    },
+    {
+      "path": "textures/clay_plaster_nor.jpg",
+      "bytes": 32817,
+      "sha256": "62ade78d657b665bcfbdc2c41689e06e969aeeb52189bd9a747d8ceb29331a4e"
+    },
+    {
+      "path": "textures/floor_tiles_06_arm.jpg",
+      "bytes": 11854,
+      "sha256": "43708fceb0b12a96df405a6f29b71fa5dcf1d4e3eb71525ff68f079a9da803ac"
+    },
+    {
+      "path": "textures/floor_tiles_06_diff.jpg",
+      "bytes": 37704,
+      "sha256": "c4e85e19939a428d59b4daac4ace4ca518f0f0f4aea2758dcd409662988d6cf8"
+    },
+    {
+      "path": "textures/floor_tiles_06_nor.jpg",
+      "bytes": 2914,
+      "sha256": "d442e75506d22b235d82df8669ebbf35d4a1f9c79ab7c5d9ba03a85f0da56c62"
+    },
+    {
+      "path": "textures/limestone_tiles_139_arm.jpg",
+      "bytes": 25466,
+      "sha256": "fa381628a687746823536aa55376fdee7650c704f85b6e63ed54121548e7596c"
+    },
+    {
+      "path": "textures/limestone_tiles_139_diff.jpg",
+      "bytes": 38646,
+      "sha256": "69c67d1424e86868f48945f4f14fa66cc649d0c5be6a8dbab9e04e9493037c02"
+    },
+    {
+      "path": "textures/limestone_tiles_139_nor.jpg",
+      "bytes": 6023,
+      "sha256": "17537f0cde9d0dc64dd9108c008c51e2d6548dbd2d9a2c5d7127e4af3d1a9dbc"
+    },
+    {
+      "path": "textures/limestone_tiles_142_arm.jpg",
+      "bytes": 22613,
+      "sha256": "c2a16d2d99b6aeffb25775c7f331672e6cb3debfcb6e434aa8a97086ef4ce719"
+    },
+    {
+      "path": "textures/limestone_tiles_142_diff.jpg",
+      "bytes": 47069,
+      "sha256": "9375c27e13f8ba54dbd0e314e62cfc0417640e65e63b73ba489185c030747577"
+    },
+    {
+      "path": "textures/limestone_tiles_142_nor.jpg",
+      "bytes": 2492,
+      "sha256": "5deb304e4daec934114b1464424a45bbf9bb1b2b8fc477a9726a03b099796647"
+    },
+    {
+      "path": "textures/limestone_tiles_143_arm.jpg",
+      "bytes": 22377,
+      "sha256": "18769a19a2abe79aea7fdba2bc79f7d5b62bd48b2107cbb56f53d58be3d8759a"
+    },
+    {
+      "path": "textures/limestone_tiles_143_diff.jpg",
+      "bytes": 47345,
+      "sha256": "39d2083eeb1191d6afd527bd3d93b121fa3b46838e64e175ab761b81074168ae"
+    },
+    {
+      "path": "textures/limestone_tiles_143_nor.jpg",
+      "bytes": 2499,
+      "sha256": "75b77a491bbe1c3ddf82e0389bce7ce2ca5f879d4eb4c4910bc674e894a49c1e"
+    },
+    {
+      "path": "textures/marble_tiles_arm.jpg",
+      "bytes": 61610,
+      "sha256": "0793e7a75feb611f84d7286e81d68abcad60e87835d24cf62eb8ccae763a55f3"
+    },
+    {
+      "path": "textures/marble_tiles_diff.jpg",
+      "bytes": 94315,
+      "sha256": "38ba115f4fb33e8ff149649208a15c88fd09745aee8c531f467df2a0c39dc896"
+    },
+    {
+      "path": "textures/marble_tiles_nor.jpg",
+      "bytes": 27342,
+      "sha256": "11e99f7b89c9ccf7f705e0b9ff720bd1ef6dbb3bd6bbd10e156e53a3abc0a97f"
+    },
+    {
+      "path": "textures/natural_walnut_veneer_arm.jpg",
+      "bytes": 20233,
+      "sha256": "ab4b7994a632160327b35cd5e68180106f1a7c772e3541fac225398d9d9406b6"
+    },
+    {
+      "path": "textures/natural_walnut_veneer_diff.jpg",
+      "bytes": 43459,
+      "sha256": "fd54a4cc98c7b0a23ac423685f7e1d0b54dac06c064e011fa36dbc977e2b99af"
+    },
+    {
+      "path": "textures/natural_walnut_veneer_nor.jpg",
+      "bytes": 12408,
+      "sha256": "5510bd5153f2e5493d28f289773a3938cee510368444f5f932d86dacb5b749f4"
+    },
+    {
+      "path": "textures/oak_veneer_01_arm.jpg",
+      "bytes": 56473,
+      "sha256": "b7c44544e2cb921da4c56e273031ad739572cc5d1c0a766111aac9a5a83630a4"
+    },
+    {
+      "path": "textures/oak_veneer_01_diff.jpg",
+      "bytes": 36125,
+      "sha256": "a47e7b1de36638bbe6945cf2154140211d1f7c76ecf24cd317a3201735c0f32d"
+    },
+    {
+      "path": "textures/oak_veneer_01_nor.jpg",
+      "bytes": 6022,
+      "sha256": "9c53ed806f125cf58dc91ba351a6af97e6be9492c79d77995a6982714bb8d64f"
+    },
+    {
+      "path": "textures/painted_plaster_017_arm.jpg",
+      "bytes": 9786,
+      "sha256": "105f870a940f349a6415408878eb1723b14bd333751f1260194c21c393536a33"
+    },
+    {
+      "path": "textures/painted_plaster_017_diff.jpg",
+      "bytes": 6370,
+      "sha256": "584a0b5f3be1519ca459017565a7e8db094d6ddb55bc55f5be6908bdaa27c19f"
+    },
+    {
+      "path": "textures/painted_plaster_017_nor.jpg",
+      "bytes": 28487,
+      "sha256": "86b3624076e9b30cdcb35675ae3e6ac3aa624684cd5114675e6fac35d5fcf08f"
+    },
+    {
+      "path": "textures/painted_plaster_wall_arm.jpg",
+      "bytes": 6959,
+      "sha256": "f8912919967c25b883cfe1a860a62009204bbb012c82b781f160e35eaec22864"
+    },
+    {
+      "path": "textures/painted_plaster_wall_diff.jpg",
+      "bytes": 23663,
+      "sha256": "7ced6a70006aa3e5276e62f9b9f8abd3144d20356e6e7856670319ed9459332b"
+    },
+    {
+      "path": "textures/painted_plaster_wall_nor.jpg",
+      "bytes": 20874,
+      "sha256": "1192b17e48ab7a921a6b3da01388ed385d542bf978a55f8a3e1135450ecefc46"
+    },
+    {
+      "path": "textures/plaster_001_arm.jpg",
+      "bytes": 13517,
+      "sha256": "a1fc03a74f252e3b0c2d04e5c6ca2e559e54d88ab4446339a8b56f31ad7d7acf"
+    },
+    {
+      "path": "textures/plaster_001_diff.jpg",
+      "bytes": 19298,
+      "sha256": "05afe129500c75b24fd15e030cd50542128602905cb0d7d515c8d489ab2f5f58"
+    },
+    {
+      "path": "textures/plaster_001_nor.jpg",
+      "bytes": 41600,
+      "sha256": "5587937d8ba6625828b9471184fba2232cb478e34f400196fce26e47e789ef2a"
+    },
+    {
+      "path": "textures/plastered_wall_02_arm.jpg",
+      "bytes": 12372,
+      "sha256": "4d1465a59502fbb9b0b42bffe641422982162ae322739508d31d5b221353cb79"
+    },
+    {
+      "path": "textures/plastered_wall_02_diff.jpg",
+      "bytes": 8218,
+      "sha256": "9b10fbb16232e2b399f7ad53e5ac3008f2cf6209b438136c380dcbc07a93e3f1"
+    },
+    {
+      "path": "textures/plastered_wall_02_nor.jpg",
+      "bytes": 40699,
+      "sha256": "0caa30e175b6cdec3aaf9d523506f3d10d4f56ebfcc612138e9c3f5c4cb71824"
+    },
+    {
+      "path": "textures/terrazzo_tiles_040_arm.jpg",
+      "bytes": 39651,
+      "sha256": "e08c967f573e0150cb1ae3cba0633df8f19a20a47df196386170fa7ca76c9b34"
+    },
+    {
+      "path": "textures/terrazzo_tiles_040_diff.jpg",
+      "bytes": 79795,
+      "sha256": "bb9e8d9c7f8efed563e5ce086448d2eb6bb4959be889eb6a2b703073ab861b8f"
+    },
+    {
+      "path": "textures/terrazzo_tiles_040_nor.jpg",
+      "bytes": 23296,
+      "sha256": "b69437197444af57c8b792058e5dc568c3aafece090ef4e3df0ab48ea093d4cd"
+    },
+    {
+      "path": "textures/travertine_001_arm.jpg",
+      "bytes": 9599,
+      "sha256": "68be61da720e19a644258eb660d0bd7d39d3b4561215baae8e0d1f6644133954"
+    },
+    {
+      "path": "textures/travertine_001_diff.jpg",
+      "bytes": 45157,
+      "sha256": "6db3561056beb2d4877c23aef9b5db67d7a2a126f4a325c49bde3775f4c9417f"
+    },
+    {
+      "path": "textures/travertine_001_nor.jpg",
+      "bytes": 1925,
+      "sha256": "987514134e4c4b1cbca95f420166bc141de0b636cad90df4dafee8e0f6eb097b"
+    },
+    {
+      "path": "textures/travertine_005_arm.jpg",
+      "bytes": 30555,
+      "sha256": "6f8dcd460c85cd6f00b4bd53a466bc475bd84cd350a9b2fea66f6759dc3adda0"
+    },
+    {
+      "path": "textures/travertine_005_diff.jpg",
+      "bytes": 29527,
+      "sha256": "6efe6b59c818c8c4758571cfbcf3dc9086b73cd656d61ee8fa075106c5f113af"
+    },
+    {
+      "path": "textures/travertine_005_nor.jpg",
+      "bytes": 8345,
+      "sha256": "ee7075f3e9f4ce2390989089e9e48e57ac844ed214636d4ad212adc977f1eb46"
+    },
+    {
+      "path": "textures/white_stucco_02_arm.jpg",
+      "bytes": 53112,
+      "sha256": "1b2f8dd64c9c0e0d48272541c36f9e6e5feaad21b3b945aca2d7e48c2b5c266a"
+    },
+    {
+      "path": "textures/white_stucco_02_diff.jpg",
+      "bytes": 36397,
+      "sha256": "93a819c7d6c04c0e61ffc4a26c417a324a95943aa90209b7c9ee468f116ed905"
+    },
+    {
+      "path": "textures/white_stucco_02_nor.jpg",
+      "bytes": 78960,
+      "sha256": "bd24efb57c7e3eda6828ebb6f6f0b42c9e047b56f3d14eba800d952734ba3bd8"
+    },
+    {
+      "path": "textures/white_stucco_arm.jpg",
+      "bytes": 3208,
+      "sha256": "99f4464c39b10841e93ffe1700ee4b98a0998ce2af5f7761380c28ce299c1ffd"
+    },
+    {
+      "path": "textures/white_stucco_diff.jpg",
+      "bytes": 12196,
+      "sha256": "29c6f933e2a0f5dae3de39346f63c2d43d07f5f8e8c10c65afde403a478cb189"
+    },
+    {
+      "path": "textures/white_stucco_nor.jpg",
+      "bytes": 20993,
+      "sha256": "38a5a768e704bf6072bb994af1f266ac17f1b288eec92fdb3a1f91029606e842"
+    },
+    {
+      "path": "textures/woodfloor_051_arm.jpg",
+      "bytes": 19962,
+      "sha256": "21c62cd5c05b7b4201e91ae6caa6436d0fd473ef2b8523511029a69b0285c8b0"
+    },
+    {
+      "path": "textures/woodfloor_051_diff.jpg",
+      "bytes": 35922,
+      "sha256": "1c074478996e7632452bd1151d049f4ae4b4b1509f5b151276c165f1b53d71be"
+    },
+    {
+      "path": "textures/woodfloor_051_nor.jpg",
+      "bytes": 7053,
+      "sha256": "d88f1771062ba4f50286681d43a106003724c7f7db8a4749861d0f009d06dce5"
+    },
+    {
+      "path": "textures/woodfloor_064_arm.jpg",
+      "bytes": 11366,
+      "sha256": "ecca9bab0841d0a398f9d9d9abf9caddf04c1fa0a029dd8924b6b8b0e468ba9e"
+    },
+    {
+      "path": "textures/woodfloor_064_diff.jpg",
+      "bytes": 31267,
+      "sha256": "9f60f9dbd1372ca82644bccfc7cdf85d70269e6c06b610afd7d79fd84b4f36b3"
+    },
+    {
+      "path": "textures/woodfloor_064_nor.jpg",
+      "bytes": 2658,
+      "sha256": "2df3812de2c0f57ea79eb6fabde9d1cf2d5308882ed08b2fe514274e89280484"
+    },
+    {
       "path": "ui-responsive.css",
       "bytes": 12620,
       "sha256": "409813a7a652e2a537d7ab904dbad96cc6d38bc1bf8dc41449d0912420a8ebf5"
@@ -762,5 +1222,11 @@
       "bytes": 4022,
       "sha256": "36ed4d42140b3119d16ac9d99dbd699908693694feec54ab172209395f1ba1e0"
     }
-  ]
+  ],
+  "mobileBoot": {
+    "version": "de5f6f048c5ddc5fdad1",
+    "extractedJpeg": 63,
+    "mobileVariants": 9,
+    "indexBytes": 9911
+  }
 }

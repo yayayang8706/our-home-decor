@@ -1,0 +1,636 @@
+{
+  "schemaVersion": 1,
+  "materials": [
+    {
+      "materialId": "wall.nippon.ruyao",
+      "brand": "立邦",
+      "name": "汝窑",
+      "colorCode": "NN0148-4",
+      "baseColor": "#E4DFD9",
+      "roughness": 0.9,
+      "metalness": 0.0,
+      "source": "立邦官网色卡 colorDetail/1506 · 官方色值 #E4DFD9 · 汝窑 NN0148-4（2026-12-30 官网色卡截图核对）",
+      "tags": [
+        "大地色系"
+      ],
+      "category": "wall",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "Plaster001",
+        "baseColorMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_AO.jpg",
+        "tiling": [
+          2,
+          2
+        ],
+        "tint": true
+      },
+      "assetId": "finish.wall.nippon.ruyao",
+      "assetType": "material",
+      "uiCategory": "硬装 / 墙漆"
+    },
+    {
+      "materialId": "wall.nippon.cocoa_egg_milk",
+      "brand": "立邦",
+      "name": "可可蛋奶",
+      "colorCode": "NN0907-4",
+      "baseColor": "#ECE4D8",
+      "roughness": 0.9,
+      "metalness": 0.0,
+      "source": "立邦官网色卡 colorDetail/1478 · 官方色值 #ECE4D8 · 可可蛋奶 NN0907-4（2026-12-30 官网色卡截图核对）",
+      "tags": [
+        "人气网红色",
+        "奶油风"
+      ],
+      "category": "wall",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "Plaster001",
+        "baseColorMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_AO.jpg",
+        "tiling": [
+          2,
+          2
+        ],
+        "tint": true
+      },
+      "assetId": "finish.wall.nippon.cocoa_egg_milk",
+      "assetType": "material",
+      "uiCategory": "硬装 / 墙漆"
+    },
+    {
+      "materialId": "wall.nippon.honey_mix",
+      "brand": "立邦",
+      "name": "蜜合色",
+      "colorCode": "OW026-4",
+      "baseColor": "#F5F2E8",
+      "roughness": 0.9,
+      "metalness": 0.0,
+      "source": "立邦官网色卡 colorDetail/15 · 官方色值 #F5F2E8 · 蜜合色 OW026-4（2026-12-30 官网色卡截图核对）",
+      "tags": [
+        "奶油色系"
+      ],
+      "category": "wall",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "Plaster001",
+        "baseColorMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_AO.jpg",
+        "tiling": [
+          2,
+          2
+        ],
+        "tint": true
+      },
+      "assetId": "finish.wall.nippon.honey_mix",
+      "assetType": "material",
+      "uiCategory": "硬装 / 墙漆"
+    },
+    {
+      "materialId": "wall.nippon.myanmar_jade",
+      "brand": "立邦",
+      "name": "缅甸翡翠",
+      "colorCode": "NN0305-4",
+      "baseColor": "#D9D0C4",
+      "roughness": 0.9,
+      "metalness": 0.0,
+      "source": "立邦官网色卡 colorDetail/1751 · 官方色值 #D9D0C4 · 缅甸翡翠 NN0305-4（2026-12-30 官网色卡截图核对）",
+      "tags": [
+        "大地色系"
+      ],
+      "category": "wall",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "Plaster001",
+        "baseColorMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_AO.jpg",
+        "tiling": [
+          2,
+          2
+        ],
+        "tint": true
+      },
+      "assetId": "finish.wall.nippon.myanmar_jade",
+      "assetType": "material",
+      "uiCategory": "硬装 / 墙漆"
+    },
+    {
+      "materialId": "wall.nippon.spring_rain",
+      "brand": "立邦",
+      "name": "春雨",
+      "colorCode": "ON0058-4",
+      "baseColor": "#E8DDCE",
+      "roughness": 0.9,
+      "metalness": 0.0,
+      "source": "立邦官网色卡 colorDetail/56 · 官方色值 #E8DDCE · 春雨 ON0058-4（2026-12-30 官网色卡截图核对）",
+      "tags": [
+        "经典百搭色"
+      ],
+      "category": "wall",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "Plaster001",
+        "baseColorMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_AO.jpg",
+        "tiling": [
+          2,
+          2
+        ],
+        "tint": true
+      },
+      "assetId": "finish.wall.nippon.spring_rain",
+      "assetType": "material",
+      "uiCategory": "硬装 / 墙漆"
+    },
+    {
+      "materialId": "wall.nippon.new_porcelain",
+      "brand": "立邦",
+      "name": "新瓷",
+      "colorCode": "NN3801-4",
+      "baseColor": "#ECE5D4",
+      "roughness": 0.9,
+      "metalness": 0.0,
+      "source": "立邦官网色卡 colorDetail/1527 · 官方色值 #ECE5D4 · 新瓷 NN3801-4（2026-12-30 官网色卡截图核对）",
+      "tags": [
+        "暖白"
+      ],
+      "category": "wall",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "Plaster001",
+        "baseColorMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_AO.jpg",
+        "tiling": [
+          2,
+          2
+        ],
+        "tint": true
+      },
+      "assetId": "finish.wall.nippon.new_porcelain",
+      "assetType": "material",
+      "uiCategory": "硬装 / 墙漆"
+    },
+    {
+      "materialId": "wall.nippon.frost_bamboo",
+      "brand": "立邦",
+      "name": "霜竹青",
+      "colorCode": "NN0307-4",
+      "baseColor": "#C0B7AE",
+      "roughness": 0.9,
+      "metalness": 0.0,
+      "source": "立邦官网色卡 colorDetail/1753 · 官方色值 #C0B7AE · 霜竹青 NN0307-4（2026-12-30 官网色卡截图核对）",
+      "tags": [
+        "灰调"
+      ],
+      "category": "wall",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "Plaster001",
+        "baseColorMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_AO.jpg",
+        "tiling": [
+          2,
+          2
+        ],
+        "tint": true
+      },
+      "assetId": "finish.wall.nippon.frost_bamboo",
+      "assetType": "material",
+      "uiCategory": "硬装 / 墙漆"
+    },
+    {
+      "materialId": "wall.nippon.beech_white",
+      "brand": "立邦",
+      "name": "榉木白",
+      "colorCode": "NN0163-4",
+      "baseColor": "#CEC3B3",
+      "roughness": 0.9,
+      "metalness": 0.0,
+      "source": "立邦官网色卡 colorDetail/1536 · 官方色值 #CEC3B3 · 榉木白 NN0163-4（2026-12-30 官网色卡截图核对）",
+      "tags": [
+        "经典百搭色"
+      ],
+      "category": "wall",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "Plaster001",
+        "baseColorMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_AO.jpg",
+        "tiling": [
+          2,
+          2
+        ],
+        "tint": true
+      },
+      "assetId": "finish.wall.nippon.beech_white",
+      "assetType": "material",
+      "uiCategory": "硬装 / 墙漆"
+    },
+    {
+      "materialId": "wall.nippon.ceylon_ivory",
+      "brand": "立邦",
+      "name": "锡兰象牙",
+      "colorCode": "NN4760-4",
+      "baseColor": "#DFCFB2",
+      "roughness": 0.9,
+      "metalness": 0.0,
+      "source": "立邦官网色卡 colorDetail/1521 · 官方色值 #DFCFB2 · 锡兰象牙 NN4760-4（2026-12-30 官网色卡截图核对）",
+      "tags": [
+        "经典百搭色"
+      ],
+      "category": "wall",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "Plaster001",
+        "baseColorMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_AO.jpg",
+        "tiling": [
+          2,
+          2
+        ],
+        "tint": true
+      },
+      "assetId": "finish.wall.nippon.ceylon_ivory",
+      "assetType": "material",
+      "uiCategory": "硬装 / 墙漆"
+    },
+    {
+      "materialId": "wall.nippon.apricot_gray",
+      "brand": "立邦",
+      "name": "杏子灰",
+      "colorCode": "OW067-4",
+      "baseColor": "#E5E0D6",
+      "roughness": 0.9,
+      "metalness": 0.0,
+      "source": "立邦官网色卡 colorDetail/55 · 官方色值 #E5E0D6 · 杏子灰 OW067-4（2026-12-30 官网色卡截图核对）",
+      "tags": [
+        "人气网红色",
+        "暖灰"
+      ],
+      "category": "wall",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "Plaster001",
+        "baseColorMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_AO.jpg",
+        "tiling": [
+          2,
+          2
+        ],
+        "tint": true
+      },
+      "assetId": "finish.wall.nippon.apricot_gray",
+      "assetType": "material",
+      "uiCategory": "硬装 / 墙漆"
+    },
+    {
+      "materialId": "wall.nippon.frost_white",
+      "brand": "立邦",
+      "name": "霜花白",
+      "colorCode": "OW041-4",
+      "baseColor": "#F0F1ED",
+      "roughness": 0.9,
+      "metalness": 0.0,
+      "source": "立邦官网色卡 colorDetail/1 · 官方色值 #F0F1ED · 霜花白 OW041-4（2026-12-30 官网色卡截图核对）",
+      "tags": [
+        "冷白"
+      ],
+      "category": "wall",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "Plaster001",
+        "baseColorMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_AO.jpg",
+        "tiling": [
+          2,
+          2
+        ],
+        "tint": true
+      },
+      "assetId": "finish.wall.nippon.frost_white",
+      "assetType": "material",
+      "uiCategory": "硬装 / 墙漆"
+    },
+    {
+      "materialId": "wall.nippon.oxford_white",
+      "brand": "立邦",
+      "name": "牛津白",
+      "colorCode": "NN7801-4",
+      "baseColor": "#DFE3DE",
+      "roughness": 0.9,
+      "metalness": 0.0,
+      "source": "立邦官网色卡 colorDetail/1597 · 官方色值 #DFE3DE · 牛津白 NN7801-4（2026-12-30 官网色卡截图核对）",
+      "tags": [
+        "冷白"
+      ],
+      "category": "wall",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "Plaster001",
+        "baseColorMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_AO.jpg",
+        "tiling": [
+          2,
+          2
+        ],
+        "tint": true
+      },
+      "assetId": "finish.wall.nippon.oxford_white",
+      "assetType": "material",
+      "uiCategory": "硬装 / 墙漆"
+    },
+    {
+      "materialId": "wall.nippon.devotion",
+      "brand": "立邦",
+      "name": "虔诚",
+      "colorCode": "YN3007-4",
+      "baseColor": "#FFFBEB",
+      "roughness": 0.9,
+      "metalness": 0.0,
+      "source": "立邦官网色卡 colorDetail/30 · 官方色值 #FFFBEB · 虔诚 YN3007-4（2026-12-30 官网色卡截图核对）",
+      "tags": [
+        "奶油色系"
+      ],
+      "category": "wall",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "Plaster001",
+        "baseColorMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_AO.jpg",
+        "tiling": [
+          2,
+          2
+        ],
+        "tint": true
+      },
+      "assetId": "finish.wall.nippon.devotion",
+      "assetType": "material",
+      "uiCategory": "硬装 / 墙漆"
+    },
+    {
+      "materialId": "wall.nippon.linghua_white",
+      "brand": "立邦",
+      "name": "菱花白",
+      "colorCode": "OW025-4",
+      "baseColor": "#F3F0EA",
+      "roughness": 0.9,
+      "metalness": 0.0,
+      "source": "立邦官网色卡 colorDetail/29 · 官方色值 #F3F0EA · 菱花白 OW025-4（2026-12-30 官网色卡截图核对）",
+      "tags": [
+        "人气网红色",
+        "万能"
+      ],
+      "category": "wall",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "Plaster001",
+        "baseColorMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_AO.jpg",
+        "tiling": [
+          2,
+          2
+        ],
+        "tint": true
+      },
+      "assetId": "finish.wall.nippon.linghua_white",
+      "assetType": "material",
+      "uiCategory": "硬装 / 墙漆"
+    },
+    {
+      "materialId": "wall.nippon.ivory_white",
+      "brand": "立邦",
+      "name": "象牙白",
+      "colorCode": "OW038-4",
+      "baseColor": "#F5F1E8",
+      "roughness": 0.9,
+      "metalness": 0.0,
+      "source": "立邦官网色卡 colorDetail/8 · 官方色值 #F5F1E8 · 象牙白 OW038-4（2026-12-30 官网色卡截图核对）",
+      "tags": [
+        "经典白"
+      ],
+      "category": "wall",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "Plaster001",
+        "baseColorMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_AO.jpg",
+        "tiling": [
+          2,
+          2
+        ],
+        "tint": true
+      },
+      "assetId": "finish.wall.nippon.ivory_white",
+      "assetType": "material",
+      "uiCategory": "硬装 / 墙漆"
+    },
+    {
+      "materialId": "wall.sankeshu.warm_white",
+      "brand": "三棵树",
+      "name": "暖白参考",
+      "colorCode": "",
+      "baseColor": "#F0E8DB",
+      "roughness": 0.9,
+      "metalness": 0.0,
+      "texture": "textures/painted_plaster_wall_diff.jpg",
+      "source": "原有参考色",
+      "tags": [],
+      "category": "wall",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "Plaster001",
+        "baseColorMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_AO.jpg",
+        "tiling": [
+          2,
+          2
+        ],
+        "tint": true
+      },
+      "assetId": "finish.wall.sankeshu.warm_white",
+      "assetType": "material",
+      "uiCategory": "硬装 / 墙漆"
+    },
+    {
+      "materialId": "floor.oak.natural",
+      "category": "floor",
+      "brand": "通用",
+      "name": "自然浅橡木",
+      "baseColor": "#B99670",
+      "roughness": 0.72,
+      "metalness": 0.0,
+      "texture": "textures/oak.jpg",
+      "normal": "textures/oak_nor_gl.jpg",
+      "roughnessMap": "textures/oak_rough.jpg",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "WoodFloor048",
+        "baseColorMap": "textures/ambientcg/WoodFloor048/WoodFloor048_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/WoodFloor048/WoodFloor048_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/WoodFloor048/WoodFloor048_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/WoodFloor048/WoodFloor048_2K-JPG_AO.jpg",
+        "tiling": [
+          1.2,
+          5
+        ],
+        "tint": false
+      },
+      "assetId": "finish.floor.oak.natural",
+      "assetType": "material",
+      "uiCategory": "硬装 / 地板"
+    },
+    {
+      "materialId": "floor.stone.warm",
+      "category": "floor",
+      "brand": "通用",
+      "name": "暖灰石材",
+      "baseColor": "#B7A99A",
+      "roughness": 0.84,
+      "metalness": 0.0,
+      "texture": "textures/white_stucco_diff.jpg",
+      "assetId": "finish.floor.stone.warm",
+      "assetType": "material",
+      "uiCategory": "硬装 / 地板"
+    },
+    {
+      "materialId": "floor.kinto.wood_tile_600x1200",
+      "category": "floor",
+      "brand": "金意陶（风格参考）",
+      "name": "木纹砖 600×1200",
+      "baseColor": "#B08B63",
+      "roughness": 0.68,
+      "metalness": 0.0,
+      "spec": "600×1200mm",
+      "texture": "textures/kinto_wood_tile_600x1200_diff.jpg",
+      "normal": "textures/kinto_wood_tile_600x1200_nor.jpg",
+      "roughnessMap": "textures/kinto_wood_tile_600x1200_arm.jpg",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "Tiles001",
+        "baseColorMap": "textures/ambientcg/Tiles001/Tiles001_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/Tiles001/Tiles001_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/Tiles001/Tiles001_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/Tiles001/Tiles001_2K-JPG_Roughness.jpg",
+        "tiling": [
+          2,
+          2
+        ],
+        "tint": false
+      },
+      "assetId": "finish.floor.kinto.wood_tile_600x1200",
+      "assetType": "material",
+      "uiCategory": "硬装 / 地板"
+    },
+    {
+      "materialId": "floor.limestone.300x600",
+      "category": "floor",
+      "brand": "莱姆石（风格参考）",
+      "name": "莱姆石瓷砖 300×600",
+      "baseColor": "#DDD2BE",
+      "roughness": 0.82,
+      "metalness": 0.0,
+      "spec": "300×600mm",
+      "texture": "textures/limestone_tiles_139_diff.jpg",
+      "normal": "textures/limestone_tiles_139_nor.jpg",
+      "roughnessMap": "textures/limestone_tiles_139_arm.jpg",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "Tiles001",
+        "baseColorMap": "textures/ambientcg/Tiles001/Tiles001_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/Tiles001/Tiles001_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/Tiles001/Tiles001_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/Tiles001/Tiles001_2K-JPG_AO.jpg",
+        "tiling": [
+          3,
+          2
+        ],
+        "tint": false
+      },
+      "assetId": "finish.floor.limestone.300x600",
+      "assetType": "material",
+      "uiCategory": "硬装 / 地板"
+    },
+    {
+      "materialId": "counter.quartz.calacatta",
+      "category": "counter",
+      "brand": "通用",
+      "name": "石英石/岩板台面",
+      "baseColor": "#E8E4DC",
+      "roughness": 0.28,
+      "metalness": 0.0,
+      "texture": "textures/counter_quartz_diff.jpg",
+      "normal": "textures/counter_quartz_nor.jpg",
+      "roughnessMap": "textures/counter_quartz_arm.jpg",
+      "assetId": "finish.counter.quartz.calacatta",
+      "assetType": "material",
+      "uiCategory": "硬装 / 台面"
+    },
+    {
+      "materialId": "ceiling.matte_white",
+      "category": "ceiling",
+      "brand": "通用",
+      "name": "哑光白吊顶",
+      "baseColor": "#F6F4EE",
+      "roughness": 0.94,
+      "metalness": 0.0,
+      "texture": "textures/white_stucco_diff.jpg",
+      "pbr": {
+        "source": "ambientCG",
+        "materialId": "Plaster001",
+        "baseColorMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Color.jpg",
+        "normalMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_NormalGL.jpg",
+        "roughnessMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_Roughness.jpg",
+        "aoMap": "textures/ambientcg/Plaster001/Plaster001_2K-JPG_AO.jpg",
+        "tiling": [
+          2,
+          2
+        ],
+        "tint": true
+      },
+      "assetId": "finish.ceiling.matte_white",
+      "assetType": "material",
+      "uiCategory": "硬装 / 吊顶"
+    }
+  ],
+  "defaults": {
+    "wall": "wall.nippon.linghua_white",
+    "rightL1": "wall.nippon.linghua_white",
+    "rightL2": "wall.nippon.linghua_white",
+    "leftL1": "wall.nippon.cocoa_egg_milk",
+    "leftL2": "wall.nippon.linghua_white",
+    "floor": "floor.oak.natural",
+    "ceiling": "ceiling.matte_white"
+  }
+}
