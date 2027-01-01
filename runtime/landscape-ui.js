@@ -37,6 +37,14 @@ function start(){
  const deleteDialog=make("dialog","hs-fixed-delete-dialog");deleteDialog.setAttribute("aria-label","确认删除");deleteDialog.setAttribute("aria-modal","true");deleteDialog.append(make("p",null,"确定删除选中的物品？"));const deleteActions=make("div");let approved=false;const no=button("hs-fixed-delete-cancel","取消",()=>deleteDialog.close());no.autofocus=true;const yes=button("hs-fixed-delete-confirm","删除",()=>{deleteDialog.close();approved=true;try{del?.click()}finally{approved=false}});deleteActions.append(no,yes);deleteDialog.append(deleteActions);body.append(deleteDialog);
  deleteDialog.addEventListener("close",()=>{backdrop.hidden=true;del?.focus()});backdrop.onclick=()=>{if(deleteDialog.open)deleteDialog.close();else if(menu.open)menu.close()};
  if(rot&&del){right.append(rot,del);body.append(right);rot.title="旋转已选中的物品";del.title="删除已选中的物品";del.addEventListener("click",event=>{if(del.disabled){event.preventDefault();event.stopImmediatePropagation();return}if(approved)return;if(forced()){event.preventDefault();event.stopImmediatePropagation();backdrop.hidden=false;deleteDialog.show();no.focus();return}if(!confirm("确定删除选中的物品？")){event.preventDefault();event.stopImmediatePropagation()}},true)}
+ // Frequently used actions stay in the right thumb zone; original handlers stay authoritative.
+ const day=bar.querySelector('[data-sun="day"]'),night=bar.querySelector('[data-sun="night"]'),lamp=$("hs-responsive-lamp"),shot=$("hs-screenshot");
+ const sun=button("hs-mobile-sun","日照开",()=>{(day?.getAttribute("aria-pressed")==="true"?night:day)?.click()});
+ const syncSun=()=>{const on=day?.getAttribute("aria-pressed")==="true";sun.textContent=on?"日照开":"日照关";sun.setAttribute("aria-pressed",String(on));sun.setAttribute("aria-label",on?"日照开启，点击关闭":"日照关闭，点击开启")};
+ if(day&&night){syncSun();new MutationObserver(syncSun).observe(day,{attributes:true,attributeFilter:["aria-pressed"]});day.hidden=true;night.hidden=true}
+ if(lamp){const syncLampText=()=>{const on=lamp.getAttribute("aria-pressed")==="true";lamp.textContent=on?"灯光开":"灯光关";lamp.setAttribute("aria-label",on?"灯光开启，点击关闭":"灯光关闭，点击开启")};syncLampText();new MutationObserver(syncLampText).observe(lamp,{attributes:true,attributeFilter:["aria-pressed"]})}
+ right.setAttribute("aria-label","右手快速操作");
+ for(const b of [shot,save,sun,rot,lamp,del])if(b)right.append(b);
  // Report actual outcomes from the original action handlers, never optimistic success.
  function trackAction(b,op){if(!b)return;let prior=null;
  b.addEventListener("click",()=>{try{const g=groups[selected];prior=g?.length?{id:selected,name:g[0].name||"所选物品",angle:g.map(o=>[o.rotation,o.rot])}:null}catch{prior=null}},true);

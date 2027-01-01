@@ -1,9 +1,9 @@
 {
-  "version": "541597bbdffa3a842ad6",
+  "version": "41f449008ae4fc93a7f7",
   "app": {
     "path": "boot/app.html",
-    "bytes": 102490,
-    "sha256": "238791eec285029ece01e29e8936b8e34efad6a86ddd799f7c3cc496fa3cd654"
+    "bytes": 113109,
+    "sha256": "81dbb1eb4e5e2c45cd423d567996c04e68668dbf64f919b6a18ad08998fa7681"
   },
   "parts": [
     {
@@ -200,8 +200,8 @@
     },
     {
       "path": "runtime/landscape-ui.js",
-      "bytes": 7818,
-      "sha256": "7bd1a33bb1a5cc4409222e353c0d11e740522fc08e0f31449e5ad48229d3063b",
+      "bytes": 9056,
+      "sha256": "e172598c9708229c61bbedcdf9026ef5e20f04f80585a65fa6c3a8f2437be0c7",
       "attr": ""
     },
     {
