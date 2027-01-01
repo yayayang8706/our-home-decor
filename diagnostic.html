@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我们的家 · 网页诊断</title><style>body{font:16px system-ui,sans-serif;background:#f5f3eb;color:#24372c;margin:20px;line-height:1.6}h1{font-size:24px}li{padding:9px;margin:8px 0;border-radius:8px;background:white;overflow-wrap:anywhere}a{color:#215847}</style>
+<h1>我们的家 · 网页诊断</h1><p>如果能看到这一步，说明网页连接已成功。检查仅在当前设备运行，不向外发送检查结果。</p><ul id="out"><li id="js">JavaScript：等待运行…</li><li id="gl">WebGL：检测中…</li><li id="html">主页面：检测中…</li><li id="geom">建筑数据：检测中…</li><li id="runtime">运行脚本：检测中…</li></ul><p>截图发给项目负责人即可。<a href="./">返回我们的家</a></p>
+<script>
+(function(){
+function show(id,v){document.getElementById(id).textContent=v}
+show('js','JavaScript：正常执行');
+try{var c=document.createElement('canvas');var gl=c.getContext('webgl',{antialias:true,alpha:false})||c.getContext('experimental-webgl');show('gl',gl?'WebGL 1：可用':'WebGL 1：不可用（无法显示3D）');if(gl){var ext=gl.getExtension('WEBGL_lose_context');if(ext)ext.loseContext()}}catch(e){show('gl','WebGL：初始化异常 '+e.message)}
+function check(id,label,url){var start=Date.now(),x=new XMLHttpRequest();x.open('GET',url+'?diagnostic=1',true);x.timeout=25000;x.onload=function(){show(id,label+'：HTTP '+x.status+'，'+Math.round(x.responseText.length/1024)+' KB，耗时 '+((Date.now()-start)/1000).toFixed(1)+' 秒')};x.onerror=function(){show(id,label+'：网络连接失败')};x.ontimeout=function(){show(id,label+'：25秒内没有加载完')};x.send()}
+check('html','主页面','index.html');check('geom','建筑数据','building-data.js');check('runtime','运行脚本','runtime/static-startup.js');
+})();
+</script></html>
