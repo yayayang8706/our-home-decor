@@ -5,7 +5,7 @@
   "native": 88,
   "excludedAssets": 158,
   "sourceFiles": 349,
-  "bytes": 163805822,
+  "bytes": 163807094,
   "files": [
     {
       "path": ".nojekyll",
@@ -34,8 +34,8 @@
     },
     {
       "path": "boot/app.html",
-      "bytes": 118626,
-      "sha256": "4d3923c9ecfa6cdac8fe3e05c5191c2a518833413487f6193dc361095fe05363"
+      "bytes": 119262,
+      "sha256": "7ae29a0c5dac45f71de3df3d7405295a2129bdd747c903cfb841e08b12c4cfb8"
     },
     {
       "path": "boot/inline-1.js",
@@ -110,7 +110,7 @@
     {
       "path": "boot/plan.json",
       "bytes": 6402,
-      "sha256": "20040ffe7685de26741eeaf89384d65c164a118d350640a5614dfe0a3b6ef727"
+      "sha256": "ef13bc5782aea8049bc375b0d112217f26a14a1daf5b9676fcab6f2699455e6d"
     },
     {
       "path": "boot/static-startup.js",
@@ -140,7 +140,7 @@
     {
       "path": "index.html",
       "bytes": 10183,
-      "sha256": "26c103fffd75d8acb231a093b1cb31df5aaa9dab7487d727edabf3407deea7d9"
+      "sha256": "3aed394bb3ff16af98c950b47acb928bade09d3ac29b93af801ffd96efa3e6d9"
     },
     {
       "path": "runtime/asset-catalog.js",
@@ -1739,8 +1739,8 @@
     },
     {
       "path": "ui-responsive.css",
-      "bytes": 46011,
-      "sha256": "a05abfe7014de98ce4df699ca14ad531ef7d5fffd968f5d5e163b95f3ea9e04f"
+      "bytes": 46647,
+      "sha256": "c66fa3576ea876975b544d77e6113dbeb0afd5e45277e703d734e5155e98456b"
     },
     {
       "path": "world-context.js",
@@ -1754,7 +1754,7 @@
     }
   ],
   "mobileBoot": {
-    "version": "fa3ae76ded3d214d4b42",
+    "version": "973b92d6e96b877596ec",
     "extractedJpeg": 63,
     "mobileVariants": 9,
     "indexBytes": 10183,

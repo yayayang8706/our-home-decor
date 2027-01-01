@@ -297,26 +297,35 @@ body.hs-mobile-layout-ready.hs-fixed-landscape #hs-mobile-tools{top:calc(38px + 
 
 body.hs-responsive-ready.hs-mobile-layout-ready #pad,body.hs-responsive-ready.hs-mobile-layout-ready.hs-fixed-landscape #pad{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 
-/* Phone-only side rails: logical landscape coordinates, no horizontal bars. */
+
+/* Compact thumb rails: two tidy vertical stacks, right-hand walking. */
+body.hs-responsive-ready.hs-mobile-layout-ready{
+ --hs-rail-width:76px;--hs-rail-h:clamp(32px,calc((var(--hs-logical-height,100dvh) - 122px - var(--hs-logical-top,0px) - var(--hs-logical-bottom,0px))/6),42px);
+ --hs-pad-h:clamp(38px,calc(var(--hs-logical-height,100dvh)/8),46px);
+ --hs-side-gap:3px;
+}
 body.hs-responsive-ready.hs-mobile-layout-ready:not(.hs-mobile-toolbar-hidden) #hs-toolbar-v2,
 body.hs-responsive-ready.hs-mobile-layout-ready.hs-fixed-landscape:not(.hs-mobile-toolbar-hidden) #hs-toolbar-v2{
- width:64px!important;max-width:64px!important;height:auto!important;display:grid!important;grid-template-columns:64px!important;grid-template-rows:repeat(4,34px)!important;gap:1px!important;align-content:start;
+ width:var(--hs-rail-width)!important;max-width:var(--hs-rail-width)!important;height:auto!important;display:grid!important;
+ grid-template-columns:var(--hs-rail-width)!important;grid-template-rows:repeat(4,var(--hs-rail-h))!important;gap:var(--hs-side-gap)!important;align-content:start;
+ top:max(5px,var(--hs-logical-top,env(safe-area-inset-top)))!important;left:max(5px,var(--hs-logical-left,env(safe-area-inset-left)))!important;
 }
-body.hs-mobile-layout-ready #hs-toolbar-v2 #hs-responsive-drawer-toggle{grid-column:1!important;grid-row:1!important}
-body.hs-mobile-layout-ready #hs-toolbar-v2 #hs-responsive-view{grid-column:1!important;grid-row:2!important}
-body.hs-mobile-layout-ready #hs-toolbar-v2 #hs-mobile-more{grid-column:1!important;grid-row:3!important}
-body.hs-mobile-layout-ready #hs-toolbar-v2 #hs-mobile-hide{grid-column:1!important;grid-row:4!important}
+body.hs-responsive-ready.hs-mobile-layout-ready #hs-toolbar-v2>#hs-responsive-drawer-toggle{grid-column:1!important;grid-row:1!important}
+body.hs-responsive-ready.hs-mobile-layout-ready #hs-toolbar-v2>#hs-responsive-view{grid-column:1!important;grid-row:2!important}
+body.hs-responsive-ready.hs-mobile-layout-ready #hs-toolbar-v2>#hs-mobile-more{grid-column:1!important;grid-row:3!important}
+body.hs-responsive-ready.hs-mobile-layout-ready #hs-toolbar-v2>#hs-mobile-hide{grid-column:1!important;grid-row:4!important}
 body.hs-responsive-ready.hs-mobile-layout-ready.hs-mobile-toolbar-hidden #hs-toolbar-v2,
-body.hs-responsive-ready.hs-mobile-layout-ready.hs-fixed-landscape.hs-mobile-toolbar-hidden #hs-toolbar-v2{left:max(4px,var(--hs-logical-left,env(safe-area-inset-left)))!important;right:auto!important}
+body.hs-responsive-ready.hs-mobile-layout-ready.hs-fixed-landscape.hs-mobile-toolbar-hidden #hs-toolbar-v2{left:max(5px,var(--hs-logical-left,env(safe-area-inset-left)))!important;right:auto!important}
 body.hs-responsive-ready.hs-mobile-layout-ready #hs-furniture-drawer,
 body.hs-responsive-ready.hs-mobile-layout-ready.hs-fixed-landscape #hs-furniture-drawer{
- left:calc(70px + var(--hs-logical-left,env(safe-area-inset-left)))!important;top:max(4px,var(--hs-logical-top,env(safe-area-inset-top)))!important;
- bottom:calc(4px + var(--hs-logical-bottom,env(safe-area-inset-bottom)))!important;width:min(252px,45%)!important;
+ left:calc(85px + var(--hs-logical-left,env(safe-area-inset-left)))!important;top:max(5px,var(--hs-logical-top,env(safe-area-inset-top)))!important;
+ bottom:calc(5px + var(--hs-logical-bottom,env(safe-area-inset-bottom)))!important;width:min(252px,45%)!important;
 }
 body.hs-mobile-layout-ready #hs-mobile-right-edit,
 body.hs-mobile-layout-ready.hs-fixed-landscape #hs-mobile-right-edit,
 body.hs-mobile-layout-ready.hs-fixed-landscape.hs-mobile-toolbar-hidden #hs-mobile-right-edit{
- width:60px;grid-template-columns:60px;grid-template-rows:repeat(6,34px);gap:1px;left:auto!important;right:max(4px,var(--hs-logical-right,env(safe-area-inset-right)))!important
+ width:var(--hs-rail-width);grid-template-columns:var(--hs-rail-width);grid-template-rows:repeat(6,var(--hs-rail-h));gap:var(--hs-side-gap);
+ left:auto!important;right:max(5px,var(--hs-logical-right,env(safe-area-inset-right)))!important;top:max(5px,var(--hs-logical-top,env(safe-area-inset-top)))!important
 }
 body.hs-mobile-layout-ready #hs-mobile-right-edit #hs-screenshot{grid-column:1;grid-row:1}
 body.hs-mobile-layout-ready #hs-mobile-right-edit #hs-responsive-save{grid-column:1;grid-row:2}
@@ -324,31 +333,35 @@ body.hs-mobile-layout-ready #hs-mobile-right-edit #hs-mobile-sun{grid-column:1;g
 body.hs-mobile-layout-ready #hs-mobile-right-edit #hs-responsive-lamp{grid-column:1;grid-row:4}
 body.hs-mobile-layout-ready #hs-mobile-right-edit #hs-touch-rotate{grid-column:1;grid-row:5}
 body.hs-mobile-layout-ready #hs-mobile-right-edit #hs-touch-delete{grid-column:1;grid-row:6}
+body.hs-responsive-ready.hs-mobile-layout-ready #hs-toolbar-v2>button,
+body.hs-responsive-ready.hs-mobile-layout-ready #hs-toolbar-v2>select,
+body.hs-mobile-layout-ready #hs-mobile-right-edit button,
+body.hs-mobile-layout-ready #hs-responsive-bottom button{
+ height:var(--hs-rail-h)!important;min-height:var(--hs-rail-h)!important;
+ border-width:2px!important;border-radius:9px!important;font-size:13px!important;line-height:1.15
+}
+body.hs-mobile-layout-ready #hs-responsive-drawer-toggle::before,body.hs-mobile-layout-ready #hs-responsive-drawer-toggle[aria-expanded=true]::before,
+body.hs-mobile-layout-ready #hs-toolbar-v2 #hs-responsive-view{font-size:13px!important}
 body.hs-responsive-ready.hs-mobile-layout-ready #pad,
-body.hs-responsive-ready.hs-mobile-layout-ready.hs-fixed-landscape #pad{left:max(4px,var(--hs-logical-left,env(safe-area-inset-left)))!important;right:auto!important;bottom:calc(5px + var(--hs-logical-bottom,env(safe-area-inset-bottom)))!important}
+body.hs-responsive-ready.hs-mobile-layout-ready.hs-fixed-landscape #pad{
+ left:auto!important;right:max(5px,var(--hs-logical-right,env(safe-area-inset-right)))!important;bottom:calc(5px + var(--hs-logical-bottom,env(safe-area-inset-bottom)))!important;
+ grid-template-columns:repeat(3,var(--hs-pad-h))!important;gap:3px!important
+}
+body.hs-responsive-ready.hs-mobile-layout-ready #pad button{
+ height:var(--hs-pad-h)!important;min-height:var(--hs-pad-h)!important;min-width:var(--hs-pad-h)!important;border-width:2px!important;font-size:21px!important
+}
 body.hs-responsive-ready.hs-mobile-layout-ready.hs-drawer-open #pad{visibility:hidden!important}
 body.hs-responsive-ready.hs-mobile-layout-ready #hs-responsive-bottom,
 body.hs-responsive-ready.hs-mobile-layout-ready.hs-fixed-landscape #hs-responsive-bottom{
- left:calc(112px + var(--hs-logical-left,env(safe-area-inset-left)))!important;right:calc(70px + var(--hs-logical-right,env(safe-area-inset-right)))!important;width:auto!important;
- grid-template-columns:minmax(0,max-content) minmax(0,max-content) auto auto!important;justify-content:center;
+ left:max(5px,var(--hs-logical-left,env(safe-area-inset-left)))!important;right:auto!important;width:166px!important;max-width:166px!important;
+ bottom:calc(5px + var(--hs-logical-bottom,env(safe-area-inset-bottom)))!important;
+ grid-template-columns:auto auto!important;justify-content:start;align-items:end;gap:2px!important
 }
-body.hs-mobile-layout-ready #hs-responsive-bottom .hs-mobile-location{max-width:155px!important}
-body.hs-mobile-layout-ready #hs-responsive-live{max-width:210px!important}
+body.hs-mobile-layout-ready #hs-responsive-bottom .hs-mobile-location{grid-column:1/-1!important;grid-row:1!important;justify-self:start;max-width:166px!important}
+body.hs-mobile-layout-ready #hs-responsive-live{grid-column:1/-1!important;grid-row:2!important;justify-self:start;max-width:166px!important;max-height:36px;overflow:auto;font-size:11px}
+body.hs-mobile-layout-ready #hs-touch-move{grid-column:1!important;grid-row:3!important;justify-self:start;width:58px}
+body.hs-mobile-layout-ready #hs-touch-cancel{grid-column:2!important;grid-row:3!important;justify-self:start;width:92px}
 body.hs-mobile-layout-ready #hs-mobile-tools,
-body.hs-mobile-layout-ready.hs-fixed-landscape #hs-mobile-tools{left:calc(70px + var(--hs-logical-left,env(safe-area-inset-left)))!important;right:auto!important;top:max(4px,var(--hs-logical-top,env(safe-area-inset-top)))!important}
+body.hs-mobile-layout-ready.hs-fixed-landscape #hs-mobile-tools{left:calc(85px + var(--hs-logical-left,env(safe-area-inset-left)))!important;right:auto!important;top:max(5px,var(--hs-logical-top,env(safe-area-inset-top)))!important}
 body.hs-fixed-landscape.hs-mobile-menu-open #hs-toolbar-v2{z-index:10026}
 
-body.hs-responsive-ready.hs-mobile-layout-ready #hs-responsive-bottom,
-body.hs-responsive-ready.hs-mobile-layout-ready.hs-fixed-landscape #hs-responsive-bottom{
- left:auto!important;right:max(4px,var(--hs-logical-right,env(safe-area-inset-right)))!important;width:146px!important;max-width:146px!important;bottom:calc(4px + var(--hs-logical-bottom,env(safe-area-inset-bottom)))!important;
- grid-template-columns:1fr 1fr!important;justify-content:end;align-items:end;gap:1px!important
-}
-body.hs-mobile-layout-ready #hs-responsive-bottom .hs-mobile-location{grid-column:1/-1!important;grid-row:1!important;justify-self:end}
-body.hs-mobile-layout-ready #hs-responsive-live{grid-column:1/-1!important;grid-row:2!important;justify-self:end;max-width:146px!important;max-height:38px;overflow:auto}
-body.hs-mobile-layout-ready #hs-touch-move{grid-column:1!important;grid-row:3!important;justify-self:end}
-body.hs-mobile-layout-ready #hs-touch-cancel{grid-column:2!important;grid-row:3!important;justify-self:end}
-
-body.hs-responsive-ready.hs-mobile-layout-ready #hs-toolbar-v2>#hs-responsive-drawer-toggle{grid-column:1!important;grid-row:1!important}
-body.hs-responsive-ready.hs-mobile-layout-ready #hs-toolbar-v2>#hs-responsive-view{grid-column:1!important;grid-row:2!important}
-body.hs-responsive-ready.hs-mobile-layout-ready #hs-toolbar-v2>#hs-mobile-more{grid-column:1!important;grid-row:3!important}
-body.hs-responsive-ready.hs-mobile-layout-ready #hs-toolbar-v2>#hs-mobile-hide{grid-column:1!important;grid-row:4!important}

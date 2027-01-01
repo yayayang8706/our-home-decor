@@ -1,9 +1,9 @@
 {
-  "version": "fa3ae76ded3d214d4b42",
+  "version": "973b92d6e96b877596ec",
   "app": {
     "path": "boot/app.html",
-    "bytes": 118626,
-    "sha256": "4d3923c9ecfa6cdac8fe3e05c5191c2a518833413487f6193dc361095fe05363"
+    "bytes": 119262,
+    "sha256": "7ae29a0c5dac45f71de3df3d7405295a2129bdd747c903cfb841e08b12c4cfb8"
   },
   "parts": [
     {
