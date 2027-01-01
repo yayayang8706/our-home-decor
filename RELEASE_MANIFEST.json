@@ -4,8 +4,8 @@
   "packedGlb": 103,
   "native": 88,
   "excludedAssets": 158,
-  "sourceFiles": 348,
-  "bytes": 163752994,
+  "sourceFiles": 349,
+  "bytes": 163768820,
   "files": [
     {
       "path": ".nojekyll",
@@ -34,8 +34,8 @@
     },
     {
       "path": "boot/app.html",
-      "bytes": 96941,
-      "sha256": "1eadf302dc7223d41164fd99dc10960849feae360689abba06ce519883683748"
+      "bytes": 102490,
+      "sha256": "238791eec285029ece01e29e8936b8e34efad6a86ddd799f7c3cc496fa3cd654"
     },
     {
       "path": "boot/inline-1.js",
@@ -44,8 +44,8 @@
     },
     {
       "path": "boot/inline-10.js",
-      "bytes": 22407,
-      "sha256": "35760fd11694fd006925971ab98bf621c9fc63e49f4e2936477eddce31ec99ec"
+      "bytes": 22556,
+      "sha256": "90f37590059398c84ae7541f944816e1607e0a8930522e0fa6ff69170c8c5e64"
     },
     {
       "path": "boot/inline-17.json",
@@ -74,8 +74,8 @@
     },
     {
       "path": "boot/inline-23.js",
-      "bytes": 18083,
-      "sha256": "66e2db139bf2fc8530ab32a7a1cd12b48663f0c25c5dc2b1604829a4ad1b7aa0"
+      "bytes": 18152,
+      "sha256": "175ef57e565bcfebc44cd5adb71c459dc671e9146b26eba4d1eb8d2207737c9e"
     },
     {
       "path": "boot/inline-24.js",
@@ -89,8 +89,8 @@
     },
     {
       "path": "boot/inline-3.js",
-      "bytes": 60528,
-      "sha256": "478fd1688ebdd528782994d6fdaad8bc94387859bd5fc999a2b84d413764fcdc"
+      "bytes": 60599,
+      "sha256": "dc9e395f2ea6fa55d52a1f9e1d439b31f4c19ea7fc4c3d7ba49530ae95109d43"
     },
     {
       "path": "boot/inline-31.js",
@@ -99,8 +99,8 @@
     },
     {
       "path": "boot/inline-8.js",
-      "bytes": 191132,
-      "sha256": "d29693392aaa09db75e0260a686066037df2f6427a9e60ac223df1e01b06834d"
+      "bytes": 191350,
+      "sha256": "4b38741b039cf7ce143e60538ba9a85cc82bde66050c11361ca0a0cb14f32ff8"
     },
     {
       "path": "boot/legacy-bridge.mjs",
@@ -109,8 +109,8 @@
     },
     {
       "path": "boot/plan.json",
-      "bytes": 6222,
-      "sha256": "a6ed2166dc24a740f9793aad7a876e836cf1efef0360953792915efe34a85187"
+      "bytes": 6402,
+      "sha256": "0037a68a96ad767868d3709be4761b2c2d6f0a7a9dd4af09db34204bb846ccf3"
     },
     {
       "path": "boot/static-startup.js",
@@ -139,8 +139,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 10045,
-      "sha256": "286f528dbf94aa0e04c65104b0afd0855077688281408911b3786b5956051ee7"
+      "bytes": 10183,
+      "sha256": "02dfc21a9d7e9723a91d63ea8a7ee8bd3f1119d1c1afeadd524cd839f22e73a1"
     },
     {
       "path": "runtime/asset-catalog.js",
@@ -168,9 +168,14 @@
       "sha256": "9f3678b7a026b8cd96cc8cf7a18f48aa273d085f342c5ab90a5b5e72b7b33116"
     },
     {
+      "path": "runtime/fixed-landscape.js",
+      "bytes": 2335,
+      "sha256": "b97b8f3d14f650391e778578d024ddccf54390bd9046bf4a74b41c947905d591"
+    },
+    {
       "path": "runtime/landscape-ui.js",
-      "bytes": 6527,
-      "sha256": "f4a1226c0c5e05ee35ecdb13ecc65f39e664341429b732f10cc71399e55dcc6e"
+      "bytes": 7818,
+      "sha256": "7bd1a33bb1a5cc4409222e353c0d11e740522fc08e0f31449e5ad48229d3063b"
     },
     {
       "path": "runtime/landscape.js",
@@ -199,8 +204,8 @@
     },
     {
       "path": "runtime/mobile-controls.js",
-      "bytes": 12038,
-      "sha256": "f0821a66bbcddc17676a1c056858fd1b8314d9eb9c346b084ab2b001324f09bb"
+      "bytes": 12406,
+      "sha256": "d5f75dac5d5fe63f751f9f2aac4b07e401b2ce523fd90dd57773e0a897f1f70f"
     },
     {
       "path": "runtime/mobile-model-cache.js",
@@ -1734,8 +1739,8 @@
     },
     {
       "path": "ui-responsive.css",
-      "bytes": 24417,
-      "sha256": "62e816988c52fd85d724e0a6087002230fa5c588d5db6c0e1790c9ac6dc3f54b"
+      "bytes": 29875,
+      "sha256": "4aab4a264a81deb7af82de160c23271d58745d7eedeebea151f1104613218a0e"
     },
     {
       "path": "world-context.js",
@@ -1749,10 +1754,10 @@
     }
   ],
   "mobileBoot": {
-    "version": "e8b0b5c480cadf68ac2e",
+    "version": "541597bbdffa3a842ad6",
     "extractedJpeg": 63,
     "mobileVariants": 9,
-    "indexBytes": 10045,
+    "indexBytes": 10183,
     "thumbnailCount": 102,
     "thumbnailBytes": 156610
   }

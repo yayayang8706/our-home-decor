@@ -1,9 +1,9 @@
 {
-  "version": "e8b0b5c480cadf68ac2e",
+  "version": "541597bbdffa3a842ad6",
   "app": {
     "path": "boot/app.html",
-    "bytes": 96941,
-    "sha256": "1eadf302dc7223d41164fd99dc10960849feae360689abba06ce519883683748"
+    "bytes": 102490,
+    "sha256": "238791eec285029ece01e29e8936b8e34efad6a86ddd799f7c3cc496fa3cd654"
   },
   "parts": [
     {
@@ -20,8 +20,8 @@
     },
     {
       "path": "boot/inline-3.js",
-      "bytes": 60528,
-      "sha256": "478fd1688ebdd528782994d6fdaad8bc94387859bd5fc999a2b84d413764fcdc",
+      "bytes": 60599,
+      "sha256": "dc9e395f2ea6fa55d52a1f9e1d439b31f4c19ea7fc4c3d7ba49530ae95109d43",
       "attr": ""
     },
     {
@@ -50,14 +50,14 @@
     },
     {
       "path": "boot/inline-8.js",
-      "bytes": 191132,
-      "sha256": "d29693392aaa09db75e0260a686066037df2f6427a9e60ac223df1e01b06834d",
+      "bytes": 191350,
+      "sha256": "4b38741b039cf7ce143e60538ba9a85cc82bde66050c11361ca0a0cb14f32ff8",
       "attr": ""
     },
     {
       "path": "boot/inline-10.js",
-      "bytes": 22407,
-      "sha256": "35760fd11694fd006925971ab98bf621c9fc63e49f4e2936477eddce31ec99ec",
+      "bytes": 22556,
+      "sha256": "90f37590059398c84ae7541f944816e1607e0a8930522e0fa6ff69170c8c5e64",
       "attr": " id=\"v41-walk-editor\""
     },
     {
@@ -92,8 +92,8 @@
     },
     {
       "path": "boot/inline-23.js",
-      "bytes": 18083,
-      "sha256": "66e2db139bf2fc8530ab32a7a1cd12b48663f0c25c5dc2b1604829a4ad1b7aa0",
+      "bytes": 18152,
+      "sha256": "175ef57e565bcfebc44cd5adb71c459dc671e9146b26eba4d1eb8d2207737c9e",
       "attr": " id=\"homestudio-place3d\""
     },
     {
@@ -170,8 +170,8 @@
     },
     {
       "path": "runtime/mobile-controls.js",
-      "bytes": 12038,
-      "sha256": "f0821a66bbcddc17676a1c056858fd1b8314d9eb9c346b084ab2b001324f09bb",
+      "bytes": 12406,
+      "sha256": "d5f75dac5d5fe63f751f9f2aac4b07e401b2ce523fd90dd57773e0a897f1f70f",
       "attr": ""
     },
     {
@@ -200,8 +200,14 @@
     },
     {
       "path": "runtime/landscape-ui.js",
-      "bytes": 6527,
-      "sha256": "f4a1226c0c5e05ee35ecdb13ecc65f39e664341429b732f10cc71399e55dcc6e",
+      "bytes": 7818,
+      "sha256": "7bd1a33bb1a5cc4409222e353c0d11e740522fc08e0f31449e5ad48229d3063b",
+      "attr": ""
+    },
+    {
+      "path": "runtime/fixed-landscape.js",
+      "bytes": 2335,
+      "sha256": "b97b8f3d14f650391e778578d024ddccf54390bd9046bf4a74b41c947905d591",
       "attr": ""
     }
   ]

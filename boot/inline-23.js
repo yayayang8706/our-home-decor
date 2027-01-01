@@ -49,7 +49,7 @@
 
   /* 由鼠标位置求自由视角相机的世界射线（与 render() 的 persp/look 完全一致，含 X 轴翻转） */
   function orbitRay(e) {
-    var r = cv.getBoundingClientRect(), W = Math.max(1, r.width), H = Math.max(1, r.height);
+    var r = window.HS_FIXED_VIEW?.rect(cv)||cv.getBoundingClientRect(), W = Math.max(1, r.width), H = Math.max(1, r.height); e=window.HS_FIXED_VIEW?.point(e)||e;
     var nx = ((e.clientX - r.left) / W) * 2 - 1, ny = 1 - ((e.clientY - r.top) / H) * 2;
     var cp = Math.cos(phi), sp = Math.sin(phi), ct = Math.cos(theta), st = Math.sin(theta);
     var ex = target[0] + dist * st * cp, ey = target[1] + dist * sp, ez = target[2] - dist * ct * cp;

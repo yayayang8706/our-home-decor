@@ -977,7 +977,7 @@ function compare31(){
    stage.firstChild.style.left=slider.value+'%'
   }
   function drag(e){
-   const box=stage.getBoundingClientRect()
+   const box=window.HS_FIXED_VIEW?.rect(stage)||stage.getBoundingClientRect();e=window.HS_FIXED_VIEW?.point(e)||e
    slider.value=100*(e.clientX-box.left)/box.width
    slide()
   }

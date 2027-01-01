@@ -34,7 +34,7 @@ function walkRayBox(origin,dir,o,maxDistance=100){
  return hi>=0&&lo<=maxDistance?Math.max(0,lo):null;
 }
 function walkRayFromPointer(e){
- const r=cv.getBoundingClientRect(),nx=-(((e.clientX-r.left)/r.width)*2-1),ny=1-((e.clientY-r.top)/r.height)*2;
+ const r=window.HS_FIXED_VIEW?.rect(cv)||cv.getBoundingClientRect();e=window.HS_FIXED_VIEW?.point(e)||e;const nx=-(((e.clientX-r.left)/r.width)*2-1),ny=1-((e.clientY-r.top)/r.height)*2;
  let origin,forward,right,up,fov;
  if(mode==='walk'&&walkView==='third'){const cp=walkCameraPose();origin=cp.eye;forward=walkNorm([cp.target[0]-origin[0],cp.target[1]-origin[1],cp.target[2]-origin[2]]);}
  else{origin=eye;forward=walkNorm([Math.sin(yaw)*Math.cos(pitch),Math.sin(pitch),Math.cos(yaw)*Math.cos(pitch)]);}
@@ -187,7 +187,7 @@ function walkShowMenu(hit,e){
   walkMenuButton('取消选择',()=>walkSelectHit(null));
  }
  const note=document.createElement('div');note.className='walk-menu-note';note.textContent='左键点选 · 左键拖动转视角 · 右键打开操作';walkMenu.append(note);
- const r=walkScene.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+ const r=window.HS_FIXED_VIEW?.rect(walkScene)||walkScene.getBoundingClientRect(),q=window.HS_FIXED_VIEW?.point(e)||e,x=q.clientX-r.left,y=q.clientY-r.top;
  walkMenu.style.left=Math.max(8,Math.min(r.width-230,x))+'px';walkMenu.style.top=Math.max(8,Math.min(r.height-250,y))+'px';walkMenu.classList.add('open');
 }
 function walkReplaceWithAsset(key){

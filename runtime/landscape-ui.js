@@ -4,14 +4,14 @@ function start(){
  if(!window.HS_BOOT_MOBILE)return;
  const bar=$("hs-toolbar-v2"),dock=$("hs-responsive-bottom"),view=$("hs-responsive-view"),save=$("hs-responsive-save"),toggle=$("hs-responsive-drawer-toggle");
  if(!bar||!dock||!view||!save||!toggle)return;
- const body=document.body;
+ const body=document.body;const forced=()=>!!window.HS_FIXED_VIEW?.forced();
  function make(tag,id,label){const e=document.createElement(tag);if(id)e.id=id;if(label!=null)e.textContent=label;return e}
  function button(id,label,action){const b=make("button",id,label);b.type="button";b.addEventListener("click",action);return b}
- const menu=make("dialog","hs-mobile-tools");menu.setAttribute("aria-label","其他工具");const grid=make("div","hs-mobile-tools-grid"),title=make("div","hs-mobile-tools-title");title.append(make("strong",null,"视角与画面工具"));
+ const backdrop=make("div","hs-fixed-backdrop");backdrop.hidden=true;body.append(backdrop);const menu=make("dialog","hs-mobile-tools");menu.setAttribute("aria-label","其他工具");const grid=make("div","hs-mobile-tools-grid"),title=make("div","hs-mobile-tools-title");title.append(make("strong",null,"视角与画面工具"));
  const close=button("hs-mobile-menu-close","关闭",()=>menu.close());close.autofocus=true;title.append(close);menu.append(title,grid);
- const more=button("hs-mobile-more","更多",()=>{if(!menu.open){releaseKeys();body.classList.add("hs-mobile-menu-open");menu.showModal();close.focus()}});
+ const more=button("hs-mobile-more","更多",()=>{if(!menu.open){releaseKeys();body.classList.add("hs-mobile-menu-open");if(forced()){backdrop.hidden=false;menu.show()}else menu.showModal();close.focus()}});
  more.setAttribute("aria-haspopup","dialog");more.setAttribute("aria-controls",menu.id);more.setAttribute("aria-expanded","false");
- menu.addEventListener("close",()=>{body.classList.remove("hs-mobile-menu-open");more.setAttribute("aria-expanded","false");releaseKeys();more.focus()});
+ menu.addEventListener("close",()=>{body.classList.remove("hs-mobile-menu-open");backdrop.hidden=true;more.setAttribute("aria-expanded","false");releaseKeys();more.focus()});
  more.addEventListener("click",()=>more.setAttribute("aria-expanded",String(menu.open)));
  menu.addEventListener("click",ev=>{if(ev.target===menu){const r=menu.getBoundingClientRect();if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)menu.close()}});
  function releaseKeys(){try{if(typeof keys!=="undefined")for(const k of Object.keys(keys))keys[k]=false}catch{}}
@@ -23,7 +23,7 @@ function start(){
  bar.append(more,hide,expand,menu);
  const targets=[...bar.querySelectorAll(":scope > [data-sun],:scope > .hs-live-light"),$("hs-toolbar-solar-status"),$("hs-responsive-lamp"),$("hs-screenshot"),$("hs-mobile-high-detail"),$("hs-mobile-detail-progress")].filter(Boolean);
  for(const el of targets)grid.append(el);
- grid.append(help);
+ grid.append(help);grid.append(button("hs-fixed-flip","换横屏方向",()=>{menu.close();window.HS_FIXED_VIEW?.flip()}));
  $("hs-screenshot")?.addEventListener("click",()=>menu.close(),true);
  let retryObserver=null;
  const syncRetry=()=>{const r=$("hsMobileRetry");if(r&&r.parentNode!==grid){grid.append(r);retryObserver?.disconnect();retryObserver=new MutationObserver(syncRetry);retryObserver.observe(r,{attributes:true,attributeFilter:["hidden"]})}const active=!!r&&!r.hidden;more.classList.toggle("has-retry",active);more.setAttribute("aria-label",active?"更多操作，高清下载可重试":"更多操作")};
@@ -34,7 +34,9 @@ function start(){
  const note=make("div","hs-portrait-note","建议横屏布置");dock.append(note);
  const right=make("div","hs-mobile-right-edit");right.setAttribute("aria-label","所选物品操作");
  const rot=$("hs-touch-rotate"),del=$("hs-touch-delete");
- if(rot&&del){right.append(rot,del);body.append(right);rot.title="旋转已选中的物品";del.title="删除已选中的物品";del.addEventListener("click",event=>{if(del.disabled||!confirm("确定删除选中的物品？")){event.preventDefault();event.stopImmediatePropagation()}},true)}
+ const deleteDialog=make("dialog","hs-fixed-delete-dialog");deleteDialog.setAttribute("aria-label","确认删除");deleteDialog.setAttribute("aria-modal","true");deleteDialog.append(make("p",null,"确定删除选中的物品？"));const deleteActions=make("div");let approved=false;const no=button("hs-fixed-delete-cancel","取消",()=>deleteDialog.close());no.autofocus=true;const yes=button("hs-fixed-delete-confirm","删除",()=>{deleteDialog.close();approved=true;try{del?.click()}finally{approved=false}});deleteActions.append(no,yes);deleteDialog.append(deleteActions);body.append(deleteDialog);
+ deleteDialog.addEventListener("close",()=>{backdrop.hidden=true;del?.focus()});backdrop.onclick=()=>{if(deleteDialog.open)deleteDialog.close();else if(menu.open)menu.close()};
+ if(rot&&del){right.append(rot,del);body.append(right);rot.title="旋转已选中的物品";del.title="删除已选中的物品";del.addEventListener("click",event=>{if(del.disabled){event.preventDefault();event.stopImmediatePropagation();return}if(approved)return;if(forced()){event.preventDefault();event.stopImmediatePropagation();backdrop.hidden=false;deleteDialog.show();no.focus();return}if(!confirm("确定删除选中的物品？")){event.preventDefault();event.stopImmediatePropagation()}},true)}
  // Report actual outcomes from the original action handlers, never optimistic success.
  function trackAction(b,op){if(!b)return;let prior=null;
  b.addEventListener("click",()=>{try{const g=groups[selected];prior=g?.length?{id:selected,name:g[0].name||"所选物品",angle:g.map(o=>[o.rotation,o.rot])}:null}catch{prior=null}},true);
@@ -49,7 +51,7 @@ function start(){
  const drawer=$("hs-furniture-drawer"),region=$("hs-furniture-region"),tabs=$("hs-responsive-tabs"),search=$("hs-furniture-search"),cats=$("hs-furniture-tabs");
  if(drawer&&region&&tabs&&search&&cats){const head=make("div","hs-mobile-drawer-head"),row=make("div","hs-mobile-search-row");drawer.insertBefore(head,region);head.append(region,tabs);drawer.insertBefore(row,search);row.append(search,cats)}
  body.classList.add("hs-mobile-layout-ready");
- const sizeDock=()=>{const h=Math.ceil(dock.getBoundingClientRect().height);if(h>0)body.style.setProperty("--hs-mobile-dock-size",h+"px")};
+ const sizeDock=()=>{const h=Math.ceil(dock.offsetHeight);if(h>0)body.style.setProperty("--hs-mobile-dock-size",h+"px")};
  sizeDock();if(window.ResizeObserver)new ResizeObserver(sizeDock).observe(dock);
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});else start();
